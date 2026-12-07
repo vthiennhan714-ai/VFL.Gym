@@ -1,0 +1,2896 @@
+```html
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VTN FITNESS LAB | Khoa Học Thể Hình, Dinh Dưỡng & Lookmaxxing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #0b0d10;
+      --bg-secondary: #13161c;
+      --bg-card: #191d25;
+      --bg-elevated: #212631;
+      --border-steel: #2c3340;
+      --border-light: #3b4454;
+      --text-main: #edf0f5;
+      --text-muted: #9aa3b2;
+      --text-dim: #6f7887;
+      --accent-crimson: #c4372c;
+      --accent-crimson-hover: #d84338;
+      --accent-gold: #c7a152;
+      --accent-steel: #5f758e;
+      --success: #3c9d6e;
+      --warning: #c98a2c;
+      --radius: 10px;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .brand-font {
+      font-family: 'Oswald', sans-serif;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--bg-primary); }
+    ::-webkit-scrollbar-thumb { background: var(--border-steel); border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--accent-crimson); }
+
+    /* Container */
+    .container {
+      width: 100%;
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(11, 13, 16, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+
+    .logo-mark {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, var(--accent-crimson), #7a1f18);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: #fff;
+    }
+
+    .logo-text {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    .logo-text span {
+      color: var(--accent-crimson);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      transition: color 0.2s;
+      padding: 6px 0;
+      border-bottom: 2px solid transparent;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-main);
+      border-bottom-color: var(--accent-crimson);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-steel);
+      color: var(--text-main);
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      padding: 72px 0 60px;
+      background:
+        radial-gradient(circle at 80% 20%, rgba(196, 55, 44, 0.14), transparent 45%),
+        radial-gradient(circle at 15% 80%, rgba(199, 161, 82, 0.08), transparent 45%),
+        linear-gradient(180deg, #0e1116 0%, var(--bg-primary) 100%);
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-steel);
+      color: var(--accent-gold);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      line-height: 1.08;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: var(--accent-crimson);
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 590px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent-crimson);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-crimson-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: var(--bg-card);
+      color: var(--text-main);
+      border-color: var(--border-light);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-gold);
+      color: var(--accent-gold);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      border-top: 1px solid var(--border-steel);
+      padding-top: 22px;
+    }
+
+    .stat-item strong {
+      display: block;
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.65rem;
+      color: var(--text-main);
+    }
+
+    .stat-item span {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .hero-showcase {
+      background: var(--bg-card);
+      border: 1px solid var(--border-steel);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .showcase-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .showcase-header span {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1rem;
+      color: var(--accent-gold);
+      letter-spacing: 0.05em;
+    }
+
+    .mini-athlete-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .mini-athlete {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border-steel);
+      background: var(--bg-secondary);
+      aspect-ratio: 4 / 5;
+    }
+
+    .mini-athlete img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      filter: contrast(1.06) saturate(0.88);
+      transition: transform 0.35s ease;
+    }
+
+    .mini-athlete:hover img {
+      transform: scale(1.04);
+    }
+
+    .mini-athlete-caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 24px 10px 10px;
+      background: linear-gradient(transparent, rgba(8, 10, 13, 0.94));
+    }
+
+    .mini-athlete-caption strong {
+      display: block;
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.95rem;
+      color: #fff;
+    }
+
+    .mini-athlete-caption small {
+      font-size: 0.74rem;
+      color: var(--accent-gold);
+    }
+
+    /* Sections */
+    section {
+      padding: 74px 0;
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .section-head {
+      margin-bottom: 36px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+    }
+
+    .section-kicker {
+      color: var(--accent-crimson);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+      line-height: 1.15;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      max-width: 640px;
+      font-size: 0.96rem;
+    }
+
+    /* Legends Grid */
+    .legends-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .legend-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-steel);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .legend-card:hover {
+      border-color: var(--accent-gold);
+      transform: translateY(-3px);
+    }
+
+    .legend-img-wrap {
+      height: 270px;
+      background: #101318;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .legend-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      filter: contrast(1.05) grayscale(15%);
+    }
+
+    .legend-era {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(11, 13, 16, 0.85);
+      border: 1px solid var(--border-steel);
+      color: var(--accent-gold);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+
+    .legend-body {
+      padding: 18px;
+    }
+
+    .legend-body h3 {
+      font-size: 1.25rem;
+      margin-bottom: 4px;
+    }
+
+    .legend-title-sub {
+      color: var(--accent-crimson);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .legend-body p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .legend-meta {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-steel);
+      color: var(--text-muted);
+    }
+
+    .tag-crimson {
+      background: rgba(196, 55, 44, 0.14);
+      border-color: rgba(196, 55, 44, 0.4);
+      color: #f08a82;
+    }
+
+    .tag-gold {
+      background: rgba(199, 161, 82, 0.12);
+      border-color: rgba(199, 161, 82, 0.35);
+      color: #e4c682;
+    }
+
+    .tag-steel {
+      background: rgba(95, 117, 142, 0.15);
+      border-color: rgba(95, 117, 142, 0.4);
+      color: #adc2d9;
+    }
+
+    /* Exercise Filters */
+    .filter-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-steel);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .filter-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill-btn {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-steel);
+      color: var(--text-muted);
+      padding: 8px 14px;
+      border-radius: 7px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--border-light);
+      color: var(--text-main);
+    }
+
+    .pill-btn.active {
+      background: var(--accent-crimson);
+      border-color: var(--accent-crimson);
+      color: #fff;
+    }
+
+    .pill-btn.eq-active {
+      background: var(--accent-gold);
+      border-color: var(--accent-gold);
+      color: #111;
+    }
+
+    .search-input {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-steel);
+      color: var(--text-main);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      min-width: 260px;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent-gold);
+    }
+
+    .exercise-count {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .exercise-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 18px;
+    }
+
+    .exercise-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-steel);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .exercise-card:hover {
+      border-color: var(--border-light);
+      transform: translateY(-2px);
+    }
+
+    .ex-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .ex-title {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.15rem;
+      color: var(--text-main);
+      line-height: 1.25;
+    }
+
+    .ex-vi {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .ex-specs {
+      display: grid;
+      gap: 7px;
+      font-size: 0.84rem;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-steel);
+      border-radius: 8px;
+      padding: 11px 12px;
+      margin-bottom: 12px;
+    }
+
+    .ex-spec-line strong {
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+
+    .ex-detail-btn {
+      width: 100%;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-steel);
+      color: var(--text-main);
+      padding: 8px 12px;
+      border-radius: 7px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .ex-detail-btn:hover {
+      background: var(--accent-crimson);
+      border-color: var(--accent-crimson);
+    }
+
+    /* Nutrition Calculator */
+    .nutrition-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 26px;
+      align-items: start;
+    }
+
+    .panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-steel);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .panel h3 {
+      font-size: 1.3rem;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .form-group input,
+    .form-group select {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-steel);
+      color: var(--text-main);
+      padding: 10px 12px;
+      border-radius: 7px;
+      font-size: 0.92rem;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      border-color: var(--accent-gold);
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .metric-box {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-steel);
+      border-radius: 8px;
+      padding: 14px;
+    }
+
+    .metric-box small {
+      display: block;
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .metric-box strong {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.7rem;
+      color: var(--text-main);
+    }
+
+    .metric-box .metric-sub {
+      display: block;
+      font-size: 0.8rem;
+      margin-top: 2px;
+      color: var(--accent-gold);
+    }
+
+    .macro-bars {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .macro-item-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      margin-bottom: 5px;
+    }
+
+    .macro-track {
+      height: 8px;
+      background: var(--bg-secondary);
+      border-radius: 99px;
+      overflow: hidden;
+      border: 1px solid var(--border-steel);
+    }
+
+    .macro-fill {
+      height: 100%;
+      border-radius: 99px;
+    }
+
+    .meal-samples {
+      margin-top: 26px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .meal-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-steel);
+      border-radius: 8px;
+      padding: 16px;
+    }
+
+    .meal-card h4 {
+      color: var(--accent-gold);
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+    }
+
+    .meal-card ul {
+      padding-left: 18px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .meal-card li { margin-bottom: 4px; }
+
+    /* Programs / Heavy Duty */
+    .program-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .prog-tab {
+      background: var(--bg-card);
+      border: 1px solid var(--border-steel);
+      color: var(--text-muted);
+      padding: 12px 18px;
+      border-radius: 8px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 1rem;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .prog-tab.active {
+      background: var(--accent-crimson);
+      border-color: var(--accent-crimson);
+      color: #fff;
+    }
+
+    .prog-tab:hover:not(.active) {
+      border-color: var(--accent-gold);
+      color: var(--text-main);
+    }
+
+    .heavy-duty-banner {
+      background: linear-gradient(135deg, rgba(196, 55, 44, 0.14), rgba(19, 22, 28, 0.96));
+      border: 1px solid rgba(196, 55, 44, 0.45);
+      border-radius: var(--radius);
+      padding: 22px;
+      margin-bottom: 22px;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .hd-rules {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .hd-rule-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-steel);
+      border-left: 3px solid var(--accent-gold);
+      padding: 14px;
+      border-radius: 8px;
+    }
+
+    .hd-rule-box strong {
+      display: block;
+      color: var(--accent-gold);
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+    }
+
+    .hd-rule-box p {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .split-days-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 18px;
+    }
+
+    .day-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-steel);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .day-card-head {
+      background: var(--bg-elevated);
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border-steel);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .day-card-head h4 {
+      font-size: 1.15rem;
+      color: var(--text-main);
+    }
+
+    .day-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+
+    .day-table th,
+    .day-table td {
+      padding: 10px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .day-table th {
+      color: var(--text-dim);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+    }
+
+    .day-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Lookmaxxing Section */
+    .lookmax-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+
+    .lm-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-steel);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .lm-card-num {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.85rem;
+      color: var(--accent-gold);
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .lm-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 10px;
+    }
+
+    .lm-card ul {
+      padding-left: 18px;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    .lm-card li {
+      margin-bottom: 7px;
+    }
+
+    .lm-card li strong {
+      color: var(--text-main);
+    }
+
+    .tracker-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-steel);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .tracker-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 10px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-steel);
+      padding: 11px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      transition: border-color 0.2s;
+    }
+
+    .check-item:hover {
+      border-color: var(--accent-gold);
+    }
+
+    .check-item input {
+      accent-color: var(--accent-crimson);
+      width: 17px;
+      height: 17px;
+      cursor: pointer;
+    }
+
+    .check-item.done span {
+      text-decoration: line-through;
+      color: var(--text-dim);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 7, 9, 0.82);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-content {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      max-width: 600px;
+      width: 100%;
+      padding: 26px;
+      position: relative;
+      box-shadow: var(--shadow);
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-steel);
+      color: var(--text-main);
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1.1rem;
+    }
+
+    .modal-section {
+      margin-top: 14px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-steel);
+      border-radius: 8px;
+      padding: 13px;
+      font-size: 0.9rem;
+    }
+
+    .modal-section h4 {
+      font-size: 0.95rem;
+      color: var(--accent-gold);
+      margin-bottom: 6px;
+    }
+
+    /* Footer */
+    footer {
+      background: #08090c;
+      padding: 40px 0;
+      text-align: center;
+      color: var(--text-dim);
+      font-size: 0.86rem;
+    }
+
+    footer strong {
+      color: var(--text-main);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .nutrition-layout,
+      .heavy-duty-banner {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle { display: block; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: var(--bg-secondary);
+        border-bottom: 1px solid var(--border-steel);
+        flex-direction: column;
+        padding: 16px 20px;
+        gap: 12px;
+      }
+      .nav-links.open { display: flex; }
+      .form-grid { grid-template-columns: 1fr; }
+      .search-input { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">
+        <div class="logo-mark">VTN</div>
+        <div class="logo-text">VTN <span>FITNESS LAB</span></div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#legends">Huyền Thoại</a></li>
+        <li><a href="#exercises">Bài Tập (Máy & Free Weight)</a></li>
+        <li><a href="#nutrition">Dinh Dưỡng & TDEE</a></li>
+        <li><a href="#programs">Lịch Tập & Heavy Duty</a></li>
+        <li><a href="#lookmaxxing">Lookmaxxing Lab</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge">⚡ Science-Based Hypertrophy • Heavy Duty • Aesthetics</div>
+        <h1>Xây Dựng Hình Thể Đỉnh Cao Tại <span>VTN FITNESS LAB</span></h1>
+        <p>
+          Hệ thống huấn luyện toàn diện kết hợp kho bài tập đầy đủ giữa <strong>Free Weight</strong> và <strong>Máy/Cáp</strong>, máy tính dinh dưỡng chuẩn khoa học (TDEE, BMR, BMI, Macro), giáo án <strong>Mike Mentzer Heavy Duty</strong> và lộ trình <strong>Lookmaxxing</strong> tối ưu ngoại hình toàn diện.
+        </p>
+        <div class="hero-actions">
+          <a href="#exercises" class="btn btn-primary">Khám Phá Kho Bài Tập</a>
+          <a href="#programs" class="btn btn-outline">Xem Lịch Heavy Duty</a>
+          <a href="#nutrition" class="btn btn-outline">Tính TDEE & BMI</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong id="totalExStat">48+</strong>
+            <span>Bài tập Máy & Free Weight</span>
+          </div>
+          <div class="stat-item">
+            <strong>4 Splits</strong>
+            <span>Heavy Duty, PPL, U/L, Classic</span>
+          </div>
+          <div class="stat-item">
+            <strong>100%</strong>
+            <span>Công cụ tính Macro & Lookmax</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-showcase">
+        <div class="showcase-header">
+          <span>CLASSIC PHYSIQUE & HIT ICONS</span>
+          <small style="color: var(--text-muted); font-size: 0.78rem;">Hall of Iron</small>
+        </div>
+        <div class="mini-athlete-grid">
+          <div class="mini-athlete">
+            <img
+              src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chris_Bumstead_on_Gymshark.jpg/250px-Chris_Bumstead_on_Gymshark.jpg"
+              alt="Chris Bumstead CBum"
+              referrerpolicy="no-referrer"
+              onerror="handleImgError(this, 'CBUM', '6x Mr. Olympia')"
+            >
+            <div class="mini-athlete-caption">
+              <strong>CHRIS BUMSTEAD (CBUM)</strong>
+              <small>6x Mr. Olympia Classic Physique</small>
+            </div>
+          </div>
+          <div class="mini-athlete">
+            <img
+              src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ramon-rocha-queiroz.jpg/250px-Ramon-rocha-queiroz.jpg"
+              alt="Ramon Dino"
+              referrerpolicy="no-referrer"
+              onerror="handleImgError(this, 'RAMON DINO', 'Mr. Olympia 2025')"
+            >
+            <div class="mini-athlete-caption">
+              <strong>RAMON DINO</strong>
+              <small>Arnold Classic & Olympia Champ</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BODYBUILDING LEGENDS -->
+  <section id="legends">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Inspiration & Aesthetic Standard</span>
+          <h2 class="section-title">Các Huyền Thoại Thể Hình Thế Giới</h2>
+        </div>
+        <p class="section-desc">
+          Từ tỷ lệ vàng Classic Physique của CBum & Ramon Dino đến triết lý cường độ tối đa Heavy Duty của Mike Mentzer.
+        </p>
+      </div>
+
+      <div class="legends-grid">
+        <article class="legend-card">
+          <div class="legend-img-wrap">
+            <span class="legend-era">Classic Era • Canada</span>
+            <img
+              src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chris_Bumstead_on_Gymshark.jpg/250px-Chris_Bumstead_on_Gymshark.jpg"
+              alt="Chris Bumstead"
+              referrerpolicy="no-referrer"
+              onerror="handleImgError(this, 'CBUM', '6x Mr. Olympia Classic')"
+            >
+          </div>
+          <div class="legend-body">
+            <h3>Chris Bumstead (CBum)</h3>
+            <span class="legend-title-sub">6x Mr. Olympia Classic Physique (2019–2024)</span>
+            <p>Biểu tượng hiện đại của tỷ lệ V-Taper hoàn hảo: vai rộng, eo siêu nhỏ, cơ lưng dày và bắp đùi sắc nét. Tập trung vào chuyển động kiểm soát chuẩn mực.</p>
+            <div class="legend-meta">
+              <span class="tag tag-gold">1m85 • 109kg Thi đấu</span>
+              <span class="tag">PPL / Bro Split</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="legend-card">
+          <div class="legend-img-wrap">
+            <span class="legend-era">Classic Era • Brazil</span>
+            <img
+              src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ramon-rocha-queiroz.jpg/250px-Ramon-rocha-queiroz.jpg"
+              alt="Ramon Dino"
+              referrerpolicy="no-referrer"
+              onerror="handleImgError(this, 'RAMON DINO', 'The Dinosaur from Acre')"
+            >
+          </div>
+          <div class="legend-body">
+            <h3>Ramon "Dino" Queiroz</h3>
+            <span class="legend-title-sub">Mr. Olympia 2025 & Arnold Classic 2023</span>
+            <p>Nổi danh với đôi tay và cẳng tay khổng lồ bậc nhất Classic Physique, mật độ cơ bắp dày đặc và sự lì lợm trong từng buổi tập cường độ cao.</p>
+            <div class="legend-meta">
+              <span class="tag tag-gold">1m80 • 102kg Thi đấu</span>
+              <span class="tag">Arm & Forearm King</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="legend-card">
+          <div class="legend-img-wrap">
+            <span class="legend-era">Heavy Duty • USA</span>
+            <img
+              src="https://www.greatestphysiques.com/wp-content/uploads/2016/07/MikeMentzer2.jpg"
+              alt="Mike Mentzer"
+              referrerpolicy="no-referrer"
+              onerror="handleImgError(this, 'MIKE MENTZER', 'Father of Heavy Duty')"
+            >
+          </div>
+          <div class="legend-body">
+            <h3>Mike Mentzer</h3>
+            <span class="legend-title-sub">1978 Mr. Universe (Điểm tuyệt đối 300/300)</span>
+            <p>Cha đẻ hệ thống tập <strong>Heavy Duty (HIT)</strong>: Chỉ cần 1 set làm việc chạm ngưỡng thất bại cơ hoàn toàn (Failure) và dành nhiều ngày để phục hồi siêu bù.</p>
+            <div class="legend-meta">
+              <span class="tag tag-crimson">Heavy Duty HIT</span>
+              <span class="tag">1 Working Set</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="legend-card">
+          <div class="legend-img-wrap">
+            <span class="legend-era">Golden Era & The King</span>
+            <img
+              src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Arnold_Schwarzenegger_posing_2023_%28cropped_2%29.jpg/250px-Arnold_Schwarzenegger_posing_2023_%28cropped_2%29.jpg"
+              alt="Arnold Schwarzenegger"
+              referrerpolicy="no-referrer"
+              onerror="handleImgError(this, 'ARNOLD', '7x Mr. Olympia')"
+            >
+          </div>
+          <div class="legend-body">
+            <h3>Arnold Schwarzenegger</h3>
+            <span class="legend-title-sub">7x Mr. Olympia • Biểu tượng Kỷ nguyên Vàng</span>
+            <p>Người đặt nền móng cho văn hóa gym hiện đại, nổi tiếng với lồng ngực dày, đỉnh cơ tay trước (Bicep Peak) và tinh thần kỷ luật thép: <em>"Mind-Muscle Connection"</em>.</p>
+            <div class="legend-meta">
+              <span class="tag tag-gold">High Volume</span>
+              <span class="tag">Golden Ratio</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXERCISE LIBRARY -->
+  <section id="exercises">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Biomechanics & Exercise Encyclopedia</span>
+          <h2 class="section-title">Kho Bài Tập Toàn Diện (Máy & Free Weight)</h2>
+        </div>
+        <p class="section-desc">
+          Phân tích chi tiết mẫu chuyển động, mục tiêu phát triển, nhóm cơ chính/phụ và kỹ thuật chuẩn cho từng bài tập tạ tự do lẫn máy tập.
+        </p>
+      </div>
+
+      <div class="filter-panel">
+        <div class="filter-row">
+          <div class="pill-group" id="muscleFilters">
+            <button class="pill-btn active" data-muscle="all">Tất cả nhóm cơ</button>
+            <button class="pill-btn" data-muscle="Ngực">Ngực (Chest)</button>
+            <button class="pill-btn" data-muscle="Lưng">Lưng (Back)</button>
+            <button class="pill-btn" data-muscle="Vai">Vai (Shoulders)</button>
+            <button class="pill-btn" data-muscle="Chân & Mông">Chân & Mông (Legs)</button>
+            <button class="pill-btn" data-muscle="Tay Trước">Tay Trước (Biceps)</button>
+            <button class="pill-btn" data-muscle="Tay Sau">Tay Sau (Triceps)</button>
+            <button class="pill-btn" data-muscle="Bụng & Core">Bụng & Core</button>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <div class="pill-group" id="equipmentFilters">
+            <button class="pill-btn eq-active" data-eq="all">Tất cả thiết bị</button>
+            <button class="pill-btn" data-eq="Free Weight">Free Weight (Barbell / Dumbbell / Body)</button>
+            <button class="pill-btn" data-eq="Machine / Cable">Tập Với Máy & Cáp (Machine / Cable)</button>
+          </div>
+
+          <input type="text" class="search-input" id="exerciseSearch" placeholder="Tìm tên bài tập hoặc nhóm cơ..." />
+        </div>
+      </div>
+
+      <div class="exercise-count" id="exerciseCount">Đang hiển thị 0 bài tập</div>
+      <div class="exercise-grid" id="exerciseGrid"></div>
+    </div>
+  </section>
+
+  <!-- NUTRITION & TDEE / BMI -->
+  <section id="nutrition">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Precision Nutrition Engine</span>
+          <h2 class="section-title">Chế Độ Ăn Uống & Tính Chỉ Số TDEE / BMI</h2>
+        </div>
+        <p class="section-desc">
+          Tính chính xác BMR, TDEE, BMI và phân bổ Macro (Protein / Carb / Fat) phù hợp với mục tiêu Tăng cơ, Siết mỡ hoặc Lean Physique.
+        </p>
+      </div>
+
+      <div class="nutrition-layout">
+        <div class="panel">
+          <h3>Thông Số Cơ Thể Của Bạn</h3>
+          <form id="calcForm" class="form-grid">
+            <div class="form-group">
+              <label for="gender">Giới tính</label>
+              <select id="gender">
+                <option value="male">Nam (Male)</option>
+                <option value="female">Nữ (Female)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="age">Tuổi</label>
+              <input type="number" id="age" value="22" min="14" max="85" required />
+            </div>
+
+            <div class="form-group">
+              <label for="height">Chiều cao (cm)</label>
+              <input type="number" id="height" value="175" min="120" max="230" required />
+            </div>
+
+            <div class="form-group">
+              <label for="weight">Cân nặng (kg)</label>
+              <input type="number" id="weight" value="72" min="35" max="200" step="0.5" required />
+            </div>
+
+            <div class="form-group">
+              <label for="bodyfat">% Mỡ cơ thể (Tùy chọn - nếu biết)</label>
+              <input type="number" id="bodyfat" placeholder="VD: 15 (để trống nếu chưa rõ)" min="4" max="55" step="0.5" />
+            </div>
+
+            <div class="form-group">
+              <label for="activity">Cường độ vận động</label>
+              <select id="activity">
+                <option value="1.2">Ít vận động (Văn phòng, không tập)</option>
+                <option value="1.375">Nhẹ (Tập 1–3 buổi/tuần hoặc Heavy Duty)</option>
+                <option value="1.55" selected>Trung bình (Tập gym 4–5 buổi/tuần)</option>
+                <option value="1.725">Cao (Tập nặng 6–7 buổi/tuần)</option>
+                <option value="1.9">Vận động viên (2 buổi/ngày / lao động nặng)</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <label for="goal">Mục tiêu hình thể</label>
+              <select id="goal">
+                <option value="cut">Siết mỡ / Cutting (-500 kcal) — Giữ cơ, lộ Jawline & múi bụng</option>
+                <option value="recomp">Body Recomp / Leanmaxxing (-200 kcal) — Vừa giảm mỡ vừa tăng cơ</option>
+                <option value="maintain">Giữ cân / Duy trì hiệu suất (0 kcal)</option>
+                <option value="bulk" selected>Tăng cơ sạch / Lean Bulk (+300 kcal) — Tối ưu phì đại cơ</option>
+                <option value="dirtybulk">Tăng cân nhanh (+500 kcal) — Dành cho người gầy khó tăng</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <button type="submit" class="btn btn-primary" style="width:100%;">Tính Toán Chỉ Số & Macro</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="panel">
+          <h3>Kết Quả Phân Tích Dinh Dưỡng</h3>
+          <div class="metrics-grid">
+            <div class="metric-box">
+              <small>Chỉ số BMI</small>
+              <strong id="resBmi">23.5</strong>
+              <span class="metric-sub" id="resBmiStatus">Bình thường (Cân đối)</span>
+            </div>
+            <div class="metric-box">
+              <small>BMR (Trao đổi chất cơ bản)</small>
+              <strong id="resBmr">1,710</strong>
+              <span class="metric-sub" id="resBmrFormula">kcal/ngày (Mifflin-St Jeor)</span>
+            </div>
+            <div class="metric-box">
+              <small>TDEE (Tiêu hao thực tế)</small>
+              <strong id="resTdee">2,650</strong>
+              <span class="metric-sub">kcal/ngày để giữ cân</span>
+            </div>
+            <div class="metric-box">
+              <small>Calo Mục Tiêu Khuyến Nghị</small>
+              <strong id="resTargetCal" style="color: var(--accent-crimson);">2,950</strong>
+              <span class="metric-sub" id="resTargetNote">Thặng dư +300 kcal tăng cơ</span>
+            </div>
+          </div>
+
+          <div class="macro-bars">
+            <div>
+              <div class="macro-item-head">
+                <strong>Protein (Đạm xây cơ — ~2.2g/kg)</strong>
+                <span id="macroProtein">158g (632 kcal)</span>
+              </div>
+              <div class="macro-track"><div class="macro-fill" id="barProtein" style="width: 28%; background: var(--accent-crimson);"></div></div>
+            </div>
+
+            <div>
+              <div class="macro-item-head">
+                <strong>Fat (Chất béo tốt — Hormone & Khớp)</strong>
+                <span id="macroFat">74g (666 kcal)</span>
+              </div>
+              <div class="macro-track"><div class="macro-fill" id="barFat" style="width: 24%; background: var(--accent-gold);"></div></div>
+            </div>
+
+            <div>
+              <div class="macro-item-head">
+                <strong>Carbohydrate (Tinh bột — Năng lượng tập tạ)</strong>
+                <span id="macroCarb">413g (1,652 kcal)</span>
+              </div>
+              <div class="macro-track"><div class="macro-fill" id="barCarb" style="width: 48%; background: var(--accent-steel);"></div></div>
+            </div>
+          </div>
+
+          <div style="font-size: 0.85rem; color: var(--text-muted); background: var(--bg-secondary); padding: 12px 14px; border-radius: 8px; border: 1px solid var(--border-steel);">
+            💧 <strong>Nước khuyến nghị:</strong> <span id="resWater">3.2 lít/ngày</span> &nbsp;|&nbsp;
+            🥦 <strong>Chất xơ:</strong> <span id="resFiber">35g/ngày</span><br>
+            <small style="color: var(--text-dim);">*Lưu ý: BMI chỉ mang tính tham khảo chung; người tập gym lâu năm có lượng cơ cao thường có BMI > 25 nhưng tỷ lệ mỡ vẫn thấp.</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="meal-samples">
+        <div class="meal-card">
+          <h4>Nguồn Protein Sạch (Đạm)</h4>
+          <ul>
+            <li>Ức gà, đùi gà lọc da (22–30g P / 100g chín)</li>
+            <li>Thịt bò nạc (thăn nội, thăn vai) — giàu Creatine tự nhiên</li>
+            <li>Trứng gà nguyên quả + lòng trắng trứng</li>
+            <li>Cá hồi, cá basa, cá ngừ, tôm, mực</li>
+            <li>Whey Protein Isolate / Sữa chua Hy Lạp không đường</li>
+          </ul>
+        </div>
+        <div class="meal-card">
+          <h4>Nguồn Carb Hấp Thu Tốt</h4>
+          <ul>
+            <li>Cơm trắng (ăn trước/sau tập phục hồi Glycogen nhanh)</li>
+            <li>Cơm gạo lứt, khoai lang, yến mạch (giữ no lâu khi Cut)</li>
+            <li>Bún/Phở khô, bánh mì nguyên cám</li>
+            <li>Chuối chín (giàu Kali giúp giảm tích nước mặt, chống chuột rút)</li>
+          </ul>
+        </div>
+        <div class="meal-card">
+          <h4>Fat Tốt & Vi Chất Quan Trọng</h4>
+          <ul>
+            <li>Quả bơ, dầu oliu nguyên chất, hạnh nhân, óc chó</li>
+            <li>Dầu cá Omega-3 (EPA/DHA giảm viêm khớp sau tập nặng)</li>
+            <li>Kẽm (Zinc) & Vitamin D3 + Magnesium (tối ưu Testosterone & giấc ngủ)</li>
+            <li>Rau xanh đậm (bông cải xanh, cải bó xôi, dưa leo)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKOUT PROGRAMS & HEAVY DUTY -->
+  <section id="programs">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Structured Training Splits</span>
+          <h2 class="section-title">Lịch Tập Cụ Thể & Giáo Án Heavy Duty</h2>
+        </div>
+        <p class="section-desc">
+          Lựa chọn lộ trình phù hợp với quỹ thời gian và khả năng phục hồi. Đặc biệt tích hợp hệ thống <strong>Heavy Duty</strong> huyền thoại của Mike Mentzer.
+        </p>
+      </div>
+
+      <div class="program-tabs" id="programTabs">
+        <button class="prog-tab active" data-prog="heavyduty">🔥 Heavy Duty (Mike Mentzer HIT)</button>
+        <button class="prog-tab" data-prog="ppl">⚡ Push / Pull / Legs (6 Buổi)</button>
+        <button class="prog-tab" data-prog="upperlower">⚖️ Upper / Lower (4 Buổi)</button>
+        <button class="prog-tab" data-prog="classic">🏆 Classic Physique Split (5 Buổi)</button>
+      </div>
+
+      <div id="programContent"></div>
+    </div>
+  </section>
+
+  <!-- LOOKMAXXING LAB -->
+  <section id="lookmaxxing">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Holistic Aesthetics & Self-Improvement</span>
+          <h2 class="section-title">LOOKMAXXING LAB — Lộ Trình Cho Người Mới Bắt Đầu</h2>
+        </div>
+        <p class="section-desc">
+          Tối ưu hóa ngoại hình một cách khoa học, tự nhiên và bền vững (Softmaxxing): kết hợp tỷ lệ cơ thể gym, giảm mỡ mặt, skincare, tư thế và phong thái.
+        </p>
+      </div>
+
+      <div class="lookmax-grid">
+        <article class="lm-card">
+          <span class="lm-card-num">MODULE 01 • ĐÒN BẨY LỚN NHẤT</span>
+          <h3>Leanmaxxing & Giảm Tích Nước Mặt (De-bloat)</h3>
+          <ul>
+            <li><strong>Body Fat mục tiêu (10–14%):</strong> Không có bài tập mặt nào hiệu quả bằng việc giảm mỡ toàn thân. Khi xuống dưới 14% body fat, đường viền hàm (Jawline) và xương gò má tự khắc sắc nét.</li>
+            <li><strong>Cân bằng Natri / Kali:</strong> Hạn chế đồ ăn quá mặn, đồ chiên rán, mì gói vào buổi tối. Bổ sung Kali (chuối, bơ, nước dừa) để đào thải nước thừa gây sưng mặt.</li>
+            <li><strong>Uống đủ 3–4L nước/ngày & Cắt đồ ngọt/cồn:</strong> Cồn và đường gây viêm và giữ nước dưới da mặt rất rõ rệt.</li>
+          </ul>
+        </article>
+
+        <article class="lm-card">
+          <span class="lm-card-num">MODULE 02 • CẤU TRÚC HÀM & TƯ THẾ</span>
+          <h3>Mewing Chuẩn & Chỉnh Cổ Rùa (Posture)</h3>
+          <ul>
+            <li><strong>Tư thế lưỡi (Mewing):</strong> Đặt toàn bộ thân lưỡi (kể cả phần gốc lưỡi sau) áp nhẹ lên vòm miệng trên, môi khép kín, răng hàm chạm cực nhẹ (không cắn chặt), thở hoàn toàn bằng mũi.</li>
+            <li><strong>Sửa Tech Neck (Chin Tucks):</strong> Ngồi máy tính gù lưng khiến cổ vươn ra trước, làm nọng cằm lộ rõ. Tập thu cằm về sau và kéo thẳng cột sống cổ mỗi ngày.</li>
+            <li><strong>Cảnh báo an toàn:</strong> Tuyệt đối không nhai vật quá cứng liên tục hoặc tập hàm cực đoan dễ gây lệch khớp thái dương hàm (TMJ) và phì đại cơ cắn mất cân đối.</li>
+          </ul>
+        </article>
+
+        <article class="lm-card">
+          <span class="lm-card-num">MODULE 03 • LÀN DA SẠCH KHỎE</span>
+          <h3>Skincare Khoa Học Tối Giản (AM / PM)</h3>
+          <ul>
+            <li><strong>Buổi sáng (Bảo vệ):</strong> Sữa rửa mặt dịu nhẹ → Serum Vitamin C hoặc Niacinamide (sáng da, kiềm dầu) → Kem dưỡng ẩm mỏng nhẹ → <strong>Kem chống nắng SPF 50+ PA++++</strong> (bắt buộc chống lão hóa & thâm mụn).</li>
+            <li><strong>Buổi tối (Tái tạo):</strong> Nước tẩy trang (làm sạch kem chống nắng & bụi mịn) → Sữa rửa mặt → Hoạt chất đặc trị (<strong>BHA 2%</strong> cho mụn ẩn/lỗ chân lông, hoặc <strong>Retinol/Adapalene</strong> 2–3 tối/tuần để tăng sinh Collagen) → Kem dưỡng phục hồi (B5/Ceramide).</li>
+            <li><strong>Vệ sinh:</strong> Thay vỏ gối mỗi 4–5 ngày, không sờ tay lên mặt ở phòng gym.</li>
+          </ul>
+        </article>
+
+        <article class="lm-card">
+          <span class="lm-card-num">MODULE 04 • CHỈNH CHU & PHONG THÁI</span>
+          <h3>Grooming, Tóc Tai & Vệ Sinh Cá Nhân</h3>
+          <ul>
+            <li><strong>Kiểu tóc hợp dáng mặt:</strong> Mặt tròn chọn tóc có độ phồng đỉnh đầu & fade gọn hai bên (Quiff, Pompadour ngắn, Textured Crop); mặt dài hợp Side Part rủ, Layer; mặt vuông hợp Buzz Cut hoặc Short Crew Cut.</li>
+            <li><strong>Lông mày & Râu:</strong> Tỉa gọn phần lông mày mọc thừa ở giữa (tránh nối liền) và viền dưới để ánh nhìn sắc sảo, nam tính hơn. Cạo râu sạch nếu râu mọc lởm chởm không đều.</li>
+            <li><strong>Răng miệng & Mùi hương:</strong> Đánh răng + cạo lưỡi + dùng chỉ nha khoa mỗi ngày. Chọn nước hoa phù hợp (tươi mát cho ban ngày/gym, trầm ấm cho buổi tối).</li>
+          </ul>
+        </article>
+
+        <article class="lm-card">
+          <span class="lm-card-num">MODULE 05 • GYM AESTHETICS</span>
+          <h3>Tỷ Lệ Vàng 1.618 (Frame & Neck Maxxing)</h3>
+          <ul>
+            <li><strong>Tỷ lệ Vai / Eo lý tưởng (1.618):</strong> Ưu tiên tập <strong>Vai giữa (Lateral Raises)</strong>, <strong>Xô (Lat Pulldown / Pull-up)</strong> và <strong>Ngực trên (Incline Press)</strong> để mở rộng khung xương trên trong khi giữ eo gọn.</li>
+            <li><strong>Tập Cổ an toàn (Neck Training):</strong> Một chiếc cổ cân đối với xương hàm giúp tổng thể nam tính hơn hẳn. Tập Neck Curl / Neck Extension bằng trọng lượng nhẹ hoặc khăn/đĩa tạ kiểm soát chậm (15–20 reps).</li>
+            <li><strong>Cầu vai (Traps):</strong> Tập Shrugs vừa phải giúp cổ áo đứng form đẹp hơn.</li>
+          </ul>
+        </article>
+
+        <article class="lm-card">
+          <span class="lm-card-num">MODULE 06 • PHỤC HỒI & NỘI TIẾT</span>
+          <h3>Giấc Ngủ, Ánh Sáng & Testosterone Tự Nhiên</h3>
+          <ul>
+            <li><strong>Ngủ 7.5–8.5 tiếng/ngày:</strong> Thiếu ngủ làm tăng Cortisol (gây giữ nước mặt, tích mỡ bụng) và sụt giảm Testosterone lẫn Hormone tăng trưởng (GH).</li>
+            <li><strong>Tư thế ngủ:</strong> Ưu tiên nằm ngửa giúp tránh nếp nhăn ép mặt và hạn chế mất cân đối hai bên mặt do nằm nghiêng một phía quá lâu.</li>
+            <li><strong>Thói quen buổi sáng:</strong> Tiếp xúc ánh nắng sớm 10–15 phút để thiết lập nhịp sinh học, uống nước ấm/điện giải trước khi uống cafe.</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- INTERACTIVE TRACKER -->
+      <div class="tracker-box">
+        <div class="tracker-head">
+          <div>
+            <h3 style="font-size: 1.3rem;">Checklist Thói Quen Lookmaxxing Hàng Ngày</h3>
+            <p style="font-size: 0.86rem; color: var(--text-muted);">Tick chọn các mục đã hoàn thành hôm nay (tự động lưu trên trình duyệt của bạn).</p>
+          </div>
+          <div style="display: flex; gap: 10px; align-items: center;">
+            <span class="tag tag-gold" id="trackerProgress">0 / 10 Hoàn thành</span>
+            <button class="pill-btn" id="resetTrackerBtn">Đặt lại ngày mới</button>
+          </div>
+        </div>
+        <div class="checklist-grid" id="lookmaxChecklist"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p><strong>VTN FITNESS LAB</strong> — Nền tảng Kiến thức Thể hình, Dinh dưỡng Khoa học, Heavy Duty HIT & Lookmaxxing Toàn Diện.</p>
+      <p style="margin-top: 6px;">Thiết kế chuẩn Dark Industrial Gym • Chú trọng kỹ thuật chuẩn, phục hồi thông minh và kỷ luật bền vững.</p>
+    </div>
+  </footer>
+
+  <!-- EXERCISE DETAIL MODAL -->
+  <div class="modal-backdrop" id="exModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal" aria-label="Đóng">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    // Fallback image generator if external host blocks hotlinking
+    function handleImgError(img, title, subtitle) {
+      img.onerror = null;
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#191d25"/>
+              <stop offset="100%" stop-color="#0b0d10"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="500" fill="url(#g)"/>
+          <circle cx="200" cy="185" r="72" fill="#212631" stroke="#c7a152" stroke-width="2"/>
+          <path d="M125 360 C125 290, 275 290, 275 360" fill="#212631" stroke="#3b4454" stroke-width="2"/>
+          <text x="200" y="198" text-anchor="middle" fill="#c7a152" font-family="sans-serif" font-weight="700" font-size="26">${title}</text>
+          <text x="200" y="420" text-anchor="middle" fill="#9aa3b2" font-family="sans-serif" font-size="16">${subtitle}</text>
+        </svg>`;
+      img.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    // Mobile Menu
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    // ==========================================
+    // 1. EXERCISE DATABASE (FREE WEIGHT & MACHINE)
+    // ==========================================
+    const exercises = [
+      // --- NGỰC (CHEST) ---
+      {
+        name: "Barbell Flat Bench Press",
+        vi: "Đẩy ngực ngang với thanh đòn",
+        muscle: "Ngực",
+        equipment: "Free Weight",
+        gearTag: "Barbell",
+        movement: "Đẩy ngang (Horizontal Push)",
+        goal: "Sức mạnh & Độ dày toàn bộ ngực",
+        primary: "Ngực giữa (Sternal Pectoralis Major)",
+        secondary: "Vai trước (Anterior Deltoid), Tay sau (Triceps)",
+        cues: "Khép bả vai về sau và ghìm xuống ghế (Leg drive nhẹ), hạ thanh đòn chạm nhẹ phần ngực dưới núm vú, khuỷu tay tạo góc 45–60 độ so với thân.",
+        mistakes: "Dang khuỷu tay 90° gây chấn thương khớp vai; nảy tạ trên ngực; nhấc mông khỏi ghế."
+      },
+      {
+        name: "Incline Dumbbell Press",
+        vi: "Đẩy ngực trên với tạ đơn",
+        muscle: "Ngực",
+        equipment: "Free Weight",
+        gearTag: "Dumbbell",
+        movement: "Đẩy dốc lên (Incline Push 30°)",
+        goal: "Phì đại ngực trên, tạo khung ngực đầy đặn",
+        primary: "Ngực trên (Clavicular Pectoralis)",
+        secondary: "Vai trước, Tay sau",
+        cues: "Chỉnh ghế dốc 30° (không quá 45° để tránh dồn vào vai trước), hạ tạ sâu kéo giãn ngực hết biên độ rồi đẩy lên theo hình vòng cung nhẹ.",
+        mistakes: "Ghế dốc quá cao; không hạ sâu; va hai quả tạ mạnh vào nhau ở đỉnh."
+      },
+      {
+        name: "Weighted Chest Dip",
+        vi: "Chống đẩy xà kép nghiêng người tập ngực",
+        muscle: "Ngực",
+        equipment: "Free Weight",
+        gearTag: "Bodyweight / Weighted",
+        movement: "Đẩy xuống (Decline Push)",
+        goal: "Cắt nét & phát triển ngực dưới, tăng sức mạnh thân trên",
+        primary: "Ngực dưới (Lower Pecs)",
+        secondary: "Tay sau, Vai trước",
+        cues: "Nghiêng thân người về phía trước khoảng 25–30°, mở nhẹ khuỷu tay ra ngoài, hạ xuống đến khi vai ngang khuỷu tay.",
+        mistakes: "Giữ thân quá thẳng (sẽ vào tay sau nhiều hơn); hạ quá sâu gây quá tải bao khớp vai trước."
+      },
+      {
+        name: "Flat Dumbbell Fly",
+        vi: "Ép ngực với tạ đơn trên ghế phẳng",
+        muscle: "Ngực",
+        equipment: "Free Weight",
+        gearTag: "Dumbbell",
+        movement: "Khép vai ngang (Horizontal Adduction)",
+        goal: "Cô lập & kéo giãn sợi cơ ngực tối đa",
+        primary: "Ngực giữa & rìa ngoài ngực",
+        secondary: "Vai trước, Nhị đầu (giữ khớp)",
+        cues: "Giữ khuỷu tay hơi cong cố định (~15–20°) suốt bài, mở rộng hai tay như ôm thân cây lớn để kéo giãn ngực, không biến thành bài Press.",
+        mistakes: "Dùng tạ quá nặng làm gập khuỷu tay; hạ quá sâu mất kiểm soát."
+      },
+      {
+        name: "Machine Chest Press (Converging)",
+        vi: "Đẩy ngực với máy (đòn hội tụ)",
+        muscle: "Ngực",
+        equipment: "Machine / Cable",
+        gearTag: "Machine",
+        movement: "Đẩy ngang ổn định",
+        goal: "Phì đại cơ tối đa, cực tốt cho tập tới Failure / Heavy Duty",
+        primary: "Ngực giữa",
+        secondary: "Vai trước, Tay sau",
+        cues: "Chỉnh ghế sao cho tay cầm ngang giữa ngực, giữ lưng và bả vai ép chặt vào đệm, đẩy bùng nổ và hạ chậm 3–4 giây.",
+        mistakes: "Chỉnh ghế quá thấp khiến vai bị nhún lên; rướn lưng khỏi đệm khi đẩy nặng."
+      },
+      {
+        name: "Incline Smith Machine Press",
+        vi: "Đẩy ngực trên với máy Smith",
+        muscle: "Ngực",
+        equipment: "Machine / Cable",
+        gearTag: "Smith Machine",
+        movement: "Đẩy dốc cố định quỹ đạo",
+        goal: "Tăng tạ an toàn, cô lập ngực trên không lo mất thăng bằng",
+        primary: "Ngực trên (Clavicular Head)",
+        secondary: "Vai trước, Tay sau",
+        cues: "Ghế dốc 30°, đặt vị trí hạ thanh đòn ngay dưới xương đòn (trên ngực cao), gồng chặt core và kiểm soát pha hạ tạ.",
+        mistakes: "Để thanh đòn rơi quá gần cổ hoặc quá thấp về phía bụng."
+      },
+      {
+        name: "Pec Deck Fly Machine",
+        vi: "Máy ép ngực bướm",
+        muscle: "Ngực",
+        equipment: "Machine / Cable",
+        gearTag: "Machine",
+        movement: "Khép vai ngang (Isolation)",
+        goal: "Cô lập hoàn toàn cơ ngực (Bài Pre-Exhaust chuẩn Heavy Duty)",
+        primary: "Toàn bộ cơ ngực, đặc biệt phần ngực trong",
+        secondary: "Vai trước (rất ít)",
+        cues: "Giữ ngực ưỡn lên, vai hạ thấp, siết hai tay lại chạm nhẹ và giữ 1 giây ở điểm co tối đa trước khi mở ra có kiểm soát.",
+        mistakes: "Gù vai về trước khi ép; thả tạ rơi tự do."
+      },
+      {
+        name: "High-to-Low Cable Crossover",
+        vi: "Kéo cáp ép ngực từ trên xuống",
+        muscle: "Ngực",
+        equipment: "Machine / Cable",
+        gearTag: "Cable",
+        movement: "Khép vai chéo xuống",
+        goal: "Tạo nét ngực dưới & rãnh ngực trong với lực căng liên tục",
+        primary: "Ngực dưới & Ngực trong",
+        secondary: "Vai trước",
+        cues: "Bước 1 chân lên trước để giữ thăng bằng, giữ ngực cao, kéo hai tay về phía trước hông dưới và bắt chéo nhẹ nếu muốn tăng độ siết.",
+        mistakes: "Dùng lực vung thân người để kéo; gập khuỷu tay quá nhiều."
+      },
+
+      // --- LƯNG (BACK) ---
+      {
+        name: "Conventional Barbell Deadlift",
+        vi: "Kéo tạ đòn từ sàn",
+        muscle: "Lưng",
+        equipment: "Free Weight",
+        gearTag: "Barbell",
+        movement: "Gập duỗi hông (Hip Hinge)",
+        goal: "Sức mạnh toàn thân, độ dày lưng dưới/dựng sống & cầu vai",
+        primary: "Dựng sống lưng (Erector Spinae), Mông, Đùi sau",
+        secondary: "Xô, Cầu vai, Cẳng tay, Core",
+        cues: "Thanh đòn sát ống đồng, kéo Slack (làm căng thanh đòn) trước khi nhấc, giữ lưng thẳng trung tính, đạp mạnh chân xuống sàn kết hợp đẩy hông về trước.",
+        mistakes: "Cong lưng dưới (Cat-back); giật tạ đột ngột; ngửa cổ quá mức."
+      },
+      {
+        name: "Barbell Bent-Over Row",
+        vi: "Gập người chèo tạ đòn",
+        muscle: "Lưng",
+        equipment: "Free Weight",
+        gearTag: "Barbell",
+        movement: "Kéo ngang (Horizontal Pull)",
+        goal: "Tăng độ dày lưng giữa (Mid-back thickness)",
+        primary: "Lưng giữa (Rhomboids, Mid Traps), Xô (Lats)",
+        secondary: "Tay trước, Vai sau, Dựng sống lưng",
+        cues: "Gập hông khoảng 45°, giữ lưng phẳng, kéo thanh đòn hướng về vùng rốn bằng cách dẫn khuỷu tay ra sau, ép chặt bả vai.",
+        mistakes: "Đứng quá thẳng biến thành bài Shrugs; nhún cả thân người để giật tạ."
+      },
+      {
+        name: "Pull-Up / Weighted Chin-Up",
+        vi: "Lên xà đơn (tay sấp hoặc ngửa)",
+        muscle: "Lưng",
+        equipment: "Free Weight",
+        gearTag: "Bodyweight / Weighted",
+        movement: "Kéo dọc (Vertical Pull)",
+        goal: "Mở rộng khung lưng V-Taper (Width)",
+        primary: "Cơ xô (Latissimus Dorsi), Tròn lớn (Teres Major)",
+        secondary: "Tay trước, Lưng giữa, Cẳng tay",
+        cues: "Treo người duỗi thẳng vai dưới đáy, kéo ngực hướng lên thanh xà bằng cách hạ khuỷu tay xuống hông (không chỉ kéo bằng tay).",
+        mistakes: "Đu chân lấy đà (Kipping); không xuống hết biên độ (Half-reps)."
+      },
+      {
+        name: "Single-Arm Dumbbell Row",
+        vi: "Chèo tạ đơn một tay",
+        muscle: "Lưng",
+        equipment: "Free Weight",
+        gearTag: "Dumbbell",
+        movement: "Kéo ngang đơn phương",
+        goal: "Khắc phục lệch cơ lưng hai bên, kéo giãn xô sâu",
+        primary: "Cơ xô (Lats), Lưng giữa",
+        secondary: "Vai sau, Tay trước",
+        cues: "Tì một tay và gối lên ghế, giữ lưng song song sàn, kéo tạ theo đường vòng cung nhẹ về phía túi quần (không kéo thẳng lên vai).",
+        mistakes: "Xoay vặn cột sống quá mức; nhún vai lên tai."
+      },
+      {
+        name: "Wide-Grip Lat Pulldown",
+        vi: "Kéo cáp xô rộng tay",
+        muscle: "Lưng",
+        equipment: "Machine / Cable",
+        gearTag: "Cable Machine",
+        movement: "Kéo dọc (Vertical Pull)",
+        goal: "Phát triển chiều rộng cơ xô tạo dáng V-Taper",
+        primary: "Cơ xô ngoài & Tròn lớn",
+        secondary: "Tay trước, Lưng giữa",
+        cues: "Khóa chặt đùi dưới đệm, hơi ngả lưng ~10–15°, kéo thanh đòn xuống ngang phần ngực trên, giữ 1 giây rồi thả lên kéo giãn hết xô.",
+        mistakes: "Ngả người ra sau như bài Row; kéo thanh đòn ra sau gáy (dễ chấn thương vai)."
+      },
+      {
+        name: "Seated Cable Row (Neutral Grip)",
+        vi: "Ngồi kéo cáp hẹp tay",
+        muscle: "Lưng",
+        equipment: "Machine / Cable",
+        gearTag: "Cable Machine",
+        movement: "Kéo ngang (Horizontal Pull)",
+        goal: "Tạo độ dày lưng giữa & xô dưới",
+        primary: "Lưng giữa (Rhomboids/Traps), Xô dưới",
+        secondary: "Tay trước, Vai sau",
+        cues: "Giữ thân thẳng, vươn vai nhẹ về trước để giãn cơ lưng, rồi kéo tay cầm về bụng dưới đồng thời ưỡn ngực ép bả vai lại.",
+        mistakes: "Lắc thân người ra sau quá mạnh; gù vai."
+      },
+      {
+        name: "Chest-Supported Machine Row",
+        vi: "Máy kéo lưng có đệm tựa ngực",
+        muscle: "Lưng",
+        equipment: "Machine / Cable",
+        gearTag: "Machine",
+        movement: "Kéo ngang cô lập",
+        goal: "Cô lập lưng trên/giữa tối đa mà không mỏi lưng dưới",
+        primary: "Lưng giữa, Cầu vai giữa/dưới, Vai sau",
+        secondary: "Cơ xô, Tay trước",
+        cues: "Ép chặt ngực vào đệm, không dùng đà thân người, kéo khuỷu tay ra sau hết cỡ và kiểm soát khi trả về.",
+        mistakes: "Nhấc ngực khỏi đệm để giật tạ nặng."
+      },
+      {
+        name: "Straight-Arm Cable / Nautilus Pullover",
+        vi: "Kéo cáp thẳng tay / Máy Pullover",
+        muscle: "Lưng",
+        equipment: "Machine / Cable",
+        gearTag: "Cable / Machine",
+        movement: "Duỗi vai (Shoulder Extension)",
+        goal: "Cô lập 100% cơ xô (không dính tay trước) — Bài chủ lực Heavy Duty",
+        primary: "Cơ xô (Latissimus Dorsi)",
+        secondary: "Cơ răng cưa (Serratus), Tay sau đầu dài",
+        cues: "Giữ khuỷu tay hơi gập cố định, dùng lực ép từ nách kéo thanh cáp từ trên cao xuống chạm đùi trước.",
+        mistakes: "Gập duỗi khuỷu tay biến thành bài tập tay sau."
+      },
+
+      // --- VAI (SHOULDERS) ---
+      {
+        name: "Standing Barbell Overhead Press (OHP)",
+        vi: "Đứng đẩy tạ đòn qua đầu",
+        muscle: "Vai",
+        equipment: "Free Weight",
+        gearTag: "Barbell",
+        movement: "Đẩy dọc (Vertical Push)",
+        goal: "Sức mạnh & kích thước toàn diện khối vai, ổn định Core",
+        primary: "Vai trước (Anterior Deltoid), Vai giữa",
+        secondary: "Tay sau, Ngực trên, Core",
+        cues: "Nắm tạ rộng hơn vai một chút, gồng chặt mông và bụng để không ưỡn thắt lưng, đẩy thẳng lên qua đầu (hơi né đầu ra sau rồi đưa đầu vào dưới thanh đòn).",
+        mistakes: "Ưỡn cong lưng dưới quá mức; nhún chân thành Push Press khi muốn tập Strict."
+      },
+      {
+        name: "Seated Dumbbell Shoulder Press",
+        vi: "Ngồi đẩy vai với tạ đơn",
+        muscle: "Vai",
+        equipment: "Free Weight",
+        gearTag: "Dumbbell",
+        movement: "Đẩy dọc",
+        goal: "Phì đại cơ vai cân đối hai bên",
+        primary: "Vai trước & Vai giữa",
+        secondary: "Tay sau, Cầu vai trên",
+        cues: "Chỉnh ghế dốc ~80° (gần thẳng), đưa khuỷu tay hơi chếch về trước khoảng 30° (mặt phẳng xương bả vai) để bảo vệ khớp vai.",
+        mistakes: "Bẻ khuỷu tay ngang 180° gây cấn khớp vai; hạ quá nông."
+      },
+      {
+        name: "Dumbbell Lateral Raise",
+        vi: "Dang tạ đơn sang ngang",
+        muscle: "Vai",
+        equipment: "Free Weight",
+        gearTag: "Dumbbell",
+        movement: "Dạng vai (Shoulder Abduction)",
+        goal: "Tạo độ rộng bờ vai (3D Delts & V-Taper Lookmaxxing)",
+        primary: "Vai giữa (Lateral Deltoid)",
+        secondary: "Cầu vai trên (nhẹ)",
+        cues: "Hơi nghiêng thân về trước 10°, vung tạ sang ngang và hơi chếch trước, tưởng tượng đẩy hai nắm tay ra xa hai bức tường thay vì nhấc lên cao.",
+        mistakes: "Nhún cầu vai lên tai; vung lưng lấy đà quá mạnh."
+      },
+      {
+        name: "Bent-Over Dumbbell Rear Delt Fly",
+        vi: "Gập người dang tạ tập vai sau",
+        muscle: "Vai",
+        equipment: "Free Weight",
+        gearTag: "Dumbbell",
+        movement: "Dạng vai ngang (Horizontal Abduction)",
+        goal: "Làm tròn khối vai nhìn từ góc nghiêng & cải thiện tư thế",
+        primary: "Vai sau (Posterior Deltoid)",
+        secondary: "Lưng giữa, Cầu vai giữa",
+        cues: "Gập người gần song song sàn, mở nhẹ khuỷu tay, quét tạ sang ngang theo hướng hơi chéo về sau, tránh ép chặt bả vai quá sớm.",
+        mistakes: "Dùng tạ quá nặng làm cơ lưng giữa gánh hết lực."
+      },
+      {
+        name: "Machine Shoulder Press",
+        vi: "Đẩy vai trên máy",
+        muscle: "Vai",
+        equipment: "Machine / Cable",
+        gearTag: "Machine",
+        movement: "Đẩy dọc có quỹ đạo cố định",
+        goal: "Tập trung hoàn toàn vào kích thích phì đại cơ vai tới Failure",
+        primary: "Vai trước & Vai giữa",
+        secondary: "Tay sau",
+        cues: "Chỉnh ghế sao cho tay cầm ngang tai/vai trên, giữ lưng dán chặt đệm, đẩy gần thẳng tay (không khóa cứng khớp) và hạ chậm.",
+        mistakes: "Nhấc mông hoặc ưỡn lưng rời khỏi đệm."
+      },
+      {
+        name: "Cable Lateral Raise (Single-Arm)",
+        vi: "Kéo cáp một tay sang ngang",
+        muscle: "Vai",
+        equipment: "Machine / Cable",
+        gearTag: "Cable",
+        movement: "Dạng vai với lực căng liên tục",
+        goal: "Tối ưu phát triển vai giữa từ điểm kéo giãn sâu nhất",
+        primary: "Vai giữa (Lateral Deltoid)",
+        secondary: "Cơ trên gai",
+        cues: "Đặt ròng rọc ngang tầm cổ tay/đùi, giữ tay bám vào trụ máy để cố định thân, kéo cáp ra ngang theo mặt phẳng bả vai.",
+        mistakes: "Để cáp kéo văng tay khi hạ xuống."
+      },
+      {
+        name: "Reverse Pec Deck Machine",
+        vi: "Máy ép ngược tập vai sau",
+        muscle: "Vai",
+        equipment: "Machine / Cable",
+        gearTag: "Machine",
+        movement: "Dạng vai ngang",
+        goal: "Cô lập chính xác vai sau (ổn định nhất cho người mới & pro)",
+        primary: "Vai sau (Rear Delts)",
+        secondary: "Lưng trên",
+        cues: "Ngồi quay mặt vào đệm, cầm tay cầm ngang (lòng bàn tay úp xuống hoặc trung tính), mở hai tay ra sau như đang quét rộng vòng cung.",
+        mistakes: "Ép hai bả vai vào nhau quá mạnh làm mất lực ở vai sau."
+      },
+      {
+        name: "Machine / Smith Shrugs",
+        vi: "Nhún cầu vai với máy Smith / Máy nhún",
+        muscle: "Vai",
+        equipment: "Machine / Cable",
+        gearTag: "Machine / Smith",
+        movement: "Nâng xương bả vai (Scapular Elevation)",
+        goal: "Tăng độ dày cầu vai & khung cổ nam tính",
+        primary: "Cầu vai trên (Upper Trapezius)",
+        secondary: "Cẳng tay",
+        cues: "Giữ tay thẳng, nhún thẳng vai hướng lên tai và hơi về sau, giữ 1–2 giây ở đỉnh cao nhất trước khi hạ giãn hoàn toàn.",
+        mistakes: "Xoay tròn vai (không cần thiết và dễ gây kẹt khớp vai)."
+      },
+
+      // --- CHÂN & MÔNG (LEGS & GLUTES) ---
+      {
+        name: "Barbell Back Squat",
+        vi: "Gánh tạ đòn Squat",
+        muscle: "Chân & Mông",
+        equipment: "Free Weight",
+        gearTag: "Barbell",
+        movement: "Gập gối chủ đạo (Knee Dominant)",
+        goal: "Vua bài tập thân dưới: phì đại đùi trước, mông & sức mạnh tổng thể",
+        primary: "Đùi trước (Quadriceps), Mông (Glutes)",
+        secondary: "Đùi trong (Adductors), Dựng sống lưng, Core",
+        cues: "Đặt thanh đòn chắc trên cầu vai, hít sâu gồng chặt bụng (Bracing), đẩy hông nhẹ và gập gối hạ xuống ít nhất song song sàn, đầu gối hướng theo mũi chân.",
+        mistakes: "Sập gối vào trong (Knee valgus); nhấc gót chân; cụp mông quá mức dưới đáy (Butt wink)."
+      },
+      {
+        name: "Romanian Deadlift (RDL)",
+        vi: "Kéo tạ đòn / tạ đơn tập đùi sau & mông",
+        muscle: "Chân & Mông",
+        equipment: "Free Weight",
+        gearTag: "Barbell / Dumbbell",
+        movement: "Gập duỗi hông (Hip Hinge)",
+        goal: "Phát triển đùi sau (Hamstrings) và mông tròn dày",
+        primary: "Đùi sau (Hamstrings), Mông lớn (Glutes)",
+        secondary: "Lưng dưới, Cẳng tay",
+        cues: "Đầu gối hơi chùng cố định (~15°), đẩy mông thẳng về phía sau tường cho đến khi thấy đùi sau căng hết cỡ (thường dưới đầu gối một chút), rồi siết mông đẩy hông tiến về trước.",
+        mistakes: "Hạ quá sâu bằng cách cong lưng dưới; gập gối nhiều biến thành Squat."
+      },
+      {
+        name: "Bulgarian Split Squat",
+        vi: "Squat một chân đặt sau lên ghế",
+        muscle: "Chân & Mông",
+        equipment: "Free Weight",
+        gearTag: "Dumbbell / Bodyweight",
+        movement: "Đạp chân đơn phương (Unilateral)",
+        goal: "Cân bằng sức mạnh hai chân, siết mông & giọt nước đùi trước",
+        primary: "Đùi trước, Mông",
+        secondary: "Đùi sau, Core giữ thăng bằng",
+        cues: "Đặt mu bàn chân sau lên ghế, đổ nhẹ thân người về trước 15° (vào mông) hoặc giữ thẳng hơn (vào đùi trước), hạ gối sau hướng xuống sàn.",
+        mistakes: "Đặt hai chân thẳng một hàng trên một đường thẳng gây mất thăng bằng."
+      },
+      {
+        name: "45° Leg Press Machine",
+        vi: "Máy đạp đùi nghiêng 45 độ",
+        muscle: "Chân & Mông",
+        equipment: "Machine / Cable",
+        gearTag: "Machine",
+        movement: "Đạp hai chân (Compound)",
+        goal: "Tải nặng an toàn phát triển khối đùi trước đồ sộ",
+        primary: "Đùi trước (Quadriceps)",
+        secondary: "Mông, Đùi trong",
+        cues: "Đặt chân thấp hơn một chút để ưu tiên đùi trước (hoặc cao hơn để vào mông/đùi sau), giữ lưng dưới & mông dán chặt vào đệm ghế, không khóa cứng khớp gối ở đỉnh.",
+        mistakes: "Khóa khớp gối thẳng tắp ở đỉnh; hạ sâu quá mức làm mông nhấc khỏi ghế."
+      },
+      {
+        name: "Hack Squat Machine",
+        vi: "Máy Hack Squat",
+        muscle: "Chân & Mông",
+        equipment: "Machine / Cable",
+        gearTag: "Machine",
+        movement: "Gập gối sâu tối đa",
+        goal: "Cô lập đùi trước cực mạnh — bài tủ của CBum & các VĐV Classic Physique",
+        primary: "Đùi trước (đặc biệt vùng VMO / giọt nước)",
+        secondary: "Mông",
+        cues: "Ép lưng chặt vào đệm, hạ xuống hết biên độ (gập gối sâu tối đa có kiểm soát), đạp mạnh qua giữa bàn chân.",
+        mistakes: "Nhấc gót chân; không xuống đủ sâu."
+      },
+      {
+        name: "Leg Extension Machine",
+        vi: "Máy đá đùi trước",
+        muscle: "Chân & Mông",
+        equipment: "Machine / Cable",
+        gearTag: "Machine",
+        movement: "Duỗi gối (Knee Extension)",
+        goal: "Cắt nét & cô lập 4 đầu đùi trước (Bài Pre-exhaustion trong Heavy Duty)",
+        primary: "Đùi trước (Rectus Femoris & Vastus)",
+        secondary: "Không đáng kể",
+        cues: "Chỉnh đệm gối khớp trục xoay của máy với đầu gối, nắm chặt tay cầm hai bên để ghìm mông xuống ghế, duỗi thẳng giữ 1 giây rồi hạ chậm 3 giây.",
+        mistakes: "Đá văng quá nhanh dùng quán tính; nhấc mông khỏi ghế."
+      },
+      {
+        name: "Lying / Seated Leg Curl Machine",
+        vi: "Máy móc đùi sau (nằm hoặc ngồi)",
+        muscle: "Chân & Mông",
+        equipment: "Machine / Cable",
+        gearTag: "Machine",
+        movement: "Gập gối (Knee Flexion)",
+        goal: "Phát triển độ dày đùi sau (Seated Leg Curl kích thích dài cơ tối ưu hơn)",
+        primary: "Đùi sau (Hamstrings)",
+        secondary: "Bắp chân (Gastrocnemius)",
+        cues: "Ghìm chặt hông xuống ghế (không nhổng mông khi móc tạ ở máy nằm), kéo gót chân về sát mông hết cỡ rồi thả giãn chậm.",
+        mistakes: "Nhổng hông lên khi kéo nặng; thả tạ quá nhanh."
+      },
+      {
+        name: "Standing / Seated Calf Raise Machine",
+        vi: "Máy nhún bắp chân (đứng hoặc ngồi)",
+        muscle: "Chân & Mông",
+        equipment: "Machine / Cable",
+        gearTag: "Machine",
+        movement: "Duỗi cổ chân (Plantar Flexion)",
+        goal: "Phát triển bắp chuối cân đối với đùi",
+        primary: "Bắp chân (Gastrocnemius khi đứng, Soleus khi ngồi)",
+        secondary: "Gân Achilles",
+        cues: "Hạ gót chân xuống thấp nhất và DỪNG 1–2 giây ở đáy để triệt tiêu độ nảy đàn hồi của gân Achilles, rồi nhón cao hết cỡ giữ 1 giây.",
+        mistakes: "Nhún nhấp nhô quá nhanh (bouncing) khiến cơ bắp chân không nhận đủ lực."
+      },
+
+      // --- TAY TRƯỚC (BICEPS) ---
+      {
+        name: "Standing Barbell / EZ-Bar Curl",
+        vi: "Đứng cuốn thanh đòn tập tay trước",
+        muscle: "Tay Trước",
+        equipment: "Free Weight",
+        gearTag: "Barbell / EZ-Bar",
+        movement: "Gập khuỷu tay (Elbow Flexion)",
+        goal: "Tăng khối lượng tổng thể bắp tay trước",
+        primary: "Nhị đầu cánh tay (Biceps Brachii)",
+        secondary: "Cơ cánh tay (Brachialis), Cẳng tay",
+        cues: "Khóa cố định khuỷu tay sát hai bên sườn, cuộn tạ lên siết mạnh đỉnh cơ, hạ xuống kiểm soát hết biên độ.",
+        mistakes: "Đưa khuỷu tay vung quá nhiều về trước; ưỡn lưng ngả người lấy đà."
+      },
+      {
+        name: "Incline Dumbbell Curl",
+        vi: "Ngồi ghế dốc cuốn tạ đơn",
+        muscle: "Tay Trước",
+        equipment: "Free Weight",
+        gearTag: "Dumbbell",
+        movement: "Gập khuỷu trong tư thế duỗi vai",
+        goal: "Kéo giãn tối đa đầu dài nhị đầu tạo đỉnh bắp tay (Bicep Peak)",
+        primary: "Đầu dài Biceps (Long Head)",
+        secondary: "Cẳng tay",
+        cues: "Chỉnh ghế dốc 45–60°, thả hai tay xuôi thẳng đứng ra sau thân người, giữ khuỷu tay cố định hướng xuống sàn khi cuốn tạ lên.",
+        mistakes: "Đưa khuỷu tay tiến về phía trước thân khi cuốn lên."
+      },
+      {
+        name: "Dumbbell Hammer Curl",
+        vi: "Cuốn tạ đơn kiểu búa",
+        muscle: "Tay Trước",
+        equipment: "Free Weight",
+        gearTag: "Dumbbell",
+        movement: "Gập khuỷu tay cầm trung tính",
+        goal: "Làm dày bắp tay nhìn từ phía trước & phát triển cẳng tay (kiểu Ramon Dino)",
+        primary: "Cơ Brachialis, Cánh tay quay (Brachioradialis)",
+        secondary: "Biceps Brachii",
+        cues: "Giữ lòng bàn tay hướng vào thân người suốt chuyển động, kiểm soát nhịp hạ tạ không vung.",
+        mistakes: "Vung người; xoay cổ tay giữa chừng."
+      },
+      {
+        name: "Preacher Curl Machine",
+        vi: "Máy cuốn tay trước trên ghế Preacher",
+        muscle: "Tay Trước",
+        equipment: "Machine / Cable",
+        gearTag: "Machine",
+        movement: "Gập khuỷu cô lập khóa vai",
+        goal: "Loại bỏ hoàn toàn ăn gian (cheating), siết đầu ngắn tay trước",
+        primary: "Đầu ngắn Biceps (Short Head) & Brachialis",
+        secondary: "Cẳng tay",
+        cues: "Đặt nách tì sát vào đỉnh đệm, duỗi tay gần thẳng hoàn toàn ở đáy có kiểm soát (không giật), cuốn lên điểm siết tối đa.",
+        mistakes: "Nhấc nách/vai khỏi đệm; thả rơi tạ ở phần cuối dễ căng gân nhị đầu."
+      },
+      {
+        name: "Bayesian Cable Curl",
+        vi: "Đứng quay lưng kéo cáp tay trước",
+        muscle: "Tay Trước",
+        equipment: "Machine / Cable",
+        gearTag: "Cable",
+        movement: "Gập khuỷu với lực căng đều ở điểm duỗi sâu",
+        goal: "Kích thích phì đại tay trước vượt trội nhờ lực kéo liên tục",
+        primary: "Đầu dài & toàn bộ Biceps",
+        secondary: "Cẳng tay",
+        cues: "Đứng quay lưng lại máy cáp đặt ở nấc thấp nhất, bước lên 1 bước để cánh tay hơi kéo ra sau thân, giữ khuỷu tay cố định rồi cuốn lên.",
+        mistakes: "Bước quá gần máy khiến mất góc kéo giãn."
+      },
+
+      // --- TAY SAU (TRICEPS) ---
+      {
+        name: "Close-Grip Barbell Bench Press",
+        vi: "Đẩy tạ đòn nắm hẹp tập tay sau",
+        muscle: "Tay Sau",
+        equipment: "Free Weight",
+        gearTag: "Barbell",
+        movement: "Đẩy ngang hẹp khuỷu",
+        goal: "Bài Compound tải tạ nặng nhất cho kích thước tay sau",
+        primary: "Cơ tam đầu (Triceps - cả 3 đầu)",
+        secondary: "Ngực trong, Vai trước",
+        cues: "Nắm rộng bằng vai (không quá sát nhau tránh đau cổ tay), ép khuỷu tay sát thân người khi hạ thanh đòn chạm ngực dưới.",
+        mistakes: "Nắm hai tay chạm vào nhau gây áp lực cổ tay; mở khuỷu tay sang ngang."
+      },
+      {
+        name: "EZ-Bar Skullcrusher (Lying Extension)",
+        vi: "Nằm đẩy/hạ thanh đòn cong qua trán",
+        muscle: "Tay Sau",
+        equipment: "Free Weight",
+        gearTag: "EZ-Bar",
+        movement: "Duỗi khuỷu tay (Elbow Extension)",
+        goal: "Tạo độ dày cho đầu dài cơ tam đầu",
+        primary: "Đầu dài & Đầu giữa Triceps",
+        secondary: "Cẳng tay",
+        cues: "Nghiêng cánh tay hơi chếch về phía sau đầu (~15° thay vì thẳng đứng 90°) để giữ lực căng ở đỉnh, hạ thanh tạ về phía sau đỉnh đầu để kéo giãn sâu.",
+        mistakes: "Mở toạc hai khuỷu tay ra ngoài; hạ quá nhanh về trán."
+      },
+      {
+        name: "Overhead Dumbbell Tricep Extension",
+        vi: "Ngồi đưa tạ đơn qua đầu tập tay sau",
+        muscle: "Tay Sau",
+        equipment: "Free Weight",
+        gearTag: "Dumbbell",
+        movement: "Duỗi khuỷu qua đầu",
+        goal: "Phát triển đầu dài tay sau (chiếm 2/3 kích thước tay sau)",
+        primary: "Đầu dài Triceps (Long Head)",
+        secondary: "Core ổn định",
+        cues: "Giữ khuỷu tay khép gọn hướng lên trần nhà, hạ tạ sâu ra sau gáy hết biên độ trước khi đẩy duỗi thẳng tay.",
+        mistakes: "Đưa khuỷu tay chúi về trước quá nhiều; ưỡn thắt lưng."
+      },
+      {
+        name: "Cable Tricep Pushdown (Rope / V-Bar)",
+        vi: "Đẩy cáp tay sau (dây thừng hoặc thanh V)",
+        muscle: "Tay Sau",
+        equipment: "Machine / Cable",
+        gearTag: "Cable",
+        movement: "Duỗi khuỷu tay xuôi thân",
+        goal: "Tạo nét hình móng ngựa (Đầu ngoài & đầu trong Triceps)",
+        primary: "Đầu ngoài (Lateral Head) & Đầu giữa Triceps",
+        secondary: "Vai (giữ ổn định)",
+        cues: "Khóa chặt khuỷu tay sát hai bên sườn, đẩy xuống thẳng hết tay (tách nhẹ hai đầu dây thừng ra ngoài ở cuối biên độ), trả lên đến khi cẳng tay chạm nhẹ bắp tay trước.",
+        mistakes: "Đưa khuỷu tay di chuyển lên xuống theo cáp; đè thân người lên thanh kéo."
+      },
+      {
+        name: "Overhead Cable Tricep Extension",
+        vi: "Kéo cáp tay sau qua đầu",
+        muscle: "Tay Sau",
+        equipment: "Machine / Cable",
+        gearTag: "Cable",
+        movement: "Duỗi khuỷu qua đầu với cáp",
+        goal: "Bài tập tốt nhất về mặt sinh cơ học cho đầu dài tay sau",
+        primary: "Đầu dài Triceps",
+        secondary: "Core",
+        cues: "Đặt ròng rọc ngang tầm hông hoặc vai, quay lưng lại máy, bước chân trước sau giữ thăng bằng, duỗi thẳng hai tay về phía trước/trên.",
+        mistakes: "Để khuỷu tay loe quá rộng."
+      },
+      {
+        name: "Machine Tricep Dip",
+        vi: "Máy nhấn tay sau ngồi ghế",
+        muscle: "Tay Sau",
+        equipment: "Machine / Cable",
+        gearTag: "Machine",
+        movement: "Đẩy xuống cô lập",
+        goal: "Tải nặng an toàn cho toàn bộ tay sau, cực hợp Drop set / Heavy Duty",
+        primary: "Toàn bộ 3 đầu Triceps",
+        secondary: "Ngực dưới, Vai trước (ít)",
+        cues: "Ngồi thẳng lưng áp đệm, xoay tay cầm vào hẹp nếu có tùy chọn, ép khuỷu tay ra sau thay vì sang ngang, nhấn hết biên độ.",
+        mistakes: "Nhún vai cao lên khi trả tạ về."
+      },
+
+      // --- BỤNG & CORE (ABS & CORE) ---
+      {
+        name: "Hanging Leg Raise",
+        vi: "Treo xà nâng chân tập bụng",
+        muscle: "Bụng & Core",
+        equipment: "Free Weight",
+        gearTag: "Bodyweight",
+        movement: "Gập cột sống từ dưới lên (Posterior Pelvic Tilt)",
+        goal: "Phát triển vùng bụng dưới & siết core toàn diện",
+        primary: "Cơ bụng thẳng (Rectus Abdominis - phần dưới)",
+        secondary: "Gập hông (Hip Flexors), Cẳng tay",
+        cues: "Không chỉ đá chân lên 90°, hãy CUỘN xương chậu hướng lên về phía ngực để thực sự dùng cơ bụng thay vì chỉ dùng cơ gập hông.",
+        mistakes: "Đu đưa người lấy đà; chỉ nâng chân ngang hông mà không cuộn mông."
+      },
+      {
+        name: "Ab Wheel Rollout",
+        vi: "Lăn con lăn tập bụng",
+        muscle: "Bụng & Core",
+        equipment: "Free Weight",
+        gearTag: "Ab Wheel",
+        movement: "Chống duỗi cột sống (Anti-Extension)",
+        goal: "Tăng sức mạnh core sâu & độ dày múi bụng",
+        primary: "Toàn bộ thành bụng & Core sâu (Transverse Abdominis)",
+        secondary: "Cơ xô, Vai",
+        cues: "Cuộn nhẹ xương chậu (hơi gù nhẹ lưng trên kiểu Hollow Body), siết chặt mông và bụng trước khi lăn ra, tuyệt đối không để võng lưng dưới.",
+        mistakes: "Võng thắt lưng (gây đau lưng dưới); đẩy hông ra sau quá nhiều khi kéo về."
+      },
+      {
+        name: "Kneeling Cable Crunch",
+        vi: "Quỳ kéo cáp gập bụng",
+        muscle: "Bụng & Core",
+        equipment: "Machine / Cable",
+        gearTag: "Cable",
+        movement: "Gập cột sống có kháng lực (Spinal Flexion)",
+        goal: "Tăng độ dày & nổi khối 6 múi rõ rệt (Progressive Overload được)",
+        primary: "Cơ bụng thẳng (Rectus Abdominis)",
+        secondary: "Cơ liên sườn",
+        cues: "Quỳ cố định hông (không ngồi lên gót chân khi gập), giữ hai tay cầm dây thừng sát hai bên thái dương, CUỘN tròn cột sống hướng khuỷu tay về phía giữa đùi.",
+        mistakes: "Gập tại khớp hông (lưng vẫn thẳng đuột) khiến lực vào hông thay vì bụng."
+      },
+      {
+        name: "Machine Ab Crunch",
+        vi: "Máy gập bụng ngồi",
+        muscle: "Bụng & Core",
+        equipment: "Machine / Cable",
+        gearTag: "Machine",
+        movement: "Gập cột sống có tải trọng",
+        goal: "Cô lập cơ bụng an toàn, dễ tăng mức tạ từng tuần",
+        primary: "Cơ bụng thẳng",
+        secondary: "Cơ liên sườn",
+        cues: "Thở hết hơi ra khi gập bụng để cơ bụng co siết sâu nhất, giữ 1 giây ở điểm cuối rồi thả chậm.",
+        mistakes: "Kéo tay và vai thay vì cuộn phần xương sườn về phía xương chậu."
+      }
+    ];
+
+    document.getElementById('totalExStat').textContent = exercises.length + '+';
+
+    let currentMuscle = 'all';
+    let currentEq = 'all';
+    let currentSearch = '';
+
+    const exerciseGrid = document.getElementById('exerciseGrid');
+    const exerciseCount = document.getElementById('exerciseCount');
+
+    function renderExercises() {
+      const filtered = exercises.filter(ex => {
+        const matchMuscle = currentMuscle === 'all' || ex.muscle === currentMuscle;
+        const matchEq = currentEq === 'all' || ex.equipment === currentEq;
+        const q = currentSearch.trim().toLowerCase();
+        const matchSearch = !q ||
+          ex.name.toLowerCase().includes(q) ||
+          ex.vi.toLowerCase().includes(q) ||
+          ex.primary.toLowerCase().includes(q) ||
+          ex.movement.toLowerCase().includes(q);
+        return matchMuscle && matchEq && matchSearch;
+      });
+
+      exerciseCount.textContent = `Đang hiển thị ${filtered.length} / ${exercises.length} bài tập (${currentEq === 'all' ? 'Máy & Free Weight' : currentEq})`;
+
+      if (filtered.length === 0) {
+        exerciseGrid.innerHTML = `<div style="grid-column:1/-1; padding: 36px; text-align:center; background: var(--bg-card); border-radius: 10px; border: 1px solid var(--border-steel); color: var(--text-muted);">Không tìm thấy bài tập phù hợp với bộ lọc hiện tại.</div>`;
+        return;
+      }
+
+      exerciseGrid.innerHTML = filtered.map((ex) => {
+        const eqClass = ex.equipment === 'Free Weight' ? 'tag-gold' : 'tag-steel';
+        const originalIdx = exercises.indexOf(ex);
+        return `
+          <article class="exercise-card">
+            <div>
+              <div class="ex-top">
+                <div>
+                  <h3 class="ex-title">${ex.name}</h3>
+                  <div class="ex-vi">${ex.vi}</div>
+                </div>
+                <span class="tag ${eqClass}">${ex.gearTag}</span>
+              </div>
+              <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px;">
+                <span class="tag tag-crimson">${ex.muscle}</span>
+                <span class="tag">${ex.equipment}</span>
+              </div>
+              <div class="ex-specs">
+                <div class="ex-spec-line"><strong>Chuyển động:</strong> ${ex.movement}</div>
+                <div class="ex-spec-line"><strong>Mục tiêu:</strong> ${ex.goal}</div>
+                <div class="ex-spec-line"><strong>Cơ chính:</strong> ${ex.primary}</div>
+                <div class="ex-spec-line"><strong>Cơ phụ:</strong> ${ex.secondary}</div>
+              </div>
+            </div>
+            <button class="ex-detail-btn" onclick="openExModal(${originalIdx})">Xem Kỹ Thuật & Lỗi Cần Tránh</button>
+          </article>
+        `;
+      }).join('');
+    }
+
+    document.querySelectorAll('#muscleFilters .pill-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#muscleFilters .pill-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentMuscle = btn.dataset.muscle;
+        renderExercises();
+      });
+    });
+
+    document.querySelectorAll('#equipmentFilters .pill-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#equipmentFilters .pill-btn').forEach(b => b.classList.remove('eq-active'));
+        btn.classList.add('eq-active');
+        currentEq = btn.dataset.eq;
+        renderExercises();
+      });
+    });
+
+    document.getElementById('exerciseSearch').addEventListener('input', (e) => {
+      currentSearch = e.target.value;
+      renderExercises();
+    });
+
+    // Modal
+    const exModal = document.getElementById('exModal');
+    const modalBody = document.getElementById('modalBody');
+    document.getElementById('closeModal').addEventListener('click', () => exModal.classList.remove('open'));
+    exModal.addEventListener('click', (e) => {
+      if (e.target === exModal) exModal.classList.remove('open');
+    });
+
+    window.openExModal = function(idx) {
+      const ex = exercises[idx];
+      modalBody.innerHTML = `
+        <span class="tag tag-crimson" style="margin-bottom:8px;">${ex.muscle} • ${ex.equipment} (${ex.gearTag})</span>
+        <h2 style="font-size:1.7rem; line-height:1.15; margin-bottom:4px;">${ex.name}</h2>
+        <p style="color:var(--text-muted); margin-bottom:14px;">${ex.vi}</p>
+        <div class="modal-section">
+          <h4>Phân Tích Sinh Cơ Học</h4>
+          <p><strong>Mẫu chuyển động:</strong> ${ex.movement}</p>
+          <p><strong>Mục tiêu:</strong> ${ex.goal}</p>
+          <p><strong>Nhóm cơ chính tác động:</strong> ${ex.primary}</p>
+          <p><strong>Nhóm cơ phụ hỗ trợ:</strong> ${ex.secondary}</p>
+        </div>
+        <div class="modal-section">
+          <h4>Kỹ Thuật Thực Hiện Chuẩn (Form Cues)</h4>
+          <p>${ex.cues}</p>
+        </div>
+        <div class="modal-section" style="border-left: 3px solid var(--accent-crimson);">
+          <h4 style="color:#f08a82;">Lỗi Phổ Biến Cần Tránh</h4>
+          <p>${ex.mistakes}</p>
+        </div>
+      `;
+      exModal.classList.add('open');
+    };
+
+    renderExercises();
+
+    // ==========================================
+    // 2. NUTRITION / TDEE / BMR / BMI CALCULATOR
+    // ==========================================
+    const calcForm = document.getElementById('calcForm');
+
+    function calculateNutrition() {
+      const gender = document.getElementById('gender').value;
+      const age = parseFloat(document.getElementById('age').value) || 22;
+      const height = parseFloat(document.getElementById('height').value) || 175;
+      const weight = parseFloat(document.getElementById('weight').value) || 72;
+      const bfInput = parseFloat(document.getElementById('bodyfat').value);
+      const activity = parseFloat(document.getElementById('activity').value) || 1.55;
+      const goal = document.getElementById('goal').value;
+
+      // BMI
+      const hMeters = height / 100;
+      const bmi = weight / (hMeters * hMeters);
+      let bmiStatus = '';
+      if (bmi < 18.5) bmiStatus = 'Thiếu cân (Nên tăng cân & cơ)';
+      else if (bmi < 23) bmiStatus = 'Bình thường (Chuẩn châu Á)';
+      else if (bmi < 25) bmiStatus = 'Hơi thừa nhẹ / Có cơ bắp';
+      else if (bmi < 30) bmiStatus = 'Thừa cân (Hoặc lượng cơ lớn)';
+      else bmiStatus = 'Béo phì (Nên ưu tiên cắt giảm mỡ)';
+
+      // BMR: Katch-McArdle if body fat provided, else Mifflin-St Jeor
+      let bmr = 0;
+      let formulaName = '';
+      if (!isNaN(bfInput) && bfInput >= 4 && bfInput <= 55) {
+        const lbm = weight * (1 - bfInput / 100);
+        bmr = 370 + (21.6 * lbm);
+        formulaName = 'kcal/ngày (Katch-McArdle)';
+      } else {
+        bmr = (10 * weight) + (6.25 * height) - (5 * age) + (gender === 'male' ? 5 : -161);
+        formulaName = 'kcal/ngày (Mifflin-St Jeor)';
+      }
+
+      const tdee = bmr * activity;
+
+      let calAdjust = 0;
+      let targetNote = '';
+      let proteinPerKg = 2.1;
+
+      if (goal === 'cut') {
+        calAdjust = -500;
+        targetNote = 'Thâm hụt -500 kcal (Giảm ~0.5kg mỡ/tuần)';
+        proteinPerKg = 2.3; // higher protein when cutting
+      } else if (goal === 'recomp') {
+        calAdjust = -200;
+        targetNote = 'Thâm hụt nhẹ -200 kcal (Siết gọn & giữ cơ)';
+        proteinPerKg = 2.2;
+      } else if (goal === 'maintain') {
+        calAdjust = 0;
+        targetNote = 'Duy trì cân nặng & tối ưu hiệu suất tập';
+        proteinPerKg = 2.0;
+      } else if (goal === 'bulk') {
+        calAdjust = 300;
+        targetNote = 'Thặng dư +300 kcal (Tăng cơ sạch ít tích mỡ)';
+        proteinPerKg = 2.1;
+      } else {
+        calAdjust = 500;
+        targetNote = 'Thặng dư +500 kcal (Tăng cân nhanh)';
+        proteinPerKg = 2.0;
+      }
+
+      const targetCal = Math.max(1200, Math.round(tdee + calAdjust));
+
+      // Macros
+      const proteinG = Math.round(weight * proteinPerKg);
+      const proteinCal = proteinG * 4;
+
+      const fatCal = Math.round(targetCal * 0.25);
+      const fatG = Math.round(fatCal / 9);
+
+      const remainingCal = Math.max(200, targetCal - proteinCal - (fatG * 9));
+      const carbG = Math.round(remainingCal / 4);
+      const carbCal = carbG * 4;
+
+      const totalMacroCal = proteinCal + (fatG * 9) + carbCal;
+      const pPct = Math.round((proteinCal / totalMacroCal) * 100);
+      const fPct = Math.round(((fatG * 9) / totalMacroCal) * 100);
+      const cPct = 100 - pPct - fPct;
+
+      const waterLiters = (weight * 0.042).toFixed(1);
+      const fiberG = Math.round((targetCal / 1000) * 14);
+
+      document.getElementById('resBmi').textContent = bmi.toFixed(1);
+      document.getElementById('resBmiStatus').textContent = bmiStatus;
+      document.getElementById('resBmr').textContent = Math.round(bmr).toLocaleString('vi-VN');
+      document.getElementById('resBmrFormula').textContent = formulaName;
+      document.getElementById('resTdee').textContent = Math.round(tdee).toLocaleString('vi-VN');
+      document.getElementById('resTargetCal').textContent = targetCal.toLocaleString('vi-VN');
+      document.getElementById('resTargetNote').textContent = targetNote;
+
+      document.getElementById('macroProtein').textContent = `${proteinG}g (${proteinCal} kcal • ${pPct}%)`;
+      document.getElementById('macroFat').textContent = `${fatG}g (${fatG * 9} kcal • ${fPct}%)`;
+      document.getElementById('macroCarb').textContent = `${carbG}g (${carbCal} kcal • ${cPct}%)`;
+
+      document.getElementById('barProtein').style.width = pPct + '%';
+      document.getElementById('barFat').style.width = fPct + '%';
+      document.getElementById('barCarb').style.width = cPct + '%';
+
+      document.getElementById('resWater').textContent = `${waterLiters} lít/ngày`;
+      document.getElementById('resFiber').textContent = `${fiberG}g/ngày`;
+    }
+
+    calcForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      calculateNutrition();
+    });
+    calculateNutrition();
+
+    // ==========================================
+    // 3. WORKOUT PROGRAMS (HEAVY DUTY & OTHERS)
+    // ==========================================
+    const programsData = {
+      heavyduty: {
+        html: `
+          <div class="heavy-duty-banner">
+            <div>
+              <span class="tag tag-crimson" style="margin-bottom:8px;">Mike Mentzer Ideal Routine (1993) & HIT Philosophy</span>
+              <h3 style="font-size:1.7rem; margin-bottom:8px;">Triết Lý Tập Luyện HEAVY DUTY (High Intensity Training)</h3>
+              <p style="font-size:0.92rem; color:var(--text-muted);">
+                Được phát triển bởi <strong>Mike Mentzer</strong> (1978 Mr. Universe) trên nền tảng HIT của Arthur Jones. Triết lý cốt lõi: <em>"Cơ bắp chỉ cần một kích thích đủ mạnh để phát triển; tập thêm sau điểm kích thích đó không giúp to hơn mà chỉ phá hủy khả năng phục hồi."</em> Mỗi buổi chỉ kéo dài 30–45 phút, xoay vòng với thời gian nghỉ <strong>tối thiểu 72–96 giờ (hoặc 4–7 ngày)</strong> giữa các buổi tập.
+              </p>
+            </div>
+            <div style="background: rgba(11,13,16,0.7); border:1px solid var(--border-steel); border-radius:8px; padding:16px; font-size:0.86rem;">
+              <strong style="color:var(--accent-gold); display:block; margin-bottom:8px;">QUY TẮC THÉP HEAVY DUTY:</strong>
+              <ul style="padding-left:16px; color:var(--text-muted);">
+                <li><strong>1 Working Set duy nhất:</strong> Chỉ tính 1 hiệp chính chạm ngưỡng thất bại cơ hoàn toàn (<em>Momentary Muscular Failure</em>) sau 1–2 hiệp khởi động nhẹ.</li>
+                <li><strong>Tempo 4-1-2:</strong> 4 giây hạ tạ (Eccentric), 1 giây giữ siết đỉnh, 2 giây nâng (không giật quán tính).</li>
+                <li><strong>Pre-Exhaustion Superset:</strong> Tập 1 bài cô lập tới Failure rồi chuyển NGAY (0–5 giây nghỉ) sang bài phức hợp (Compound).</li>
+                <li><strong>Tần suất thưa:</strong> Nghỉ hoàn toàn 4–7 ngày giữa các buổi để hệ thần kinh trung ương & cơ bắp siêu bù.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="hd-rules">
+            <div class="hd-rule-box">
+              <strong>1. Brief (Ngắn gọn)</strong>
+              <p>Tổng thời gian buổi tập dưới 45 phút để tránh tăng Cortisol dị hóa cơ.</p>
+            </div>
+            <div class="hd-rule-box">
+              <strong>2. Intense (Cường độ cực đại)</strong>
+              <p>Đẩy đến khi không thể hoàn thành thêm 1 rep chuẩn form nào nữa (Failure), kết hợp Forced Reps hoặc Rest-Pause.</p>
+            </div>
+            <div class="hd-rule-box">
+              <strong>3. Infrequent (Thưa thớt)</strong>
+              <p>Lịch xoay vòng 4 buổi chia đều trong 16–20 ngày (trung bình 4–5 ngày tập 1 buổi, hoặc tối thiểu 72h nghỉ).</p>
+            </div>
+            <div class="hd-rule-box">
+              <strong>4. Progressive Overload</strong>
+              <p>Ghi chép từng buổi: khi vượt quá ngưỡng rep mục tiêu (VD >10 reps), tăng tạ 5–10% ở buổi kế tiếp.</p>
+            </div>
+          </div>
+
+          <div class="split-days-grid">
+            <div class="day-card">
+              <div class="day-card-head">
+                <h4>Buổi 1: Ngực & Lưng</h4>
+                <span class="tag tag-crimson">Nghỉ 4–5 ngày sau buổi</span>
+              </div>
+              <table class="day-table">
+                <thead><tr><th>Bài Tập</th><th>Hiệp chính</th><th>Kỹ thuật HIT</th></tr></thead>
+                <tbody>
+                  <tr><td>Pec Deck Fly / DB Fly</td><td>1 x 6–10</td><td>Pre-exhaust tới Failure, chuyển ngay 👇</td></tr>
+                  <tr><td>↳ Incline Smith / Bench Press</td><td>1 x 1–3</td><td>Superset (0s nghỉ), chạm Failure</td></tr>
+                  <tr><td>Nautilus / Cable Pullover</td><td>1 x 6–10</td><td>Cô lập xô tới Failure, chuyển ngay 👇</td></tr>
+                  <tr><td>↳ Close-Grip Palms-Up Pulldown</td><td>1 x 6–10</td><td>Superset kéo xô + tay trước</td></tr>
+                  <tr><td>Barbell Deadlift / Bent Row</td><td>1 x 6–10</td><td>Nghỉ 2–3p trước khi vào bài này</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="day-card">
+              <div class="day-card-head">
+                <h4>Buổi 2: Chân & Bụng</h4>
+                <span class="tag tag-crimson">Nghỉ 4–7 ngày sau buổi</span>
+              </div>
+              <table class="day-table">
+                <thead><tr><th>Bài Tập</th><th>Hiệp chính</th><th>Kỹ thuật HIT</th></tr></thead>
+                <tbody>
+                  <tr><td>Leg Extension Machine</td><td>1 x 8–12</td><td>Giữ đỉnh 1s, Pre-exhaust 👇</td></tr>
+                  <tr><td>↳ 45° Leg Press / Squat</td><td>1 x 8–12</td><td>Superset ngay không nghỉ</td></tr>
+                  <tr><td>Lying / Seated Leg Curl</td><td>1 x 8–12</td><td>Hạ chậm 4s tới Failure</td></tr>
+                  <tr><td>Standing Calf Raise Machine</td><td>1 x 12–15</td><td>Dừng 2s ở đáy, siết 2s ở đỉnh</td></tr>
+                  <tr><td>Kneeling Cable / Machine Crunch</td><td>1 x 12–15</td><td>Cuộn chặt bụng tới Failure</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="day-card">
+              <div class="day-card-head">
+                <h4>Buổi 3: Vai & Tay</h4>
+                <span class="tag tag-crimson">Nghỉ 4–5 ngày sau buổi</span>
+              </div>
+              <table class="day-table">
+                <thead><tr><th>Bài Tập</th><th>Hiệp chính</th><th>Kỹ thuật HIT</th></tr></thead>
+                <tbody>
+                  <tr><td>Dumbbell / Cable Lateral Raise</td><td>1 x 6–10</td><td>Vai giữa tới Failure (hạ chậm)</td></tr>
+                  <tr><td>Reverse Pec Deck / Rear Fly</td><td>1 x 6–10</td><td>Cô lập vai sau chuẩn form</td></tr>
+                  <tr><td>Barbell / Preacher Machine Curl</td><td>1 x 6–10</td><td>Không vung lưng, giữ đỉnh 1s</td></tr>
+                  <tr><td>Cable Tricep Pushdown</td><td>1 x 6–10</td><td>Pre-exhaust tay sau, chuyển ngay 👇</td></tr>
+                  <tr><td>↳ Weighted / Machine Dips</td><td>1 x 3–5</td><td>Superset tới thất bại hoàn toàn</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="day-card">
+              <div class="day-card-head">
+                <h4>Biến Thể: Consolidated Routine (1998)</h4>
+                <span class="tag tag-gold">Siêu Tối Giản (1–2 buổi/tuần)</span>
+              </div>
+              <table class="day-table">
+                <thead><tr><th>Buổi</th><th>Bài Tập Compound Tối Thượng</th><th>Set x Rep</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Buổi A</strong></td><td>Barbell Squat (hoặc Leg Press)</td><td>1 x 8–12 (Failure)</td></tr>
+                  <tr><td><strong>Buổi A</strong></td><td>Close-Grip Palms-Up Pulldown</td><td>1 x 6–10 (Failure)</td></tr>
+                  <tr><td><strong>Buổi B</strong></td><td>Conventional Deadlift</td><td>1 x 6–10 (Failure)</td></tr>
+                  <tr><td><strong>Buổi B</strong></td><td>Weighted Dips (hoặc Incline Press)</td><td>1 x 6–10 (Failure)</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `
+      },
+
+      ppl: {
+        html: `
+          <div class="split-days-grid">
+            <div class="day-card">
+              <div class="day-card-head"><h4>Push (Đẩy: Ngực, Vai, Tay Sau)</h4><span class="tag tag-gold">Thứ 2 & Thứ 5</span></div>
+              <table class="day-table">
+                <thead><tr><th>Bài Tập</th><th>Set x Rep</th><th>Thiết bị</th></tr></thead>
+                <tbody>
+                  <tr><td>Incline Dumbbell Press</td><td>3 x 8–10</td><td>Free Weight</td></tr>
+                  <tr><td>Machine Chest Press</td><td>3 x 10–12</td><td>Machine</td></tr>
+                  <tr><td>Pec Deck Fly / Cable Fly</td><td>3 x 12–15</td><td>Machine/Cable</td></tr>
+                  <tr><td>Machine / DB Shoulder Press</td><td>3 x 8–10</td><td>Tùy chọn</td></tr>
+                  <tr><td>Cable Lateral Raise</td><td>4 x 12–15</td><td>Cable</td></tr>
+                  <tr><td>Cable Tricep Pushdown + Overhead Ext</td><td>3 x 10–12</td><td>Cable</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="day-card">
+              <div class="day-card-head"><h4>Pull (Kéo: Lưng, Vai Sau, Tay Trước)</h4><span class="tag tag-gold">Thứ 3 & Thứ 6</span></div>
+              <table class="day-table">
+                <thead><tr><th>Bài Tập</th><th>Set x Rep</th><th>Thiết bị</th></tr></thead>
+                <tbody>
+                  <tr><td>Wide-Grip Lat Pulldown / Pull-Up</td><td>3 x 8–12</td><td>Cable / Body</td></tr>
+                  <tr><td>Chest-Supported Machine Row</td><td>3 x 8–10</td><td>Machine</td></tr>
+                  <tr><td>Seated Cable Row (Hẹp tay)</td><td>3 x 10–12</td><td>Cable</td></tr>
+                  <tr><td>Reverse Pec Deck Machine</td><td>3 x 12–15</td><td>Machine</td></tr>
+                  <tr><td>Incline Dumbbell Curl</td><td>3 x 10–12</td><td>Free Weight</td></tr>
+                  <tr><td>Dumbbell Hammer Curl</td><td>3 x 10–12</td><td>Free Weight</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="day-card">
+              <div class="day-card-head"><h4>Legs (Chân, Mông & Bụng)</h4><span class="tag tag-gold">Thứ 4 & Thứ 7</span></div>
+              <table class="day-table">
+                <thead><tr><th>Bài Tập</th><th>Set x Rep</th><th>Thiết bị</th></tr></thead>
+                <tbody>
+                  <tr><td>Barbell Back Squat / Hack Squat</td><td>3 x 6–10</td><td>Free / Machine</td></tr>
+                  <tr><td>Romanian Deadlift (RDL)</td><td>3 x 8–10</td><td>Free Weight</td></tr>
+                  <tr><td>Leg Extension Machine</td><td>3 x 12–15</td><td>Machine</td></tr>
+                  <tr><td>Seated Leg Curl Machine</td><td>3 x 10–12</td><td>Machine</td></tr>
+                  <tr><td>Standing Calf Raise Machine</td><td>4 x 12–15</td><td>Machine</td></tr>
+                  <tr><td>Kneeling Cable Crunch</td><td>3 x 12–15</td><td>Cable</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `
+      },
+
+      upperlower: {
+        html: `
+          <div class="split-days-grid">
+            <div class="day-card">
+              <div class="day-card-head"><h4>Upper A (Thân Trên — Sức mạnh)</h4><span class="tag tag-steel">Thứ 2</span></div>
+              <table class="day-table">
+                <thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead>
+                <tbody>
+                  <tr><td>Flat Barbell Bench Press</td><td>3 x 6–8</td></tr>
+                  <tr><td>Barbell Bent-Over Row</td><td>3 x 6–8</td></tr>
+                  <tr><td>Seated DB Shoulder Press</td><td>3 x 8–10</td></tr>
+                  <tr><td>Wide-Grip Lat Pulldown</td><td>3 x 10–12</td></tr>
+                  <tr><td>Barbell Curl + Skullcrusher (Superset)</td><td>3 x 10–12</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="day-card">
+              <div class="day-card-head"><h4>Lower A (Thân Dưới — Đùi Trước)</h4><span class="tag tag-steel">Thứ 3</span></div>
+              <table class="day-table">
+                <thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead>
+                <tbody>
+                  <tr><td>Barbell Back Squat</td><td>3 x 6–8</td></tr>
+                  <tr><td>Romanian Deadlift</td><td>3 x 8–10</td></tr>
+                  <tr><td>45° Leg Press Machine</td><td>3 x 10–12</td></tr>
+                  <tr><td>Lying Leg Curl Machine</td><td>3 x 10–12</td></tr>
+                  <tr><td>Standing Calf Raise + Hanging Leg Raise</td><td>3 x 12–15</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="day-card">
+              <div class="day-card-head"><h4>Upper B (Thân Trên — Phì đại)</h4><span class="tag tag-steel">Thứ 5</span></div>
+              <table class="day-table">
+                <thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead>
+                <tbody>
+                  <tr><td>Incline Smith Machine Press</td><td>3 x 8–12</td></tr>
+                  <tr><td>Chest-Supported Machine Row</td><td>3 x 10–12</td></tr>
+                  <tr><td>Pec Deck Fly + Reverse Pec Deck</td><td>3 x 12–15</td></tr>
+                  <tr><td>Cable Lateral Raise</td><td>4 x 12–15</td></tr>
+                  <tr><td>Preacher Curl Machine + Cable Pushdown</td><td>3 x 10–12</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="day-card">
+              <div class="day-card-head"><h4>Lower B (Thân Dưới — Đùi Sau & Mông)</h4><span class="tag tag-steel">Thứ 6</span></div>
+              <table class="day-table">
+                <thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead>
+                <tbody>
+                  <tr><td>Conventional Deadlift / Heavy RDL</td><td>3 x 5–8</td></tr>
+                  <tr><td>Hack Squat Machine</td><td>3 x 8–12</td></tr>
+                  <tr><td>Bulgarian Split Squat</td><td>3 x 10/chân</td></tr>
+                  <tr><td>Leg Extension + Seated Leg Curl</td><td>3 x 12–15</td></tr>
+                  <tr><td>Seated Calf Raise + Cable Crunch</td><td>3 x 15</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `
+      },
+
+      classic: {
+        html: `
+          <div class="split-days-grid">
+            <div class="day-card">
+              <div class="day-card-head"><h4>Ngày 1: Ngực & Bụng (CBum Style)</h4><span class="tag tag-gold">Thứ 2</span></div>
+              <table class="day-table">
+                <thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead>
+                <tbody>
+                  <tr><td>Incline Dumbbell Press</td><td>4 x 8–10</td></tr>
+                  <tr><td>Machine Chest Press</td><td>3 x 10–12</td></tr>
+                  <tr><td>Pec Deck Fly (Giữ đỉnh 1s)</td><td>3 x 12–15</td></tr>
+                  <tr><td>Weighted Chest Dips</td><td>3 x 10–12</td></tr>
+                  <tr><td>Hanging Leg Raise + Cable Crunch</td><td>3 x 15</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="day-card">
+              <div class="day-card-head"><h4>Ngày 2: Lưng & Cầu Vai</h4><span class="tag tag-gold">Thứ 3</span></div>
+              <table class="day-table">
+                <thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead>
+                <tbody>
+                  <tr><td>Pull-Up / Close-Grip Pulldown</td><td>4 x 8–12</td></tr>
+                  <tr><td>Single-Arm DB Row</td><td>3 x 10/bên</td></tr>
+                  <tr><td>Chest-Supported Row Machine</td><td>3 x 10–12</td></tr>
+                  <tr><td>Straight-Arm Cable Pullover</td><td>3 x 12–15</td></tr>
+                  <tr><td>Machine Shrugs (Cầu vai)</td><td>3 x 12–15</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="day-card">
+              <div class="day-card-head"><h4>Ngày 3: Chân Toàn Diện</h4><span class="tag tag-gold">Thứ 4</span></div>
+              <table class="day-table">
+                <thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead>
+                <tbody>
+                  <tr><td>Leg Extension (Làm nóng & pre-pump)</td><td>3 x 15</td></tr>
+                  <tr><td>Hack Squat Machine</td><td>4 x 8–10</td></tr>
+                  <tr><td>45° Leg Press</td><td>3 x 10–12</td></tr>
+                  <tr><td>Romanian Deadlift + Seated Leg Curl</td><td>3 x 10–12</td></tr>
+                  <tr><td>Standing & Seated Calf Raise</td><td>4 x 15</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="day-card">
+              <div class="day-card-head"><h4>Ngày 4: Vai 3D & Cổ</h4><span class="tag tag-gold">Thứ 6</span></div>
+              <table class="day-table">
+                <thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead>
+                <tbody>
+                  <tr><td>Seated DB / Machine Shoulder Press</td><td>4 x 8–10</td></tr>
+                  <tr><td>Dumbbell Lateral Raise (Drop set cuối)</td><td>4 x 12–15</td></tr>
+                  <tr><td>Cable Lateral Raise</td><td>3 x 15</td></tr>
+                  <tr><td>Reverse Pec Deck Machine</td><td>4 x 12–15</td></tr>
+                  <tr><td>Neck Curl (Nhẹ, kiểm soát)</td><td>2 x 15–20</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="day-card">
+              <div class="day-card-head"><h4>Ngày 5: Tay Khổng Lồ (Ramon Dino Style)</h4><span class="tag tag-gold">Thứ 7</span></div>
+              <table class="day-table">
+                <thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead>
+                <tbody>
+                  <tr><td>EZ-Bar Curl + Close-Grip Bench</td><td>3 x 8–10</td></tr>
+                  <tr><td>Incline DB Curl + Overhead Cable Ext</td><td>3 x 10–12</td></tr>
+                  <tr><td>Preacher Curl Machine + Cable Pushdown</td><td>3 x 12</td></tr>
+                  <tr><td>Dumbbell Hammer Curl (Dày tay & cẳng tay)</td><td>4 x 12</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `
+      }
+    };
+
+    const programContent = document.getElementById('programContent');
+    function renderProgram(key) {
+      programContent.innerHTML = programsData[key].html;
+    }
+
+    document.querySelectorAll('#programTabs .prog-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('#programTabs .prog-tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        renderProgram(tab.dataset.prog);
+      });
+    });
+
+    renderProgram('heavyduty');
+
+    // ==========================================
+    // 4. LOOKMAXXING INTERACTIVE CHECKLIST
+    // ==========================================
+    const lookmaxTasks = [
+      "Uống đủ 3–3.5 lít nước + hạn chế muối/đường buổi tối (De-bloat mặt)",
+      "Skincare Sáng: Rửa mặt + Vitamin C/Niacinamide + Kem chống nắng SPF 50+",
+      "Skincare Tối: Tẩy trang + Rửa mặt + Dưỡng ẩm / Treatment (BHA hoặc Retinol)",
+      "Ăn đủ Protein (~2g/kg) & kiểm soát Calo theo mục tiêu Lean Body Fat (10–14%)",
+      "Tập Mewing chuẩn (lưỡi áp vòm miệng, thở mũi) & Chin Tucks 3 phút sửa cổ rùa",
+      "Tắm nắng buổi sáng 10–15 phút để tối ưu nhịp sinh học & Testosterone",
+      "Chăm sóc răng miệng: Đánh răng + Cạo lưỡi + Chỉ nha khoa",
+      "Tập Gym đúng lịch (ưu tiên Vai giữa, Xô, Ngực trên tạo khung V-Taper)",
+      "Grooming: Kiểm tra tóc, tỉa gọn lông mày thừa, giữ mùi hương sạch sẽ",
+      "Ngủ đủ 7.5–8.5 tiếng (ưu tiên nằm ngửa để tránh lệch & ép nếp nhăn mặt)"
+    ];
+
+    const checklistEl = document.getElementById('lookmaxChecklist');
+    const trackerProgress = document.getElementById('trackerProgress');
+    const STORAGE_KEY = 'vtn_fitness_lookmax_v1';
+
+    let checkedState = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+    if (checkedState.length !== lookmaxTasks.length) {
+      checkedState = new Array(lookmaxTasks.length).fill(false);
+    }
+
+    function renderChecklist() {
+      const doneCount = checkedState.filter(Boolean).length;
+      trackerProgress.textContent = `${doneCount} / ${lookmaxTasks.length} Hoàn thành`;
+
+      checklistEl.innerHTML = lookmaxTasks.map((task, i) => `
+        <label class="check-item ${checkedState[i] ? 'done' : ''}">
+          <input type="checkbox" ${checkedState[i] ? 'checked' : ''} data-idx="${i}">
+          <span>${task}</span>
+        </label>
+      `).join('');
+
+      checklistEl.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+        cb.addEventListener('change', (e) => {
+          const idx = parseInt(e.target.dataset.idx, 10);
+          checkedState[idx] = e.target.checked;
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedState));
+          renderChecklist();
+        });
+      });
+    }
+
+    document.getElementById('resetTrackerBtn').addEventListener('click', () => {
+      checkedState = new Array(lookmaxTasks.length).fill(false);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedState));
+      renderChecklist();
+    });
+
+    renderChecklist();
+  </script>
+</body>
+</html>
+```
+
+---
