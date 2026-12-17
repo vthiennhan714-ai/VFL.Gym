@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VTN FITNESS LAB | Thể Hình & Lookmaxxing</title>
+  <title>VTN FITNESS LAB | Thể Hình, Tự Động Lên Thực Đơn, Heavy Duty, Max 753 & Lookmax</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
@@ -30,42 +30,24 @@
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--bg-primary);
-      color: var(--text-main);
-      line-height: 1.6;
-      overflow-x: hidden;
+      background-color: var(--bg-primary); color: var(--text-main); line-height: 1.6; overflow-x: hidden;
     }
-
-    h1, h2, h3, h4, .brand-font {
-      font-family: 'Oswald', sans-serif;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-    }
-
+    h1, h2, h3, h4, .brand-font { font-family: 'Oswald', sans-serif; letter-spacing: 0.03em; text-transform: uppercase; }
     ::-webkit-scrollbar { width: 8px; }
     ::-webkit-scrollbar-track { background: var(--bg-primary); }
     ::-webkit-scrollbar-thumb { background: var(--border-steel); border-radius: 4px; }
     ::-webkit-scrollbar-thumb:hover { background: var(--accent-crimson); }
-
     .container { width: 100%; max-width: 1260px; margin: 0 auto; padding: 0 20px; }
 
     /* Navbar */
-    .navbar {
-      position: sticky; top: 0; z-index: 1000;
-      background: rgba(11, 13, 16, 0.94);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border-steel);
-    }
+    .navbar { position: sticky; top: 0; z-index: 1000; background: rgba(11, 13, 16, 0.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-steel); }
     .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 70px; }
     .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text-main); }
     .logo-mark {
-      width: 40px; height: 40px;
-      background: linear-gradient(135deg, var(--accent-crimson), #7a1f18);
-      border: 1px solid rgba(255,255,255,0.12);
-      border-radius: 8px; display: grid; place-items: center;
+      width: 40px; height: 40px; background: linear-gradient(135deg, var(--accent-crimson), #7a1f18);
+      border: 1px solid rgba(255,255,255,0.12); border-radius: 8px; display: grid; place-items: center;
       font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 1.15rem; color: #fff;
     }
     .logo-text { font-family: 'Oswald', sans-serif; font-size: 1.38rem; font-weight: 700; letter-spacing: 0.06em; }
@@ -73,39 +55,29 @@
     .nav-links { display: flex; gap: 16px; list-style: none; }
     .nav-links a {
       color: var(--text-muted); text-decoration: none; font-size: 0.82rem; font-weight: 600;
-      text-transform: uppercase; letter-spacing: 0.04em; transition: color 0.2s;
-      padding: 6px 0; border-bottom: 2px solid transparent; white-space: nowrap;
+      text-transform: uppercase; letter-spacing: 0.04em; transition: color 0.2s; padding: 6px 0; border-bottom: 2px solid transparent; white-space: nowrap;
     }
     .nav-links a:hover { color: var(--text-main); border-bottom-color: var(--accent-crimson); }
-    .menu-toggle {
-      display: none; background: none; border: 1px solid var(--border-steel);
-      color: var(--text-main); padding: 8px 12px; border-radius: 6px; cursor: pointer; font-size: 1rem;
-    }
+    .menu-toggle { display: none; background: none; border: 1px solid var(--border-steel); color: var(--text-main); padding: 8px 12px; border-radius: 6px; cursor: pointer; font-size: 1rem; }
 
     /* Hero */
     .hero {
       position: relative; padding: 72px 0 60px;
-      background:
-        radial-gradient(circle at 80% 20%, rgba(196, 55, 44, 0.14), transparent 45%),
-        radial-gradient(circle at 15% 80%, rgba(199, 161, 82, 0.08), transparent 45%),
-        linear-gradient(180deg, #0e1116 0%, var(--bg-primary) 100%);
+      background: radial-gradient(circle at 80% 20%, rgba(196, 55, 44, 0.14), transparent 45%), radial-gradient(circle at 15% 80%, rgba(199, 161, 82, 0.08), transparent 45%), linear-gradient(180deg, #0e1116 0%, var(--bg-primary) 100%);
       border-bottom: 1px solid var(--border-steel);
     }
     .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px; align-items: center; }
     .hero-badge {
-      display: inline-flex; align-items: center; gap: 8px; background: var(--bg-card);
-      border: 1px solid var(--border-steel); color: var(--accent-gold); padding: 6px 14px;
-      border-radius: 999px; font-size: 0.78rem; font-weight: 600; text-transform: uppercase;
-      letter-spacing: 0.08em; margin-bottom: 18px;
+      display: inline-flex; align-items: center; gap: 8px; background: var(--bg-card); border: 1px solid var(--border-steel);
+      color: var(--accent-gold); padding: 6px 14px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 18px;
     }
     .hero h1 { font-size: clamp(2.3rem, 4.8vw, 3.7rem); line-height: 1.08; margin-bottom: 18px; }
     .hero h1 span { color: var(--accent-crimson); }
-    .hero p { color: var(--text-muted); font-size: 1.03rem; max-width: 600px; margin-bottom: 28px; }
+    .hero p { color: var(--text-muted); font-size: 1.02rem; max-width: 600px; margin-bottom: 28px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 34px; }
     .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 11px 20px; border-radius: 8px; font-weight: 600; font-size: 0.9rem;
-      text-decoration: none; cursor: pointer; border: 1px solid transparent; transition: all 0.2s ease;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 20px; border-radius: 8px;
+      font-weight: 600; font-size: 0.9rem; text-decoration: none; cursor: pointer; border: 1px solid transparent; transition: all 0.2s ease;
     }
     .btn-primary { background: var(--accent-crimson); color: #fff; }
     .btn-primary:hover { background: var(--accent-crimson-hover); transform: translateY(-1px); }
@@ -181,7 +153,7 @@
     .ex-detail-btn { width: 100%; background: var(--bg-elevated); border: 1px solid var(--border-steel); color: var(--text-main); padding: 8px 12px; border-radius: 7px; font-size: 0.83rem; font-weight: 600; cursor: pointer; transition: background 0.2s; }
     .ex-detail-btn:hover { background: var(--accent-crimson); border-color: var(--accent-crimson); }
 
-    /* Nutrition & Photo Tracker */
+    /* Nutrition & Auto Meal Planner */
     .nutrition-layout { display: grid; grid-template-columns: 1fr 1.1fr; gap: 26px; align-items: start; }
     .panel { background: var(--bg-card); border: 1px solid var(--border-steel); border-radius: var(--radius); padding: 24px; }
     .panel h3 { font-size: 1.3rem; margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--border-steel); }
@@ -203,118 +175,79 @@
     .macro-track { height: 8px; background: var(--bg-secondary); border-radius: 99px; overflow: hidden; border: 1px solid var(--border-steel); }
     .macro-fill { height: 100%; border-radius: 99px; transition: width 0.3s ease; }
 
-    .meal-samples { margin-top: 26px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
-    .meal-card { background: var(--bg-secondary); border: 1px solid var(--border-steel); border-radius: 8px; padding: 16px; }
-    .meal-card h4 { color: var(--accent-gold); margin-bottom: 8px; font-size: 1.05rem; }
-    .meal-card ul { padding-left: 18px; font-size: 0.86rem; color: var(--text-muted); }
-    .meal-card li { margin-bottom: 4px; }
+    /* Auto Meal Plan Panel */
+    .meal-planner-box {
+      margin-top: 28px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-steel);
+      border-top: 3px solid var(--accent-gold);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .planner-controls {
+      display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: flex-end;
+      padding-bottom: 18px; margin-bottom: 18px; border-bottom: 1px solid var(--border-steel);
+    }
+    .planner-select-group { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+    .planner-diagnosis {
+      background: var(--bg-secondary); border: 1px solid var(--border-steel); border-left: 3px solid var(--accent-crimson);
+      border-radius: 8px; padding: 14px 16px; margin-bottom: 18px; font-size: 0.88rem; color: var(--text-muted);
+    }
+    .planner-diagnosis strong { color: var(--text-main); }
+    .generated-meals-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+    .gen-meal-card {
+      background: var(--bg-secondary); border: 1px solid var(--border-steel); border-radius: 10px; padding: 16px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+    }
+    .gen-meal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; border-bottom: 1px solid var(--border-steel); padding-bottom: 8px; }
+    .gen-meal-head h4 { font-size: 1.08rem; color: var(--accent-gold); line-height: 1.2; }
+    .gen-meal-items { list-style: none; display: grid; gap: 6px; font-size: 0.86rem; color: var(--text-main); }
+    .gen-meal-items li { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px dashed rgba(44,51,64,0.6); padding-bottom: 4px; }
+    .gen-meal-items li span.amt { color: var(--accent-gold); font-weight: 600; white-space: nowrap; }
+    .gen-meal-footer { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; padding-top: 6px; }
+    .log-meal-mini-btn {
+      background: var(--bg-elevated); border: 1px solid var(--border-light); color: var(--text-main);
+      padding: 6px 11px; border-radius: 6px; font-size: 0.78rem; font-weight: 600; cursor: pointer; transition: all 0.2s;
+    }
+    .log-meal-mini-btn:hover { background: var(--accent-crimson); border-color: var(--accent-crimson); }
+    .planner-summary-bar {
+      margin-top: 16px; background: var(--bg-elevated); border: 1px solid var(--border-steel);
+      border-radius: 8px; padding: 12px 16px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; font-size: 0.88rem;
+    }
 
     /* Photo Calorie Scanner */
     .snap-dropzone {
-      border: 2px dashed var(--border-light);
-      border-radius: 10px;
-      background: var(--bg-secondary);
-      min-height: 230px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 18px;
-      position: relative;
-      overflow: hidden;
-      margin-bottom: 14px;
-      transition: border-color 0.2s;
+      border: 2px dashed var(--border-light); border-radius: 10px; background: var(--bg-secondary);
+      min-height: 230px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 18px; position: relative; overflow: hidden; margin-bottom: 14px; transition: border-color 0.2s;
     }
     .snap-dropzone.dragover { border-color: var(--accent-gold); background: rgba(199, 161, 82, 0.06); }
-    .snap-preview-img {
-      max-width: 100%;
-      max-height: 280px;
-      border-radius: 8px;
-      object-fit: contain;
-      display: none;
-    }
-    .snap-video {
-      width: 100%;
-      max-height: 280px;
-      border-radius: 8px;
-      background: #000;
-      display: none;
-    }
+    .snap-preview-img { max-width: 100%; max-height: 280px; border-radius: 8px; object-fit: contain; display: none; }
+    .snap-video { width: 100%; max-height: 280px; border-radius: 8px; background: #000; display: none; }
     .snap-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
-    .ai-config-box {
-      background: var(--bg-secondary);
-      border: 1px solid var(--border-steel);
-      border-radius: 8px;
-      padding: 14px;
-      margin-bottom: 14px;
-      font-size: 0.85rem;
-    }
+    .ai-config-box { background: var(--bg-secondary); border: 1px solid var(--border-steel); border-radius: 8px; padding: 14px; margin-bottom: 14px; font-size: 0.85rem; }
     .quick-food-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-    .food-chip {
-      background: var(--bg-elevated);
-      border: 1px solid var(--border-steel);
-      color: var(--text-muted);
-      padding: 5px 10px;
-      border-radius: 6px;
-      font-size: 0.78rem;
-      cursor: pointer;
-      transition: all 0.15s;
-    }
+    .food-chip { background: var(--bg-elevated); border: 1px solid var(--border-steel); color: var(--text-muted); padding: 5px 10px; border-radius: 6px; font-size: 0.78rem; cursor: pointer; transition: all 0.15s; }
     .food-chip:hover { border-color: var(--accent-gold); color: var(--text-main); }
-
-    .scan-result-box {
-      background: var(--bg-secondary);
-      border: 1px solid var(--border-light);
-      border-left: 3px solid var(--accent-gold);
-      border-radius: 8px;
-      padding: 16px;
-      margin-bottom: 18px;
-    }
+    .scan-result-box { background: var(--bg-secondary); border: 1px solid var(--border-light); border-left: 3px solid var(--accent-gold); border-radius: 8px; padding: 16px; margin-bottom: 18px; }
     .portion-pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 12px; }
-    .portion-btn {
-      background: var(--bg-elevated); border: 1px solid var(--border-steel);
-      color: var(--text-muted); padding: 5px 10px; border-radius: 6px; font-size: 0.8rem; cursor: pointer;
-    }
+    .portion-btn { background: var(--bg-elevated); border: 1px solid var(--border-steel); color: var(--text-muted); padding: 5px 10px; border-radius: 6px; font-size: 0.8rem; cursor: pointer; }
     .portion-btn.active { background: var(--accent-gold); color: #111; border-color: var(--accent-gold); font-weight: 700; }
-
     .food-log-list { display: grid; gap: 10px; max-height: 360px; overflow-y: auto; }
-    .food-log-item {
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
-      background: var(--bg-secondary); border: 1px solid var(--border-steel);
-      border-radius: 8px; padding: 10px 12px;
-    }
+    .food-log-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--bg-secondary); border: 1px solid var(--border-steel); border-radius: 8px; padding: 10px 12px; }
     .food-log-left { display: flex; align-items: center; gap: 12px; }
-    .food-log-thumb {
-      width: 52px; height: 52px; border-radius: 7px; object-fit: cover;
-      border: 1px solid var(--border-steel); background: var(--bg-elevated); flex-shrink: 0;
-    }
-    .delete-log-btn {
-      background: none; border: 1px solid var(--border-steel); color: var(--text-muted);
-      width: 30px; height: 30px; border-radius: 6px; cursor: pointer; flex-shrink: 0;
-    }
+    .food-log-thumb { width: 52px; height: 52px; border-radius: 7px; object-fit: cover; border: 1px solid var(--border-steel); background: var(--bg-elevated); flex-shrink: 0; }
+    .delete-log-btn { background: none; border: 1px solid var(--border-steel); color: var(--text-muted); width: 30px; height: 30px; border-radius: 6px; cursor: pointer; flex-shrink: 0; }
     .delete-log-btn:hover { border-color: var(--accent-crimson); color: #f08a82; }
 
     /* Programs */
     .program-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
-    .prog-tab {
-      background: var(--bg-card); border: 1px solid var(--border-steel); color: var(--text-muted);
-      padding: 12px 18px; border-radius: 8px; font-family: 'Oswald', sans-serif; font-size: 1rem;
-      letter-spacing: 0.04em; cursor: pointer; transition: all 0.2s;
-    }
+    .prog-tab { background: var(--bg-card); border: 1px solid var(--border-steel); color: var(--text-muted); padding: 12px 18px; border-radius: 8px; font-family: 'Oswald', sans-serif; font-size: 1rem; letter-spacing: 0.04em; cursor: pointer; transition: all 0.2s; }
     .prog-tab.active { background: var(--accent-crimson); border-color: var(--accent-crimson); color: #fff; }
     .prog-tab:hover:not(.active) { border-color: var(--accent-gold); color: var(--text-main); }
 
-    .heavy-duty-banner {
-      background: linear-gradient(135deg, rgba(196, 55, 44, 0.14), rgba(19, 22, 28, 0.96));
-      border: 1px solid rgba(196, 55, 44, 0.45); border-radius: var(--radius); padding: 22px; margin-bottom: 22px;
-      display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 20px; align-items: center;
-    }
-    .max753-banner {
-      background: linear-gradient(135deg, rgba(199, 161, 82, 0.14), rgba(19, 22, 28, 0.96));
-      border: 1px solid rgba(199, 161, 82, 0.45); border-radius: var(--radius); padding: 22px; margin-bottom: 22px;
-      display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 20px; align-items: center;
-    }
+    .heavy-duty-banner { background: linear-gradient(135deg, rgba(196, 55, 44, 0.14), rgba(19, 22, 28, 0.96)); border: 1px solid rgba(196, 55, 44, 0.45); border-radius: var(--radius); padding: 22px; margin-bottom: 22px; display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 20px; align-items: center; }
+    .max753-banner { background: linear-gradient(135deg, rgba(199, 161, 82, 0.14), rgba(19, 22, 28, 0.96)); border: 1px solid rgba(199, 161, 82, 0.45); border-radius: var(--radius); padding: 22px; margin-bottom: 22px; display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 20px; align-items: center; }
     .hd-rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 22px; }
     .hd-rule-box { background: var(--bg-card); border: 1px solid var(--border-steel); border-left: 3px solid var(--accent-gold); padding: 14px; border-radius: 8px; }
     .hd-rule-box strong { display: block; color: var(--accent-gold); font-size: 0.9rem; margin-bottom: 4px; }
@@ -380,8 +313,7 @@
       .menu-toggle { display: block; }
       .nav-links {
         display: none; position: absolute; top: 70px; left: 0; right: 0;
-        background: var(--bg-secondary); border-bottom: 1px solid var(--border-steel);
-        flex-direction: column; padding: 16px 20px; gap: 12px;
+        background: var(--bg-secondary); border-bottom: 1px solid var(--border-steel); flex-direction: column; padding: 16px 20px; gap: 12px;
       }
       .nav-links.open { display: flex; }
       .form-grid { grid-template-columns: 1fr; }
@@ -394,15 +326,12 @@
   <!-- NAVBAR -->
   <header class="navbar">
     <div class="container nav-inner">
-      <a href="#top" class="logo">
-        <div class="logo-mark">VTN</div>
-        <div class="logo-text">VTN <span>FITNESS LAB</span></div>
-      </a>
+      <a href="#top" class="logo"><div class="logo-mark">VTN</div><div class="logo-text">VTN <span>FITNESS LAB</span></div></a>
       <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
       <ul class="nav-links" id="navLinks">
         <li><a href="#legends">Huyền Thoại</a></li>
         <li><a href="#exercises">Bài Tập</a></li>
-        <li><a href="#nutrition">TDEE & Dinh Dưỡng</a></li>
+        <li><a href="#nutrition">Thực Đơn & TDEE</a></li>
         <li><a href="#phototracker">📸 Scan Calo</a></li>
         <li><a href="#programs">Lịch Tập</a></li>
         <li><a href="#supplements">TPBS</a></li>
@@ -415,28 +344,25 @@
   <section class="hero" id="top">
     <div class="container hero-grid">
       <div>
-        <div class="hero-badge">⚡ Heavy Duty • Max 7/5/3 • Photo Calorie AI • Lookmaxxing</div>
+        <div class="hero-badge">⚡ Auto Meal Planner • Heavy Duty • Max 7/5/3 • Photo Calorie AI</div>
         <h1>Xây Dựng Hình Thể Đỉnh Cao Tại <span>VTN FITNESS LAB</span></h1>
         <p>
-          Nền tảng thể hình toàn diện: kho bài tập <strong>Free Weight & Máy/Cáp</strong>, máy tính <strong>TDEE / BMR / BMI</strong>, bộ <strong>Track Calories qua Ảnh chụp</strong>, giáo án <strong>Heavy Duty</strong> & <strong>Max 7/5/3 (SmallGym)</strong>, từ điển <strong>TPBS</strong> và lộ trình <strong>Lookmaxxing</strong>.
+          Nền tảng thể hình toàn diện: kho bài tập <strong>Free Weight & Máy/Cáp</strong>, máy tính <strong>TDEE / BMI + Tự động thiết kế thực đơn</strong>, bộ <strong>Track Calories qua Ảnh chụp</strong>, giáo án <strong>Heavy Duty</strong> & <strong>Max 7/5/3</strong>, từ điển <strong>TPBS</strong> và lộ trình <strong>Lookmaxxing</strong>.
         </p>
         <div class="hero-actions">
-          <a href="#phototracker" class="btn btn-primary">📸 Chụp Ảnh Tính Calo</a>
+          <a href="#nutrition" class="btn btn-primary">🍽️ Thiết Kế Thực Đơn Tự Động</a>
+          <a href="#phototracker" class="btn btn-outline">📸 Chụp Ảnh Tính Calo</a>
           <a href="#programs" class="btn btn-outline">Heavy Duty & Max 753</a>
-          <a href="#exercises" class="btn btn-outline">Kho Bài Tập</a>
         </div>
         <div class="hero-stats">
           <div class="stat-item"><strong id="totalExStat">44+</strong><span>Bài tập Máy & Free Weight</span></div>
+          <div class="stat-item"><strong>Auto Menu</strong><span>Chia gram chuẩn theo BMI</span></div>
           <div class="stat-item"><strong>5 Splits</strong><span>Heavy Duty, Max 753, PPL, U/L</span></div>
-          <div class="stat-item"><strong>AI Scan</strong><span>Track Calo qua ảnh chụp</span></div>
         </div>
       </div>
 
       <div class="hero-showcase">
-        <div class="showcase-header">
-          <span>CLASSIC PHYSIQUE & HIT ICONS</span>
-          <small style="color: var(--text-muted); font-size: 0.78rem;">Hall of Iron</small>
-        </div>
+        <div class="showcase-header"><span>CLASSIC PHYSIQUE & HIT ICONS</span><small style="color: var(--text-muted); font-size: 0.78rem;">Hall of Iron</small></div>
         <div class="mini-athlete-grid">
           <div class="mini-athlete">
             <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chris_Bumstead_on_Gymshark.jpg/250px-Chris_Bumstead_on_Gymshark.jpg" alt="Chris Bumstead CBum" referrerpolicy="no-referrer" onerror="handleImgError(this, 'CBUM', '6x Mr. Olympia')">
@@ -455,57 +381,38 @@
   <section id="legends">
     <div class="container">
       <div class="section-head">
-        <div>
-          <span class="section-kicker">Inspiration & Aesthetic Standard</span>
-          <h2 class="section-title">Các Huyền Thoại Thể Hình Thế Giới</h2>
-        </div>
+        <div><span class="section-kicker">Inspiration & Aesthetic Standard</span><h2 class="section-title">Các Huyền Thoại Thể Hình Thế Giới</h2></div>
         <p class="section-desc">Từ tỷ lệ vàng Classic Physique của CBum & Ramon Dino đến triết lý cường độ tối đa Heavy Duty của Mike Mentzer.</p>
       </div>
       <div class="legends-grid">
         <article class="legend-card">
-          <div class="legend-img-wrap">
-            <span class="legend-era">Classic Era • Canada</span>
-            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chris_Bumstead_on_Gymshark.jpg/250px-Chris_Bumstead_on_Gymshark.jpg" alt="Chris Bumstead" referrerpolicy="no-referrer" onerror="handleImgError(this, 'CBUM', '6x Mr. Olympia Classic')">
-          </div>
+          <div class="legend-img-wrap"><span class="legend-era">Classic Era • Canada</span><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chris_Bumstead_on_Gymshark.jpg/250px-Chris_Bumstead_on_Gymshark.jpg" alt="Chris Bumstead" referrerpolicy="no-referrer" onerror="handleImgError(this, 'CBUM', '6x Mr. Olympia Classic')"></div>
           <div class="legend-body">
-            <h3>Chris Bumstead (CBum)</h3>
-            <span class="legend-title-sub">6x Mr. Olympia Classic Physique (2019–2024)</span>
+            <h3>Chris Bumstead (CBum)</h3><span class="legend-title-sub">6x Mr. Olympia Classic Physique (2019–2024)</span>
             <p>Biểu tượng hiện đại của tỷ lệ V-Taper hoàn hảo: vai rộng, eo siêu nhỏ, cơ lưng dày và bắp đùi sắc nét.</p>
             <div class="legend-meta"><span class="tag tag-gold">1m85 • 109kg Thi đấu</span><span class="tag">PPL / Bro Split</span></div>
           </div>
         </article>
         <article class="legend-card">
-          <div class="legend-img-wrap">
-            <span class="legend-era">Classic Era • Brazil</span>
-            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ramon-rocha-queiroz.jpg/250px-Ramon-rocha-queiroz.jpg" alt="Ramon Dino" referrerpolicy="no-referrer" onerror="handleImgError(this, 'RAMON DINO', 'The Dinosaur from Acre')">
-          </div>
+          <div class="legend-img-wrap"><span class="legend-era">Classic Era • Brazil</span><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ramon-rocha-queiroz.jpg/250px-Ramon-rocha-queiroz.jpg" alt="Ramon Dino" referrerpolicy="no-referrer" onerror="handleImgError(this, 'RAMON DINO', 'The Dinosaur from Acre')"></div>
           <div class="legend-body">
-            <h3>Ramon "Dino" Queiroz</h3>
-            <span class="legend-title-sub">Mr. Olympia 2025 & Arnold Classic 2023</span>
+            <h3>Ramon "Dino" Queiroz</h3><span class="legend-title-sub">Mr. Olympia 2025 & Arnold Classic 2023</span>
             <p>Nổi danh với đôi tay và cẳng tay khổng lồ bậc nhất Classic Physique, mật độ cơ bắp dày đặc và sự lì lợm.</p>
             <div class="legend-meta"><span class="tag tag-gold">1m80 • 102kg Thi đấu</span><span class="tag">Arm & Forearm King</span></div>
           </div>
         </article>
         <article class="legend-card">
-          <div class="legend-img-wrap">
-            <span class="legend-era">Heavy Duty • USA</span>
-            <img src="https://www.greatestphysiques.com/wp-content/uploads/2016/07/MikeMentzer2.jpg" alt="Mike Mentzer" referrerpolicy="no-referrer" onerror="handleImgError(this, 'MIKE MENTZER', 'Father of Heavy Duty')">
-          </div>
+          <div class="legend-img-wrap"><span class="legend-era">Heavy Duty • USA</span><img src="https://www.greatestphysiques.com/wp-content/uploads/2016/07/MikeMentzer2.jpg" alt="Mike Mentzer" referrerpolicy="no-referrer" onerror="handleImgError(this, 'MIKE MENTZER', 'Father of Heavy Duty')"></div>
           <div class="legend-body">
-            <h3>Mike Mentzer</h3>
-            <span class="legend-title-sub">1978 Mr. Universe (Điểm tuyệt đối 300/300)</span>
+            <h3>Mike Mentzer</h3><span class="legend-title-sub">1978 Mr. Universe (Điểm tuyệt đối 300/300)</span>
             <p>Cha đẻ hệ thống tập <strong>Heavy Duty (HIT)</strong>: 1 set làm việc chạm ngưỡng thất bại hoàn toàn và nghỉ phục hồi siêu bù.</p>
             <div class="legend-meta"><span class="tag tag-crimson">Heavy Duty HIT</span><span class="tag">1 Working Set</span></div>
           </div>
         </article>
         <article class="legend-card">
-          <div class="legend-img-wrap">
-            <span class="legend-era">Golden Era & The King</span>
-            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Arnold_Schwarzenegger_posing_2023_%28cropped_2%29.jpg/250px-Arnold_Schwarzenegger_posing_2023_%28cropped_2%29.jpg" alt="Arnold Schwarzenegger" referrerpolicy="no-referrer" onerror="handleImgError(this, 'ARNOLD', '7x Mr. Olympia')">
-          </div>
+          <div class="legend-img-wrap"><span class="legend-era">Golden Era & The King</span><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Arnold_Schwarzenegger_posing_2023_%28cropped_2%29.jpg/250px-Arnold_Schwarzenegger_posing_2023_%28cropped_2%29.jpg" alt="Arnold Schwarzenegger" referrerpolicy="no-referrer" onerror="handleImgError(this, 'ARNOLD', '7x Mr. Olympia')"></div>
           <div class="legend-body">
-            <h3>Arnold Schwarzenegger</h3>
-            <span class="legend-title-sub">7x Mr. Olympia • Biểu tượng Kỷ nguyên Vàng</span>
+            <h3>Arnold Schwarzenegger</h3><span class="legend-title-sub">7x Mr. Olympia • Biểu tượng Kỷ nguyên Vàng</span>
             <p>Người đặt nền móng cho văn hóa gym hiện đại, nổi tiếng với lồng ngực dày, đỉnh cơ tay trước và tinh thần kỷ luật thép.</p>
             <div class="legend-meta"><span class="tag tag-gold">High Volume</span><span class="tag">Golden Ratio</span></div>
           </div>
@@ -518,10 +425,7 @@
   <section id="exercises">
     <div class="container">
       <div class="section-head">
-        <div>
-          <span class="section-kicker">Biomechanics & Exercise Encyclopedia</span>
-          <h2 class="section-title">Kho Bài Tập Toàn Diện (Máy & Free Weight)</h2>
-        </div>
+        <div><span class="section-kicker">Biomechanics & Exercise Encyclopedia</span><h2 class="section-title">Kho Bài Tập Toàn Diện (Máy & Free Weight)</h2></div>
         <p class="section-desc">Phân tích chi tiết mẫu chuyển động, mục tiêu phát triển, nhóm cơ chính/phụ và kỹ thuật chuẩn cho từng bài tập tạ tự do lẫn máy tập.</p>
       </div>
 
@@ -553,15 +457,17 @@
     </div>
   </section>
 
-  <!-- NUTRITION & TDEE / BMI -->
+  <!-- NUTRITION, TDEE, BMI & AUTO MEAL PLANNER -->
   <section id="nutrition">
     <div class="container">
       <div class="section-head">
         <div>
-          <span class="section-kicker">Precision Nutrition Engine</span>
-          <h2 class="section-title">Chế Độ Ăn Uống & Tính Chỉ Số TDEE / BMI</h2>
+          <span class="section-kicker">Precision Nutrition & Auto Meal Designer</span>
+          <h2 class="section-title">Tính Chỉ Số TDEE / BMI & Tự Động Thiết Kế Thực Đơn</h2>
         </div>
-        <p class="section-desc">Tính chính xác BMR, TDEE, BMI và phân bổ Macro (Protein / Carb / Fat) — dữ liệu tự động đồng bộ xuống bộ Track Calories qua ảnh chụp bên dưới.</p>
+        <p class="section-desc">
+          Nhập thông số cơ thể để tính BMR, TDEE, BMI — hệ thống sẽ <strong>tự động thiết kế thực đơn ăn uống chi tiết theo từng gram thực phẩm</strong> dựa trên <strong>Mục tiêu</strong> và <strong>BMI</strong> của bạn.
+        </p>
       </div>
 
       <div class="nutrition-layout">
@@ -609,7 +515,7 @@
               </select>
             </div>
             <div class="form-group full">
-              <button type="submit" class="btn btn-primary" style="width:100%;">Tính Toán Chỉ Số & Đồng Bộ Tracker</button>
+              <button type="submit" class="btn btn-primary" style="width:100%;">Tính Chỉ Số & Tạo Thực Đơn Tự Động</button>
             </div>
           </form>
         </div>
@@ -645,31 +551,38 @@
         </div>
       </div>
 
-      <div class="meal-samples">
-        <div class="meal-card">
-          <h4>Nguồn Protein Sạch</h4>
-          <ul>
-            <li>Ức gà, đùi gà lọc da (22–30g P / 100g chín)</li>
-            <li>Thịt bò nạc, trứng gà, cá hồi, cá ngừ, tôm</li>
-            <li>Whey Protein Isolate / Sữa chua Hy Lạp</li>
-          </ul>
+      <!-- AUTO MEAL PLANNER -->
+      <div class="meal-planner-box" id="mealPlannerBox">
+        <div class="planner-controls">
+          <div>
+            <span class="tag tag-gold" style="margin-bottom:6px;">Auto Meal Plan Generator</span>
+            <h3 style="font-size:1.5rem;">🍽️ Thực Đơn Tự Động Theo Mục Tiêu & BMI Của Bạn</h3>
+          </div>
+
+          <div class="planner-select-group">
+            <div class="form-group">
+              <label for="mealCountSelect">Số bữa / ngày</label>
+              <select id="mealCountSelect">
+                <option value="3">3 Bữa (Sáng, Trưa, Tối)</option>
+                <option value="4" selected>4 Bữa (3 Chính + 1 Phụ/Pre-Post)</option>
+                <option value="5">5 Bữa (3 Chính + 2 Phụ)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mealStyleSelect">Phong cách thực đơn</label>
+              <select id="mealStyleSelect">
+                <option value="balanced" selected>Cân bằng Món Việt & Gym</option>
+                <option value="prep">Gym Meal Prep Tối Giản (Ức gà/Bò/Khoai)</option>
+                <option value="budget">Tiết Kiệm Sinh Viên (Trứng/Đùi gà/Đậu hũ)</option>
+              </select>
+            </div>
+            <button type="button" class="btn btn-gold" id="btnRerollMenu">🔄 Đổi Thực Đơn Khác</button>
+          </div>
         </div>
-        <div class="meal-card">
-          <h4>Nguồn Carb Hấp Thu Tốt</h4>
-          <ul>
-            <li>Cơm trắng (trước/sau tập phục hồi Glycogen)</li>
-            <li>Gạo lứt, khoai lang, yến mạch (no lâu khi Cut)</li>
-            <li>Chuối chín (giàu Kali giúp giảm tích nước mặt)</li>
-          </ul>
-        </div>
-        <div class="meal-card">
-          <h4>Fat Tốt & Vi Chất</h4>
-          <ul>
-            <li>Quả bơ, dầu oliu, hạnh nhân, óc chó</li>
-            <li>Omega-3, Kẽm, Vitamin D3 + Magnesium</li>
-            <li>Rau xanh đậm (bông cải, cải bó xôi, dưa leo)</li>
-          </ul>
-        </div>
+
+        <div class="planner-diagnosis" id="plannerDiagnosis"></div>
+        <div class="generated-meals-grid" id="generatedMealsGrid"></div>
+        <div class="planner-summary-bar" id="plannerSummaryBar"></div>
       </div>
     </div>
   </section>
@@ -678,20 +591,13 @@
   <section id="phototracker">
     <div class="container">
       <div class="section-head">
-        <div>
-          <span class="section-kicker">AI Vision & Daily Macro Log</span>
-          <h2 class="section-title">📸 Track Calories Bằng Chụp Hình Ảnh</h2>
-        </div>
-        <p class="section-desc">
-          Chụp trực tiếp hoặc tải ảnh bữa ăn để phân tích Calo & Macro (hỗ trợ <strong>AI Vision thực tế qua Gemini API Key</strong> hoặc <strong>Chế độ đối chiếu món ăn nhanh không cần Key</strong>), lưu nhật ký tự động mỗi ngày.
-        </p>
+        <div><span class="section-kicker">AI Vision & Daily Macro Log</span><h2 class="section-title">📸 Track Calories Bằng Chụp Hình Ảnh</h2></div>
+        <p class="section-desc">Chụp trực tiếp hoặc tải ảnh bữa ăn để phân tích Calo & Macro (hỗ trợ <strong>AI Vision qua Gemini API Key</strong> hoặc <strong>Chế độ đối chiếu món ăn nhanh không cần Key</strong>), lưu nhật ký tự động mỗi ngày.</p>
       </div>
 
       <div class="nutrition-layout">
-        <!-- LEFT: CAMERA & SCANNER -->
         <div class="panel">
           <h3>1. Chụp Hoặc Tải Ảnh Bữa Ăn</h3>
-
           <div class="snap-dropzone" id="snapDropzone">
             <video id="cameraStream" class="snap-video" autoplay playsinline></video>
             <img id="snapPreview" class="snap-preview-img" alt="Ảnh bữa ăn" />
@@ -701,28 +607,23 @@
               <span style="font-size: 0.84rem; color: var(--text-muted);">Hỗ trợ camera điện thoại, webcam laptop hoặc chọn ảnh từ thư viện</span>
             </div>
           </div>
-
           <input type="file" id="foodFileInput" accept="image/*" capture="environment" style="display:none;" />
-
           <div class="snap-actions">
             <button type="button" class="btn btn-primary" id="btnPickPhoto">📁 Chụp / Chọn Ảnh</button>
             <button type="button" class="btn btn-outline" id="btnToggleCam">🎥 Mở Camera Trực Tiếp</button>
             <button type="button" class="btn btn-gold" id="btnCaptureCam" style="display:none;">📸 Chụp Khung Hình Này</button>
           </div>
 
-          <!-- AI Vision API Box -->
           <div class="ai-config-box">
             <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;">
               <strong style="color:var(--accent-gold);">🤖 Nhận Diện Tự Động Bằng AI Vision (Tùy chọn)</strong>
-              <span class="tag tag-steel" id="aiStatusTag">Chưa nhập Key (Dùng chế độ Offline)</span>
+              <span class="tag tag-steel" id="aiStatusTag">Chưa nhập Key (Chế độ Offline)</span>
             </div>
             <div class="form-grid" style="gap:10px; margin-bottom:10px;">
-              <div class="form-group">
-                <input type="password" id="geminiKeyInput" placeholder="Dán Gemini API Key (chỉ lưu ở máy bạn)" />
-              </div>
+              <div class="form-group"><input type="password" id="geminiKeyInput" placeholder="Dán Gemini API Key (chỉ lưu ở máy bạn)" /></div>
               <div class="form-group">
                 <select id="geminiModelSelect">
-                  <option value="gemini-4-hydrogen">Gemini 4 Hydrogen (Mới nhất, có Free tier)</option>
+                  <option value="gemini-4-hydrogen">Gemini 4 Hydrogen (Mới nhất, Free tier)</option>
                   <option value="gemini-3.5-flash-lite">Gemini 3.5 Flash-Lite (Siêu nhanh)</option>
                 </select>
               </div>
@@ -730,31 +631,25 @@
             <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
               <button type="button" class="btn btn-primary" id="btnAnalyzeAI" style="padding:9px 16px;">⚡ Phân Tích Ảnh Bằng AI</button>
               <button type="button" class="pill-btn" id="btnSaveKey">Lưu Key</button>
-              <small style="color:var(--text-dim);">Chưa có Key? Vẫn chọn & chỉnh khẩu phần món ngay bên dưới được!</small>
+              <small style="color:var(--text-dim);">Không cần Key vẫn chọn & chỉnh khẩu phần món ngay bên dưới được!</small>
             </div>
           </div>
 
-          <!-- Offline Quick Food Matcher -->
           <div class="ai-config-box" style="margin-bottom:0;">
-            <strong style="color:var(--text-main); display:block; margin-bottom:6px;">🍱 Gán / Đối Chiếu Nhanh Món Ăn (Khi dùng Offline hoặc sửa kết quả):</strong>
+            <strong style="color:var(--text-main); display:block; margin-bottom:6px;">🍱 Gán / Đối Chiếu Nhanh Món Ăn (Offline / Sửa nhanh):</strong>
             <input type="text" id="quickFoodSearch" class="search-input" style="width:100%; min-width:unset; margin-bottom:8px;" placeholder="Gõ tên món (vd: Cơm tấm, Phở, Ức gà, Bánh mì...)" />
             <div class="quick-food-chips" id="quickFoodChips"></div>
           </div>
         </div>
 
-        <!-- RIGHT: RESULT & DAILY TRACKER -->
         <div class="panel">
           <h3>2. Kết Quả Phân Tích & Nhật Ký Hôm Nay</h3>
-
-          <!-- Editable Scan Result -->
           <div class="scan-result-box" id="scanResultBox">
             <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;">
               <strong style="color:var(--accent-gold); font-size:0.95rem;" id="scanModeLabel">Chờ ảnh hoặc chọn món mẫu</strong>
               <span class="tag tag-gold" id="scanConfidence">Sẵn sàng</span>
             </div>
-
             <div id="aiBreakdownText" style="font-size:0.83rem; color:var(--text-muted); margin-bottom:10px; display:none;"></div>
-
             <div class="portion-pills" id="portionPills">
               <span style="font-size:0.8rem; color:var(--text-muted); align-self:center; margin-right:4px;">Khẩu phần:</span>
               <button type="button" class="portion-btn" data-mult="0.5">0.5x</button>
@@ -764,73 +659,32 @@
               <button type="button" class="portion-btn" data-mult="1.5">1.5x</button>
               <button type="button" class="portion-btn" data-mult="2">2x</button>
             </div>
-
             <div class="form-grid" style="gap:10px; margin-bottom:12px;">
-              <div class="form-group">
-                <label>Tên món ăn</label>
-                <input type="text" id="resFoodName" value="Cơm gạo lứt + Ức gà nướng + Bông cải" />
+              <div class="form-group"><label>Tên món ăn</label><input type="text" id="resFoodName" value="Cơm gạo lứt + Ức gà nướng + Bông cải" /></div>
+              <div class="form-group"><label>Bữa ăn</label>
+                <select id="resMealType"><option value="Bữa Sáng">Bữa Sáng</option><option value="Bữa Trưa" selected>Bữa Trưa</option><option value="Bữa Tối">Bữa Tối</option><option value="Bữa Phụ / Pre-Post">Bữa Phụ / Trước-Sau Tập</option></select>
               </div>
-              <div class="form-group">
-                <label>Bữa ăn</label>
-                <select id="resMealType">
-                  <option value="Bữa Sáng">Bữa Sáng</option>
-                  <option value="Bữa Trưa" selected>Bữa Trưa</option>
-                  <option value="Bữa Tối">Bữa Tối</option>
-                  <option value="Bữa Phụ / Pre-Post">Bữa Phụ / Trước-Sau Tập</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label>Calories (kcal)</label>
-                <input type="number" id="resFoodCal" value="520" min="0" />
-              </div>
-              <div class="form-group">
-                <label>Protein (g)</label>
-                <input type="number" id="resFoodP" value="48" min="0" />
-              </div>
-              <div class="form-group">
-                <label>Carbs (g)</label>
-                <input type="number" id="resFoodC" value="58" min="0" />
-              </div>
-              <div class="form-group">
-                <label>Fat (g)</label>
-                <input type="number" id="resFoodF" value="9" min="0" />
-              </div>
+              <div class="form-group"><label>Calories (kcal)</label><input type="number" id="resFoodCal" value="520" min="0" /></div>
+              <div class="form-group"><label>Protein (g)</label><input type="number" id="resFoodP" value="48" min="0" /></div>
+              <div class="form-group"><label>Carbs (g)</label><input type="number" id="resFoodC" value="58" min="0" /></div>
+              <div class="form-group"><label>Fat (g)</label><input type="number" id="resFoodF" value="9" min="0" /></div>
             </div>
-
             <button type="button" class="btn btn-primary" id="btnAddFoodLog" style="width:100%;">➕ Lưu Vào Nhật Ký Calo Hôm Nay</button>
           </div>
 
-          <!-- Daily Progress Synced with TDEE -->
           <div style="margin-bottom:16px;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
               <strong style="font-size:0.95rem;">📊 Tổng Nạp Hôm Nay (<span id="todayDateLabel"></span>)</strong>
               <span class="tag tag-green" id="calRemainingTag">Còn lại: 2,949 kcal</span>
             </div>
-
             <div class="macro-bars" style="margin-bottom:12px;">
-              <div>
-                <div class="macro-item-head">
-                  <strong>Calories</strong>
-                  <span id="logCalText">0 / 2,949 kcal</span>
-                </div>
-                <div class="macro-track"><div class="macro-fill" id="logCalBar" style="width:0%; background: var(--success);"></div></div>
-              </div>
+              <div><div class="macro-item-head"><strong>Calories</strong><span id="logCalText">0 / 2,949 kcal</span></div><div class="macro-track"><div class="macro-fill" id="logCalBar" style="width:0%; background: var(--success);"></div></div></div>
               <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px;">
-                <div>
-                  <div class="macro-item-head" style="font-size:0.78rem;"><strong>Protein</strong><span id="logPText">0/151g</span></div>
-                  <div class="macro-track"><div class="macro-fill" id="logPBar" style="width:0%; background: var(--accent-crimson);"></div></div>
-                </div>
-                <div>
-                  <div class="macro-item-head" style="font-size:0.78rem;"><strong>Fat</strong><span id="logFText">0/82g</span></div>
-                  <div class="macro-track"><div class="macro-fill" id="logFBar" style="width:0%; background: var(--accent-gold);"></div></div>
-                </div>
-                <div>
-                  <div class="macro-item-head" style="font-size:0.78rem;"><strong>Carb</strong><span id="logCText">0/402g</span></div>
-                  <div class="macro-track"><div class="macro-fill" id="logCBar" style="width:0%; background: var(--accent-steel);"></div></div>
-                </div>
+                <div><div class="macro-item-head" style="font-size:0.78rem;"><strong>Protein</strong><span id="logPText">0/151g</span></div><div class="macro-track"><div class="macro-fill" id="logPBar" style="width:0%; background: var(--accent-crimson);"></div></div></div>
+                <div><div class="macro-item-head" style="font-size:0.78rem;"><strong>Fat</strong><span id="logFText">0/82g</span></div><div class="macro-track"><div class="macro-fill" id="logFBar" style="width:0%; background: var(--accent-gold);"></div></div></div>
+                <div><div class="macro-item-head" style="font-size:0.78rem;"><strong>Carb</strong><span id="logCText">0/402g</span></div><div class="macro-track"><div class="macro-fill" id="logCBar" style="width:0%; background: var(--accent-steel);"></div></div></div>
               </div>
             </div>
-
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
               <small style="color:var(--text-muted);" id="logCountLabel">0 món đã lưu hôm nay</small>
               <button type="button" class="pill-btn" id="btnClearFoodLog" style="padding:4px 10px; font-size:0.76rem;">Xóa toàn bộ hôm nay</button>
@@ -842,17 +696,13 @@
     </div>
   </section>
 
-  <!-- WORKOUT PROGRAMS: HEAVY DUTY + MAX 753 + OTHERS -->
+  <!-- WORKOUT PROGRAMS -->
   <section id="programs">
     <div class="container">
       <div class="section-head">
-        <div>
-          <span class="section-kicker">Structured Training Splits</span>
-          <h2 class="section-title">Lịch Tập Cụ Thể: Heavy Duty & Max 7/5/3</h2>
-        </div>
+        <div><span class="section-kicker">Structured Training Splits</span><h2 class="section-title">Lịch Tập Cụ Thể: Heavy Duty & Max 7/5/3</h2></div>
         <p class="section-desc">Tổng hợp các hệ thống lịch tập hiệu quả nhất: <strong>Heavy Duty (Mike Mentzer)</strong>, <strong>Max 7/5/3 (Team SmallGym)</strong>, Push/Pull/Legs, Upper/Lower và Classic Physique.</p>
       </div>
-
       <div class="program-tabs" id="programTabs">
         <button class="prog-tab active" data-prog="heavyduty">🔥 Heavy Duty (Mike Mentzer HIT)</button>
         <button class="prog-tab" data-prog="max753">📈 Max 7/5/3 (Team SmallGym)</button>
@@ -860,7 +710,6 @@
         <button class="prog-tab" data-prog="upperlower">⚖️ Upper / Lower (4 Buổi)</button>
         <button class="prog-tab" data-prog="classic">🏆 Classic Physique Split (5 Buổi)</button>
       </div>
-
       <div id="programContent"></div>
     </div>
   </section>
@@ -869,13 +718,9 @@
   <section id="supplements">
     <div class="container">
       <div class="section-head">
-        <div>
-          <span class="section-kicker">Evidence-Based Supplementation</span>
-          <h2 class="section-title">Thực Phẩm Bổ Sung (TPBS) Cho Người Tập Luyện</h2>
-        </div>
+        <div><span class="section-kicker">Evidence-Based Supplementation</span><h2 class="section-title">Thực Phẩm Bổ Sung (TPBS) Cho Người Tập Luyện</h2></div>
         <p class="section-desc">Toàn bộ các loại TPBS thực sự có ích dựa trên bằng chứng khoa học: phân rõ công dụng, liều lượng, thời điểm dùng và mức độ cần thiết.</p>
       </div>
-
       <div class="filter-panel">
         <div class="filter-row">
           <div class="pill-group" id="suppFilters">
@@ -888,19 +733,15 @@
           </div>
         </div>
       </div>
-
       <div class="supp-grid" id="suppGrid"></div>
-
       <div class="supp-pyramid">
         <h3 style="font-size: 1.35rem; margin-bottom: 4px;">Tháp Ưu Tiên Đầu Tư TPBS (Từ Thiết Yếu Đến Nâng Cao)</h3>
-        <p style="font-size: 0.88rem; color: var(--text-muted);">
-          TPBS chỉ chiếm khoảng <strong>5–10% kết quả</strong> (90% còn lại là Tập đúng, Ăn đủ Calo/Protein và Ngủ 7.5–8.5 tiếng). Nếu ngân sách có hạn, hãy mua theo đúng thứ tự sau:
-        </p>
+        <p style="font-size: 0.88rem; color: var(--text-muted);">TPBS chỉ chiếm <strong>5–10% kết quả</strong> (90% là Tập đúng, Ăn đủ Calo/Protein và Ngủ 7.5–8.5 tiếng):</p>
         <div class="pyramid-grid">
-          <div class="pyramid-step"><strong>1. Nền tảng bắt buộc</strong><p><strong>Creatine Monohydrate</strong> + <strong>Whey Protein</strong> (nếu ăn chưa đủ đạm) + <strong>Caffeine</strong> trước tập.</p></div>
-          <div class="pyramid-step"><strong>2. Sức khỏe & Nội tiết</strong><p><strong>Omega-3 (EPA/DHA)</strong> bảo vệ khớp/tim + <strong>Vitamin D3 + K2</strong> + <strong>Magnesium Glycinate & Kẽm</strong>.</p></div>
-          <div class="pyramid-step"><strong>3. Hiệu suất buổi tập</strong><p><strong>L-Citrulline</strong> tăng bơm máu + <strong>Beta-Alanine</strong> giảm mỏi set dài + <strong>Điện giải</strong>.</p></div>
-          <div class="pyramid-step"><strong>4. Chuyên biệt</strong><p><strong>Collagen + Glucosamine</strong> nếu đau khớp/gân; <strong>EAA</strong> nếu tập đói; <strong>Ashwagandha</strong> khi stress cao.</p></div>
+          <div class="pyramid-step"><strong>1. Nền tảng bắt buộc</strong><p><strong>Creatine Monohydrate</strong> + <strong>Whey Protein</strong> + <strong>Caffeine</strong> trước tập.</p></div>
+          <div class="pyramid-step"><strong>2. Sức khỏe & Nội tiết</strong><p><strong>Omega-3 (EPA/DHA)</strong> + <strong>Vitamin D3 + K2</strong> + <strong>Magnesium Glycinate & Kẽm</strong>.</p></div>
+          <div class="pyramid-step"><strong>3. Hiệu suất buổi tập</strong><p><strong>L-Citrulline</strong> + <strong>Beta-Alanine</strong> + <strong>Điện giải</strong>.</p></div>
+          <div class="pyramid-step"><strong>4. Chuyên biệt</strong><p><strong>Collagen + Glucosamine</strong> (khớp/gân); <strong>EAA</strong> (tập đói); <strong>Ashwagandha</strong> (stress).</p></div>
         </div>
       </div>
     </div>
@@ -910,119 +751,46 @@
   <section id="lookmaxxing">
     <div class="container">
       <div class="section-head">
-        <div>
-          <span class="section-kicker">Holistic Aesthetics & Self-Improvement</span>
-          <h2 class="section-title">LOOKMAXXING LAB — Lộ Trình Cho Người Mới Bắt Đầu</h2>
-        </div>
-        <p class="section-desc">Tối ưu hóa ngoại hình một cách khoa học, tự nhiên và bền vững (Softmaxxing): kết hợp tỷ lệ cơ thể gym, giảm mỡ mặt, skincare, tư thế và phong thái.</p>
+        <div><span class="section-kicker">Holistic Aesthetics & Self-Improvement</span><h2 class="section-title">LOOKMAXXING LAB — Lộ Trình Cho Người Mới Bắt Đầu</h2></div>
+        <p class="section-desc">Tối ưu hóa ngoại hình một cách khoa học, tự nhiên và bền vững (Softmaxxing): tỷ lệ cơ thể gym, giảm mỡ mặt, skincare, tư thế và phong thái.</p>
       </div>
-
       <div class="lookmax-grid">
-        <article class="lm-card">
-          <span class="lm-card-num">MODULE 01 • ĐÒN BẨY LỚN NHẤT</span>
-          <h3>Leanmaxxing & Giảm Tích Nước Mặt (De-bloat)</h3>
-          <ul>
-            <li><strong>Body Fat mục tiêu (10–14%):</strong> Giảm mỡ toàn thân là cách nhanh nhất để lộ đường viền hàm (Jawline) và xương gò má.</li>
-            <li><strong>Cân bằng Natri / Kali:</strong> Hạn chế đồ quá mặn, đồ chiên rán buổi tối. Bổ sung Kali (chuối, bơ, nước dừa) để đào thải nước thừa.</li>
-            <li><strong>Uống đủ 3–4L nước/ngày & Cắt đồ ngọt/cồn:</strong> Tránh viêm và sưng phù mặt.</li>
-          </ul>
-        </article>
-        <article class="lm-card">
-          <span class="lm-card-num">MODULE 02 • CẤU TRÚC HÀM & TƯ THẾ</span>
-          <h3>Mewing Chuẩn & Chỉnh Cổ Rùa (Posture)</h3>
-          <ul>
-            <li><strong>Tư thế lưỡi (Mewing):</strong> Toàn bộ thân lưỡi (kể cả gốc lưỡi sau) áp nhẹ lên vòm miệng trên, môi khép kín, răng chạm nhẹ, thở bằng mũi.</li>
-            <li><strong>Sửa Tech Neck (Chin Tucks):</strong> Thu cằm về sau và kéo thẳng cột sống cổ mỗi ngày để giấu nọng cằm và giúp dáng đứng cao ráo.</li>
-            <li><strong>An toàn:</strong> Tránh nhai vật quá cứng liên tục gây lệch khớp thái dương hàm (TMJ).</li>
-          </ul>
-        </article>
-        <article class="lm-card">
-          <span class="lm-card-num">MODULE 03 • LÀN DA SẠCH KHỎE</span>
-          <h3>Skincare Khoa Học Tối Giản (AM / PM)</h3>
-          <ul>
-            <li><strong>Sáng:</strong> Sữa rửa mặt dịu nhẹ → Vitamin C / Niacinamide → Dưỡng ẩm mỏng → <strong>Kem chống nắng SPF 50+ PA++++</strong>.</li>
-            <li><strong>Tối:</strong> Tẩy trang → Sữa rửa mặt → <strong>BHA 2%</strong> (mụn ẩn) hoặc <strong>Retinol</strong> (2–3 tối/tuần) → Kem dưỡng phục hồi (B5/Ceramide).</li>
-            <li><strong>Vệ sinh:</strong> Thay vỏ gối mỗi 4–5 ngày, không chạm tay lên mặt ở phòng gym.</li>
-          </ul>
-        </article>
-        <article class="lm-card">
-          <span class="lm-card-num">MODULE 04 • CHỈNH CHU & PHONG THÁI</span>
-          <h3>Grooming, Tóc Tai & Vệ Sinh Cá Nhân</h3>
-          <ul>
-            <li><strong>Kiểu tóc hợp dáng mặt:</strong> Mặt tròn hợp Quiff/Textured Crop có độ phồng đỉnh; mặt dài hợp Side Part/Layer; mặt vuông hợp Buzz/Crew Cut.</li>
-            <li><strong>Lông mày & Râu:</strong> Tỉa gọn phần lông mày mọc thừa ở giữa & viền dưới; cạo sạch nếu râu mọc không đều.</li>
-            <li><strong>Răng miệng & Mùi hương:</strong> Cạo lưỡi + chỉ nha khoa mỗi ngày; dùng nước hoa nhẹ nhàng tinh tế.</li>
-          </ul>
-        </article>
-        <article class="lm-card">
-          <span class="lm-card-num">MODULE 05 • GYM AESTHETICS</span>
-          <h3>Tỷ Lệ Vàng 1.618 (Frame & Neck Maxxing)</h3>
-          <ul>
-            <li><strong>Tỷ lệ Vai / Eo (1.618):</strong> Ưu tiên Vai giữa (Lateral Raise), Xô (Lat Pulldown) và Ngực trên (Incline Press) để mở rộng khung trên.</li>
-            <li><strong>Tập Cổ an toàn:</strong> Tập Neck Curl / Extension trọng lượng nhẹ kiểm soát chậm (15–20 reps) giúp cổ cân đối với xương hàm.</li>
-            <li><strong>Cầu vai (Traps):</strong> Tập Shrugs vừa phải giúp mặc áo đứng form nam tính hơn.</li>
-          </ul>
-        </article>
-        <article class="lm-card">
-          <span class="lm-card-num">MODULE 06 • PHỤC HỒI & NỘI TIẾT</span>
-          <h3>Giấc Ngủ, Ánh Sáng & Testosterone Tự Nhiên</h3>
-          <ul>
-            <li><strong>Ngủ 7.5–8.5 tiếng/ngày:</strong> Tránh tăng Cortisol gây sưng mặt và tụt Testosterone.</li>
-            <li><strong>Tư thế ngủ:</strong> Ưu tiên nằm ngửa để hạn chế ép lệch mặt và nếp nhăn.</li>
-            <li><strong>Buổi sáng:</strong> Tắm nắng sớm 10–15 phút để thiết lập nhịp sinh học và tổng hợp Vitamin D.</li>
-          </ul>
-        </article>
+        <article class="lm-card"><span class="lm-card-num">MODULE 01 • ĐÒN BẨY LỚN NHẤT</span><h3>Leanmaxxing & Giảm Tích Nước Mặt</h3><ul><li><strong>Body Fat mục tiêu (10–14%):</strong> Giảm mỡ toàn thân là cách nhanh nhất để lộ đường viền hàm (Jawline) và xương gò má.</li><li><strong>Cân bằng Natri / Kali:</strong> Hạn chế đồ mặn/chiên buổi tối, bổ sung Kali (chuối, bơ, nước dừa).</li><li><strong>Uống đủ 3–4L nước & Cắt đồ ngọt/cồn:</strong> Tránh viêm và sưng phù mặt.</li></ul></article>
+        <article class="lm-card"><span class="lm-card-num">MODULE 02 • CẤU TRÚC HÀM & TƯ THẾ</span><h3>Mewing Chuẩn & Chỉnh Cổ Rùa</h3><ul><li><strong>Tư thế lưỡi (Mewing):</strong> Toàn bộ thân lưỡi áp nhẹ lên vòm miệng trên, môi khép kín, răng chạm nhẹ, thở mũi.</li><li><strong>Sửa Tech Neck (Chin Tucks):</strong> Thu cằm về sau và kéo thẳng cột sống cổ mỗi ngày.</li><li><strong>An toàn:</strong> Tránh nhai vật quá cứng liên tục gây lệch khớp thái dương hàm (TMJ).</li></ul></article>
+        <article class="lm-card"><span class="lm-card-num">MODULE 03 • LÀN DA SẠCH KHỎE</span><h3>Skincare Khoa Học Tối Giản (AM / PM)</h3><ul><li><strong>Sáng:</strong> Sữa rửa mặt dịu nhẹ → Vitamin C / Niacinamide → Dưỡng ẩm mỏng → <strong>Kem chống nắng SPF 50+ PA++++</strong>.</li><li><strong>Tối:</strong> Tẩy trang → Sữa rửa mặt → <strong>BHA 2%</strong> hoặc <strong>Retinol</strong> (2–3 tối/tuần) → Kem dưỡng phục hồi (B5/Ceramide).</li><li><strong>Vệ sinh:</strong> Thay vỏ gối mỗi 4–5 ngày, không chạm tay lên mặt ở phòng gym.</li></ul></article>
+        <article class="lm-card"><span class="lm-card-num">MODULE 04 • CHỈNH CHU & PHONG THÁI</span><h3>Grooming, Tóc Tai & Vệ Sinh Cá Nhân</h3><ul><li><strong>Kiểu tóc hợp dáng mặt:</strong> Mặt tròn hợp Quiff/Textured Crop; mặt dài hợp Side Part/Layer; mặt vuông hợp Buzz/Crew Cut.</li><li><strong>Lông mày & Râu:</strong> Tỉa gọn phần thừa giữa hai đầu mày & viền dưới; cạo sạch nếu râu mọc không đều.</li><li><strong>Răng miệng & Mùi hương:</strong> Cạo lưỡi + chỉ nha khoa mỗi ngày; dùng nước hoa tinh tế.</li></ul></article>
+        <article class="lm-card"><span class="lm-card-num">MODULE 05 • GYM AESTHETICS</span><h3>Tỷ Lệ Vàng 1.618 (Frame & Neck)</h3><ul><li><strong>Tỷ lệ Vai / Eo (1.618):</strong> Ưu tiên Vai giữa (Lateral Raise), Xô (Lat Pulldown) và Ngực trên (Incline Press).</li><li><strong>Tập Cổ an toàn:</strong> Tập Neck Curl / Extension nhẹ kiểm soát chậm (15–20 reps).</li><li><strong>Cầu vai (Traps):</strong> Tập Shrugs vừa phải giúp mặc áo đứng form nam tính hơn.</li></ul></article>
+        <article class="lm-card"><span class="lm-card-num">MODULE 06 • PHỤC HỒI & NỘI TIẾT</span><h3>Giấc Ngủ, Ánh Sáng & Testosterone</h3><ul><li><strong>Ngủ 7.5–8.5 tiếng/ngày:</strong> Tránh tăng Cortisol gây sưng mặt và tụt Testosterone.</li><li><strong>Tư thế ngủ:</strong> Ưu tiên nằm ngửa để hạn chế ép lệch mặt và nếp nhăn.</li><li><strong>Buổi sáng:</strong> Tắm nắng sớm 10–15 phút để thiết lập nhịp sinh học.</li></ul></article>
       </div>
-
       <div class="tracker-box">
         <div class="tracker-head">
-          <div>
-            <h3 style="font-size: 1.3rem;">Checklist Thói Quen Lookmaxxing Hàng Ngày</h3>
-            <p style="font-size: 0.86rem; color: var(--text-muted);">Tick chọn các mục đã hoàn thành hôm nay (tự động lưu trên trình duyệt của bạn).</p>
-          </div>
-          <div style="display: flex; gap: 10px; align-items: center;">
-            <span class="tag tag-gold" id="trackerProgress">0 / 10 Hoàn thành</span>
-            <button class="pill-btn" id="resetTrackerBtn">Đặt lại ngày mới</button>
-          </div>
+          <div><h3 style="font-size: 1.3rem;">Checklist Thói Quen Lookmaxxing Hàng Ngày</h3><p style="font-size: 0.86rem; color: var(--text-muted);">Tick chọn các mục đã hoàn thành hôm nay (tự động lưu trên trình duyệt của bạn).</p></div>
+          <div style="display: flex; gap: 10px; align-items: center;"><span class="tag tag-gold" id="trackerProgress">0 / 10 Hoàn thành</span><button class="pill-btn" id="resetTrackerBtn">Đặt lại ngày mới</button></div>
         </div>
         <div class="checklist-grid" id="lookmaxChecklist"></div>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
   <footer>
     <div class="container">
-      <p><strong>VTN FITNESS LAB</strong> — Nền tảng Thể hình, Scan Calories qua Ảnh, Heavy Duty, Max 7/5/3 (SmallGym), TPBS & Lookmaxxing Toàn Diện.</p>
+      <p><strong>VTN FITNESS LAB</strong> — Nền tảng Thể hình, Tự động Thiết kế Thực đơn, Scan Calories qua Ảnh, Heavy Duty, Max 7/5/3, TPBS & Lookmaxxing.</p>
       <p style="margin-top: 6px;">Thiết kế chuẩn Dark Industrial Gym • Chú trọng kỹ thuật chuẩn, phục hồi thông minh và kỷ luật bền vững.</p>
     </div>
   </footer>
 
-  <!-- EXERCISE DETAIL MODAL -->
   <div class="modal-backdrop" id="exModal">
-    <div class="modal-content">
-      <button class="modal-close" id="closeModal" aria-label="Đóng">✕</button>
-      <div id="modalBody"></div>
-    </div>
+    <div class="modal-content"><button class="modal-close" id="closeModal" aria-label="Đóng">✕</button><div id="modalBody"></div></div>
   </div>
 
   <script>
     function handleImgError(img, title, subtitle) {
       img.onerror = null;
-      const svg = `
-        <svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
-          <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#191d25"/><stop offset="100%" stop-color="#0b0d10"/></linearGradient></defs>
-          <rect width="400" height="500" fill="url(#g)"/>
-          <circle cx="200" cy="185" r="72" fill="#212631" stroke="#c7a152" stroke-width="2"/>
-          <path d="M125 360 C125 290, 275 290, 275 360" fill="#212631" stroke="#3b4454" stroke-width="2"/>
-          <text x="200" y="198" text-anchor="middle" fill="#c7a152" font-family="sans-serif" font-weight="700" font-size="26">${title}</text>
-          <text x="200" y="420" text-anchor="middle" fill="#9aa3b2" font-family="sans-serif" font-size="16">${subtitle}</text>
-        </svg>`;
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#191d25"/><stop offset="100%" stop-color="#0b0d10"/></linearGradient></defs><rect width="400" height="500" fill="url(#g)"/><circle cx="200" cy="185" r="72" fill="#212631" stroke="#c7a152" stroke-width="2"/><path d="M125 360 C125 290, 275 290, 275 360" fill="#212631" stroke="#3b4454" stroke-width="2"/><text x="200" y="198" text-anchor="middle" fill="#c7a152" font-family="sans-serif" font-weight="700" font-size="26">${title}</text><text x="200" y="420" text-anchor="middle" fill="#9aa3b2" font-family="sans-serif" font-size="16">${subtitle}</text></svg>`;
       img.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
     }
 
-    const menuToggle = document.getElementById('menuToggle');
-    const navLinks = document.getElementById('navLinks');
+    const menuToggle = document.getElementById('menuToggle'), navLinks = document.getElementById('navLinks');
     menuToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
     navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
 
@@ -1087,8 +855,7 @@
 
     document.getElementById('totalExStat').textContent = exercises.length + '+';
     let currentMuscle = 'all', currentEq = 'all', currentSearch = '';
-    const exerciseGrid = document.getElementById('exerciseGrid');
-    const exerciseCount = document.getElementById('exerciseCount');
+    const exerciseGrid = document.getElementById('exerciseGrid'), exerciseCount = document.getElementById('exerciseCount');
 
     function renderExercises() {
       const filtered = exercises.filter(ex => {
@@ -1109,13 +876,8 @@
         return `
           <article class="exercise-card">
             <div>
-              <div class="ex-top">
-                <div><h3 class="ex-title">${ex.name}</h3><div class="ex-vi">${ex.vi}</div></div>
-                <span class="tag ${eqClass}">${ex.gearTag}</span>
-              </div>
-              <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px;">
-                <span class="tag tag-crimson">${ex.muscle}</span><span class="tag">${ex.equipment}</span>
-              </div>
+              <div class="ex-top"><div><h3 class="ex-title">${ex.name}</h3><div class="ex-vi">${ex.vi}</div></div><span class="tag ${eqClass}">${ex.gearTag}</span></div>
+              <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px;"><span class="tag tag-crimson">${ex.muscle}</span><span class="tag">${ex.equipment}</span></div>
               <div class="ex-specs">
                 <div class="ex-spec-line"><strong>Chuyển động:</strong> ${ex.movement}</div>
                 <div class="ex-spec-line"><strong>Mục tiêu:</strong> ${ex.goal}</div>
@@ -1124,46 +886,251 @@
               </div>
             </div>
             <button class="ex-detail-btn" onclick="openExModal(${idx})">Xem Kỹ Thuật & Lỗi Cần Tránh</button>
-          </article>
-        `;
+          </article>`;
       }).join('');
     }
-
     document.querySelectorAll('#muscleFilters .pill-btn').forEach(b => b.addEventListener('click', () => {
-      document.querySelectorAll('#muscleFilters .pill-btn').forEach(x => x.classList.remove('active'));
-      b.classList.add('active'); currentMuscle = b.dataset.muscle; renderExercises();
+      document.querySelectorAll('#muscleFilters .pill-btn').forEach(x => x.classList.remove('active')); b.classList.add('active'); currentMuscle = b.dataset.muscle; renderExercises();
     }));
     document.querySelectorAll('#equipmentFilters .pill-btn').forEach(b => b.addEventListener('click', () => {
-      document.querySelectorAll('#equipmentFilters .pill-btn').forEach(x => x.classList.remove('eq-active'));
-      b.classList.add('eq-active'); currentEq = b.dataset.eq; renderExercises();
+      document.querySelectorAll('#equipmentFilters .pill-btn').forEach(x => x.classList.remove('eq-active')); b.classList.add('eq-active'); currentEq = b.dataset.eq; renderExercises();
     }));
     document.getElementById('exerciseSearch').addEventListener('input', e => { currentSearch = e.target.value; renderExercises(); });
-
     const exModal = document.getElementById('exModal'), modalBody = document.getElementById('modalBody');
     document.getElementById('closeModal').addEventListener('click', () => exModal.classList.remove('open'));
     exModal.addEventListener('click', e => { if (e.target === exModal) exModal.classList.remove('open'); });
     window.openExModal = idx => {
       const ex = exercises[idx];
-      modalBody.innerHTML = `
-        <span class="tag tag-crimson" style="margin-bottom:8px;">${ex.muscle} • ${ex.equipment} (${ex.gearTag})</span>
-        <h2 style="font-size:1.7rem; line-height:1.15; margin-bottom:4px;">${ex.name}</h2>
-        <p style="color:var(--text-muted); margin-bottom:14px;">${ex.vi}</p>
-        <div class="modal-section"><h4>Phân Tích Sinh Cơ Học</h4>
-          <p><strong>Mẫu chuyển động:</strong> ${ex.movement}</p><p><strong>Mục tiêu:</strong> ${ex.goal}</p>
-          <p><strong>Nhóm cơ chính:</strong> ${ex.primary}</p><p><strong>Nhóm cơ phụ:</strong> ${ex.secondary}</p>
-        </div>
-        <div class="modal-section"><h4>Kỹ Thuật Thực Hiện Chuẩn</h4><p>${ex.cues}</p></div>
-        <div class="modal-section" style="border-left:3px solid var(--accent-crimson);"><h4 style="color:#f08a82;">Lỗi Phổ Biến Cần Tránh</h4><p>${ex.mistakes}</p></div>
-      `;
+      modalBody.innerHTML = `<span class="tag tag-crimson" style="margin-bottom:8px;">${ex.muscle} • ${ex.equipment} (${ex.gearTag})</span><h2 style="font-size:1.7rem; line-height:1.15; margin-bottom:4px;">${ex.name}</h2><p style="color:var(--text-muted); margin-bottom:14px;">${ex.vi}</p><div class="modal-section"><h4>Phân Tích Sinh Cơ Học</h4><p><strong>Mẫu chuyển động:</strong> ${ex.movement}</p><p><strong>Mục tiêu:</strong> ${ex.goal}</p><p><strong>Nhóm cơ chính:</strong> ${ex.primary}</p><p><strong>Nhóm cơ phụ:</strong> ${ex.secondary}</p></div><div class="modal-section"><h4>Kỹ Thuật Thực Hiện Chuẩn</h4><p>${ex.cues}</p></div><div class="modal-section" style="border-left:3px solid var(--accent-crimson);"><h4 style="color:#f08a82;">Lỗi Phổ Biến Cần Tránh</h4><p>${ex.mistakes}</p></div>`;
       exModal.classList.add('open');
     };
     renderExercises();
 
     // ==========================================
-    // 2. NUTRITION / TDEE / BMR / BMI (SHARED TARGETS)
+    // 2. NUTRITION / TDEE / BMI + AUTO MEAL PLANNER
     // ==========================================
-    let dailyTargets = { cal: 2949, p: 151, f: 82, c: 402 };
+    let dailyTargets = { cal: 2949, p: 151, f: 82, c: 402, bmi: 23.5, bf: NaN, goal: 'bulk' };
+    let menuSeed = 0;
+    let currentGeneratedMeals = [];
     const calcForm = document.getElementById('calcForm');
+
+    // Macro densities per 100g (cooked or standard edible unit)
+    const foodItemsDB = {
+      // Proteins (per 100g or 1 unit)
+      chicken_breast: { label: "Ức gà áp chảo / luộc", unit: "g", base: 100, cal: 165, p: 31, c: 0, f: 3.6 },
+      chicken_thigh:  { label: "Đùi gà lọc da nướng", unit: "g", base: 100, cal: 195, p: 25, c: 0, f: 10 },
+      beef_lean:      { label: "Thịt bò nạc áp chảo", unit: "g", base: 100, cal: 215, p: 26, c: 0, f: 12 },
+      salmon:         { label: "Cá hồi áp chảo", unit: "g", base: 100, cal: 208, p: 20, c: 0, f: 13 },
+      white_fish:     { label: "Cá diêu hồng / cá lóc hấp", unit: "g", base: 100, cal: 125, p: 22, c: 0, f: 3.5 },
+      pork_loin:      { label: "Thịt thăn heo nạc", unit: "g", base: 100, cal: 145, p: 24, c: 0, f: 5 },
+      tofu:           { label: "Đậu hũ non / áp chảo", unit: "g", base: 100, cal: 95, p: 10, c: 2, f: 5 },
+      egg:            { label: "Trứng gà nguyên quả", unit: "quả", base: 1, cal: 72, p: 6.3, c: 0.4, f: 5 },
+      egg_white:      { label: "Lòng trắng trứng", unit: "quả", base: 1, cal: 17, p: 3.6, c: 0.2, f: 0 },
+      whey:           { label: "Whey Protein Isolate", unit: "muỗng", base: 1, cal: 120, p: 25, c: 2, f: 1 },
+      greek_yogurt:   { label: "Sữa chua Hy Lạp ít đường", unit: "hũ (100g)", base: 1, cal: 95, p: 10, c: 6, f: 3 },
+
+      // Carbs (cooked values)
+      white_rice:     { label: "Cơm trắng chín", unit: "g", base: 100, cal: 130, p: 2.7, c: 28, f: 0.3 },
+      brown_rice:     { label: "Cơm gạo lứt chín", unit: "g", base: 100, cal: 112, p: 2.6, c: 23, f: 0.9 },
+      sweet_potato:   { label: "Khoai lang hấp / nướng", unit: "g", base: 100, cal: 90, p: 2, c: 21, f: 0.2 },
+      oats:           { label: "Yến mạch cán dẹt", unit: "g", base: 100, cal: 375, p: 13, c: 66, f: 6.5 },
+      bread_whole:    { label: "Bánh mì nguyên cám / Sandwich", unit: "lát", base: 1, cal: 75, p: 3.2, c: 13, f: 1 },
+      banana:         { label: "Chuối chín vừa", unit: "quả", base: 1, cal: 95, p: 1.1, c: 24, f: 0.3 },
+      pho_noodle:     { label: "Bánh phở / Bún tươi", unit: "g", base: 100, cal: 115, p: 2, c: 25, f: 0.3 },
+
+      // Fats & Veggies
+      olive_oil:      { label: "Dầu oliu / Dầu ăn", unit: "g (1 thìa ~5g)", base: 10, cal: 88, p: 0, c: 0, f: 10 },
+      avocado:        { label: "Quả bơ sáp", unit: "g", base: 100, cal: 160, p: 2, c: 8.5, f: 14.7 },
+      peanut_butter:  { label: "Bơ đậu phộng tự nhiên", unit: "g", base: 10, cal: 59, p: 2.5, c: 2, f: 5 },
+      almonds:        { label: "Hạt hạnh nhân / Hạt điều", unit: "g", base: 10, cal: 58, p: 2.1, c: 2.2, f: 5 },
+      greens:         { label: "Rau xanh (Bông cải / Cải thìa / Salad)", unit: "g", base: 100, cal: 32, p: 2.5, c: 5.5, f: 0.3 }
+    };
+
+    function formatItemAmount(itemKey, targetVal) {
+      const f = foodItemsDB[itemKey];
+      if (!f) return { text: '', cal: 0, p: 0, c: 0, f: 0 };
+      let qty = targetVal;
+      if (f.unit === 'g' || f.unit.startsWith('g ')) {
+        qty = Math.max(f.base === 10 ? 5 : 40, Math.round(qty / 5) * 5);
+      } else {
+        qty = Math.max(1, Math.round(qty));
+      }
+      const ratio = qty / f.base;
+      return {
+        label: f.label,
+        amtText: `${qty} ${f.unit}`,
+        cal: Math.round(f.cal * ratio),
+        p: Math.round(f.p * ratio),
+        c: Math.round(f.c * ratio),
+        f: Math.round(f.f * ratio)
+      };
+    }
+
+    function generateAutoMealPlan() {
+      const mealCount = parseInt(document.getElementById('mealCountSelect').value, 10);
+      const style = document.getElementById('mealStyleSelect').value;
+      const { cal, p, c, f, bmi, bf, goal } = dailyTargets;
+
+      // 1. BMI + Goal Strategy Diagnosis
+      const isMuscularHighBmi = !isNaN(bf) && bf < 18 && bmi >= 25;
+      let bmiProfile = 'normal';
+      let diagHtml = '';
+
+      if (bmi < 18.5) {
+        bmiProfile = 'underweight';
+        diagHtml = `<strong>Phân tích BMI (${bmi.toFixed(1)} — Thiếu cân):</strong> Hệ thống ưu tiên thực phẩm giàu mật độ năng lượng sạch, dễ tiêu hóa (cơm trắng, thịt bò/đùi gà, chuối, bơ đậu phộng) để giúp bạn tăng cân & cơ hiệu quả.` +
+          (goal === 'cut' ? ` <span style="color:#f08a82;">⚠️ Lưu ý: BMI đang thấp hơn 18.5, bạn nên cân nhắc chuyển mục tiêu sang Lean Bulk thay vì Cutting!</span>` : '');
+      } else if (bmi >= 25 && !isMuscularHighBmi) {
+        bmiProfile = 'overweight';
+        diagHtml = `<strong>Phân tích BMI (${bmi.toFixed(1)} — Thừa cân / Nhiều mỡ):</strong> Thực đơn tự động chuyển sang nhóm thực phẩm <strong>High-Volume Low-Calorie</strong> (gạo lứt, khoai lang, ức gà, cá hấp, gấp đôi rau xanh) để giữ no lâu và kiểm soát đường huyết tốt nhất.`;
+      } else if (isMuscularHighBmi) {
+        bmiProfile = 'muscular';
+        diagHtml = `<strong>Phân tích BMI (${bmi.toFixed(1)}) + % Mỡ (${bf}%):</strong> Hệ thống nhận diện bạn có <strong>khối lượng cơ bắp cao (Athlete)</strong> nên không áp dụng cắt giảm cực đoan, chia khẩu phần tối ưu theo đúng mục tiêu hiện tại.`;
+      } else {
+        bmiProfile = 'normal';
+        diagHtml = `<strong>Phân tích BMI (${bmi.toFixed(1)} — Cân đối):</strong> Chỉ số hình thể chuẩn. Khẩu phần từng bữa được chia tự động theo đúng mục tiêu <strong>${cal.toLocaleString('vi-VN')} kcal</strong> (${p}g P • ${c}g C • ${f}g F).`;
+      }
+      document.getElementById('plannerDiagnosis').innerHTML = diagHtml;
+
+      // 2. Determine food pool based on BMI Profile + Style + menuSeed
+      const leanMode = (bmiProfile === 'overweight' || goal === 'cut' || goal === 'recomp');
+      let carbMain = leanMode ? (menuSeed % 2 === 0 ? 'brown_rice' : 'sweet_potato') : 'white_rice';
+      let carbAlt = leanMode ? 'sweet_potato' : (menuSeed % 2 === 0 ? 'white_rice' : 'pho_noodle');
+      if (style === 'prep') { carbMain = leanMode ? 'sweet_potato' : 'white_rice'; carbAlt = 'brown_rice'; }
+      if (style === 'budget') { carbMain = 'white_rice'; carbAlt = 'white_rice'; }
+
+      let pMorning = style === 'budget' ? 'egg' : (menuSeed % 2 === 0 ? 'egg' : 'whey');
+      let pLunch = style === 'budget' ? 'chicken_thigh' : (leanMode ? 'chicken_breast' : (menuSeed % 2 === 0 ? 'beef_lean' : 'chicken_breast'));
+      let pDinner = style === 'budget' ? (menuSeed % 2 === 0 ? 'pork_loin' : 'tofu') : (leanMode ? 'white_fish' : (menuSeed % 2 === 0 ? 'salmon' : 'pork_loin'));
+      if (style === 'prep') { pLunch = 'chicken_breast'; pDinner = leanMode ? 'white_fish' : 'beef_lean'; }
+
+      let fatSrc = style === 'budget' ? 'peanut_butter' : (menuSeed % 2 === 0 ? 'olive_oil' : 'avocado');
+      let vegQty = leanMode ? 220 : 150;
+
+      // 3. Meal calorie/macro distribution ratios
+      const layouts = {
+        3: [
+          { title: "Bữa Sáng (Nạp năng lượng)", type: "Bữa Sáng", pPct: 0.25, cPct: 0.28, fPct: 0.30, kind: 'breakfast' },
+          { title: "Bữa Trưa (Bữa chính lớn)", type: "Bữa Trưa", pPct: 0.40, cPct: 0.42, fPct: 0.35, kind: 'lunch' },
+          { title: "Bữa Tối (Phục hồi cơ)", type: "Bữa Tối", pPct: 0.35, cPct: 0.30, fPct: 0.35, kind: 'dinner' }
+        ],
+        4: [
+          { title: "Bữa Sáng", type: "Bữa Sáng", pPct: 0.22, cPct: 0.24, fPct: 0.28, kind: 'breakfast' },
+          { title: "Bữa Trưa", type: "Bữa Trưa", pPct: 0.33, cPct: 0.34, fPct: 0.30, kind: 'lunch' },
+          { title: "Bữa Phụ (Trước / Sau Tập)", type: "Bữa Phụ / Pre-Post", pPct: 0.17, cPct: 0.20, fPct: 0.12, kind: 'snack1' },
+          { title: "Bữa Tối", type: "Bữa Tối", pPct: 0.28, cPct: 0.22, fPct: 0.30, kind: 'dinner' }
+        ],
+        5: [
+          { title: "Bữa Sáng", type: "Bữa Sáng", pPct: 0.20, cPct: 0.22, fPct: 0.25, kind: 'breakfast' },
+          { title: "Bữa Phụ Sáng", type: "Bữa Phụ / Pre-Post", pPct: 0.12, cPct: 0.14, fPct: 0.15, kind: 'snack2' },
+          { title: "Bữa Trưa", type: "Bữa Trưa", pPct: 0.28, cPct: 0.30, fPct: 0.25, kind: 'lunch' },
+          { title: "Bữa Pre / Post-Workout", type: "Bữa Phụ / Pre-Post", pPct: 0.15, cPct: 0.16, fPct: 0.10, kind: 'snack1' },
+          { title: "Bữa Tối", type: "Bữa Tối", pPct: 0.25, cPct: 0.18, fPct: 0.25, kind: 'dinner' }
+        ]
+      };
+
+      const chosenLayout = layouts[mealCount];
+      currentGeneratedMeals = chosenLayout.map(slot => {
+        const targetP = p * slot.pPct;
+        const targetC = c * slot.cPct;
+        const targetF = f * slot.fPct;
+        const items = [];
+
+        if (slot.kind === 'breakfast') {
+          if (pMorning === 'egg') {
+            const eggs = Math.min(4, Math.max(2, Math.round(targetP / 7.5)));
+            items.push(formatItemAmount('egg', eggs));
+            if (targetP - eggs * 6.3 > 10) items.push(formatItemAmount('egg_white', Math.round((targetP - eggs * 6.3) / 3.6)));
+            const slices = Math.max(2, Math.round(targetC / 15));
+            if (style === 'prep' || menuSeed % 2 === 1) items.push(formatItemAmount('oats', (targetC / 66) * 100));
+            else items.push(formatItemAmount('bread_whole', slices));
+          } else {
+            items.push(formatItemAmount('whey', Math.max(1, Math.round(targetP / 25))));
+            items.push(formatItemAmount('oats', (targetC * 0.7 / 66) * 100));
+            items.push(formatItemAmount('banana', 1));
+            if (targetF > 12) items.push(formatItemAmount('peanut_butter', (targetF / 5) * 10));
+          }
+        } else if (slot.kind === 'lunch' || slot.kind === 'dinner') {
+          const pk = slot.kind === 'lunch' ? pLunch : pDinner;
+          const ck = slot.kind === 'lunch' ? carbMain : carbAlt;
+          const pFood = foodItemsDB[pk];
+          const cFood = foodItemsDB[ck];
+          const pGrams = (targetP * 0.88 / pFood.p) * pFood.base;
+          items.push(formatItemAmount(pk, pGrams));
+          const cGrams = (Math.max(15, targetC - 8) / cFood.c) * cFood.base;
+          items.push(formatItemAmount(ck, cGrams));
+          items.push(formatItemAmount('greens', vegQty));
+          const pItem = items[0];
+          const remF = Math.max(0, targetF - pItem.f);
+          if (remF >= 4) {
+            const fFood = foodItemsDB[fatSrc];
+            items.push(formatItemAmount(fatSrc, (remF / fFood.f) * fFood.base));
+          }
+        } else if (slot.kind === 'snack1') {
+          items.push(formatItemAmount(style === 'budget' ? 'egg' : 'whey', style === 'budget' ? 3 : Math.max(1, Math.round(targetP / 25))));
+          items.push(formatItemAmount('banana', Math.max(1, Math.round(targetC / 26))));
+          if (targetC > 45) items.push(formatItemAmount('bread_whole', 2));
+        } else {
+          items.push(formatItemAmount(style === 'budget' ? 'tofu' : 'greek_yogurt', style === 'budget' ? 180 : Math.max(1, Math.round(targetP / 12))));
+          items.push(formatItemAmount('banana', 1));
+          if (targetF > 7) items.push(formatItemAmount('almonds', (targetF / 5) * 10));
+        }
+
+        const mealTotals = items.reduce((a, it) => {
+          a.cal += it.cal; a.p += it.p; a.c += it.c; a.f += it.f; return a;
+        }, { cal: 0, p: 0, c: 0, f: 0 });
+
+        return {
+          title: slot.title,
+          mealType: slot.type,
+          items,
+          ...mealTotals
+        };
+      });
+
+      const gridEl = document.getElementById('generatedMealsGrid');
+      gridEl.innerHTML = currentGeneratedMeals.map((m, idx) => `
+        <div class="gen-meal-card">
+          <div>
+            <div class="gen-meal-head">
+              <h4>${m.title}</h4>
+              <span class="tag tag-gold">${m.cal} kcal</span>
+            </div>
+            <ul class="gen-meal-items" style="margin-top:10px;">
+              ${m.items.map(it => `<li><span>${it.label}</span><span class="amt">${it.amtText}</span></li>`).join('')}
+            </ul>
+          </div>
+          <div class="gen-meal-footer">
+            <small style="color:var(--text-muted); font-size:0.78rem;">P: <strong>${m.p}g</strong> • C: <strong>${m.c}g</strong> • F: <strong>${m.f}g</strong></small>
+            <button type="button" class="log-meal-mini-btn" onclick="logGeneratedMeal(${idx})">➕ Nạp vào Nhật ký</button>
+          </div>
+        </div>
+      `).join('');
+
+      const daySum = currentGeneratedMeals.reduce((a, m) => {
+        a.cal += m.cal; a.p += m.p; a.c += m.c; a.f += m.f; return a;
+      }, { cal: 0, p: 0, c: 0, f: 0 });
+
+      document.getElementById('plannerSummaryBar').innerHTML = `
+        <div><strong>Tổng thực đơn thiết kế:</strong> <span style="color:var(--accent-gold); font-weight:700;">${daySum.cal.toLocaleString('vi-VN')} kcal</span> (Mục tiêu: ${cal.toLocaleString('vi-VN')} kcal)</div>
+        <div style="color:var(--text-muted);">Protein: <strong style="color:var(--text-main);">${daySum.p}g</strong> / ${p}g &nbsp;|&nbsp; Carb: <strong style="color:var(--text-main);">${daySum.c}g</strong> / ${c}g &nbsp;|&nbsp; Fat: <strong style="color:var(--text-main);">${daySum.f}g</strong> / ${f}g</div>
+      `;
+    }
+
+    window.logGeneratedMeal = function(idx) {
+      const m = currentGeneratedMeals[idx];
+      if (!m) return;
+      const summaryName = `${m.title}: ${m.items.map(i => `${i.label} (${i.amtText})`).slice(0, 2).join(' + ')}`;
+      const nowTime = new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' });
+      foodLogs.unshift({ name: summaryName, mealType: m.mealType, cal: m.cal, p: m.p, c: m.c, f: m.f, img: '', time: nowTime });
+      localStorage.setItem(LOG_STORAGE, JSON.stringify(foodLogs));
+      renderFoodLog();
+      document.getElementById('phototracker').scrollIntoView({ behavior: 'smooth' });
+    };
+
+    document.getElementById('mealCountSelect').addEventListener('change', generateAutoMealPlan);
+    document.getElementById('mealStyleSelect').addEventListener('change', generateAutoMealPlan);
+    document.getElementById('btnRerollMenu').addEventListener('click', () => { menuSeed++; generateAutoMealPlan(); });
 
     function calculateNutrition() {
       const gender = document.getElementById('gender').value;
@@ -1225,14 +1192,15 @@
       document.getElementById('resWater').textContent = `${(weight * 0.042).toFixed(1)} lít/ngày`;
       document.getElementById('resFiber').textContent = `${Math.round((targetCal / 1000) * 14)}g/ngày`;
 
-      dailyTargets = { cal: targetCal, p: proteinG, f: fatG, c: carbG };
+      dailyTargets = { cal: targetCal, p: proteinG, f: fatG, c: carbG, bmi, bf: bfInput, goal };
+      generateAutoMealPlan();
       if (typeof renderFoodLog === 'function') renderFoodLog();
     }
 
     calcForm.addEventListener('submit', e => { e.preventDefault(); calculateNutrition(); });
 
     // ==========================================
-    // 3. PHOTO CALORIE TRACKER (CAMERA + AI VISION + OFFLINE)
+    // 3. PHOTO CALORIE TRACKER
     // ==========================================
     const foodLibrary = [
       { name: "Cơm gạo lứt + Ức gà nướng (150g) + Bông cải", cal: 520, p: 48, c: 58, f: 9 },
@@ -1249,137 +1217,66 @@
       { name: "Cơm trắng (1 chén vừa) + Thịt kho trứng (100g)", cal: 480, p: 20, c: 52, f: 20 }
     ];
 
-    let currentImgBase64 = ''; // compressed dataURL
-    let currentBaseFood = { ...foodLibrary[0] };
-    let currentMult = 1;
-    let camStream = null;
-
-    const snapDropzone = document.getElementById('snapDropzone');
-    const foodFileInput = document.getElementById('foodFileInput');
-    const snapPreview = document.getElementById('snapPreview');
-    const snapPlaceholder = document.getElementById('snapPlaceholder');
-    const cameraStreamEl = document.getElementById('cameraStream');
-    const btnPickPhoto = document.getElementById('btnPickPhoto');
-    const btnToggleCam = document.getElementById('btnToggleCam');
-    const btnCaptureCam = document.getElementById('btnCaptureCam');
-
-    const geminiKeyInput = document.getElementById('geminiKeyInput');
-    const aiStatusTag = document.getElementById('aiStatusTag');
+    let currentImgBase64 = '', currentBaseFood = { ...foodLibrary[0] }, currentMult = 1, camStream = null;
+    const snapDropzone = document.getElementById('snapDropzone'), foodFileInput = document.getElementById('foodFileInput');
+    const snapPreview = document.getElementById('snapPreview'), snapPlaceholder = document.getElementById('snapPlaceholder');
+    const cameraStreamEl = document.getElementById('cameraStream'), btnPickPhoto = document.getElementById('btnPickPhoto');
+    const btnToggleCam = document.getElementById('btnToggleCam'), btnCaptureCam = document.getElementById('btnCaptureCam');
+    const geminiKeyInput = document.getElementById('geminiKeyInput'), aiStatusTag = document.getElementById('aiStatusTag');
     const KEY_STORAGE = 'vtn_gemini_api_key';
-    const savedKey = localStorage.getItem(KEY_STORAGE) || '';
-    if (savedKey) {
-      geminiKeyInput.value = savedKey;
-      aiStatusTag.textContent = 'Đã lưu Key • Sẵn sàng AI Vision';
-      aiStatusTag.className = 'tag tag-green';
-    }
 
+    const savedKey = localStorage.getItem(KEY_STORAGE) || '';
+    if (savedKey) { geminiKeyInput.value = savedKey; aiStatusTag.textContent = 'Đã lưu Key • Sẵn sàng AI Vision'; aiStatusTag.className = 'tag tag-green'; }
     document.getElementById('btnSaveKey').addEventListener('click', () => {
       const k = geminiKeyInput.value.trim();
-      if (k) {
-        localStorage.setItem(KEY_STORAGE, k);
-        aiStatusTag.textContent = 'Đã lưu Key • Sẵn sàng AI Vision';
-        aiStatusTag.className = 'tag tag-green';
-      } else {
-        localStorage.removeItem(KEY_STORAGE);
-        aiStatusTag.textContent = 'Chưa nhập Key (Chế độ Offline)';
-        aiStatusTag.className = 'tag tag-steel';
-      }
+      if (k) { localStorage.setItem(KEY_STORAGE, k); aiStatusTag.textContent = 'Đã lưu Key • Sẵn sàng AI Vision'; aiStatusTag.className = 'tag tag-green'; }
+      else { localStorage.removeItem(KEY_STORAGE); aiStatusTag.textContent = 'Chưa nhập Key (Chế độ Offline)'; aiStatusTag.className = 'tag tag-steel'; }
     });
 
     function stopCamera() {
-      if (camStream) {
-        camStream.getTracks().forEach(t => t.stop());
-        camStream = null;
-      }
-      cameraStreamEl.style.display = 'none';
-      btnCaptureCam.style.display = 'none';
-      btnToggleCam.textContent = '🎥 Mở Camera Trực Tiếp';
+      if (camStream) { camStream.getTracks().forEach(t => t.stop()); camStream = null; }
+      cameraStreamEl.style.display = 'none'; btnCaptureCam.style.display = 'none'; btnToggleCam.textContent = '🎥 Mở Camera Trực Tiếp';
     }
-
     function compressAndSetImage(imgSource) {
-      const canvas = document.createElement('canvas');
-      const maxDim = 800;
-      let w = imgSource.naturalWidth || imgSource.videoWidth;
-      let h = imgSource.naturalHeight || imgSource.videoHeight;
-      if (w > maxDim || h > maxDim) {
-        if (w > h) { h = Math.round((h * maxDim) / w); w = maxDim; }
-        else { w = Math.round((w * maxDim) / h); h = maxDim; }
-      }
-      canvas.width = w; canvas.height = h;
-      canvas.getContext('2d').drawImage(imgSource, 0, 0, w, h);
+      const canvas = document.createElement('canvas'), maxDim = 800;
+      let w = imgSource.naturalWidth || imgSource.videoWidth, h = imgSource.naturalHeight || imgSource.videoHeight;
+      if (w > maxDim || h > maxDim) { if (w > h) { h = Math.round((h * maxDim) / w); w = maxDim; } else { w = Math.round((w * maxDim) / h); h = maxDim; } }
+      canvas.width = w; canvas.height = h; canvas.getContext('2d').drawImage(imgSource, 0, 0, w, h);
       currentImgBase64 = canvas.toDataURL('image/jpeg', 0.78);
-      snapPreview.src = currentImgBase64;
-      snapPreview.style.display = 'block';
-      snapPlaceholder.style.display = 'none';
+      snapPreview.src = currentImgBase64; snapPreview.style.display = 'block'; snapPlaceholder.style.display = 'none';
       document.getElementById('scanModeLabel').textContent = 'Đã nhận ảnh bữa ăn! Bấm "Phân Tích AI" hoặc chọn món đối chiếu.';
       document.getElementById('scanConfidence').textContent = 'Ảnh đã sẵn sàng';
     }
-
     function handleFile(file) {
-      if (!file || !file.type.startsWith('image/')) return;
-      stopCamera();
-      const reader = new FileReader();
-      reader.onload = ev => {
-        const img = new Image();
-        img.onload = () => compressAndSetImage(img);
-        img.src = ev.target.result;
-      };
-      reader.readAsDataURL(file);
+      if (!file || !file.type.startsWith('image/')) return; stopCamera();
+      const reader = new FileReader(); reader.onload = ev => { const img = new Image(); img.onload = () => compressAndSetImage(img); img.src = ev.target.result; }; reader.readAsDataURL(file);
     }
-
     btnPickPhoto.addEventListener('click', () => foodFileInput.click());
     foodFileInput.addEventListener('change', e => handleFile(e.target.files[0]));
-
     snapDropzone.addEventListener('dragover', e => { e.preventDefault(); snapDropzone.classList.add('dragover'); });
     snapDropzone.addEventListener('dragleave', () => snapDropzone.classList.remove('dragover'));
-    snapDropzone.addEventListener('drop', e => {
-      e.preventDefault(); snapDropzone.classList.remove('dragover');
-      handleFile(e.dataTransfer.files[0]);
-    });
+    snapDropzone.addEventListener('drop', e => { e.preventDefault(); snapDropzone.classList.remove('dragover'); handleFile(e.dataTransfer.files[0]); });
 
     btnToggleCam.addEventListener('click', async () => {
-      if (camStream) {
-        stopCamera();
-        if (!currentImgBase64) snapPlaceholder.style.display = 'block';
-        return;
-      }
-      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
-        alert('Trình duyệt hoặc môi trường hiện tại không hỗ trợ Camera trực tiếp. Vui lòng bấm "Chụp / Chọn Ảnh"!');
-        return;
-      }
+      if (camStream) { stopCamera(); if (!currentImgBase64) snapPlaceholder.style.display = 'block'; return; }
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { alert('Môi trường hiện tại không hỗ trợ Camera trực tiếp. Vui lòng dùng nút "Chụp / Chọn Ảnh"!'); return; }
       try {
         camStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false });
-        cameraStreamEl.srcObject = camStream;
-        cameraStreamEl.style.display = 'block';
-        snapPreview.style.display = 'none';
-        snapPlaceholder.style.display = 'none';
-        btnCaptureCam.style.display = 'inline-flex';
-        btnToggleCam.textContent = '✖ Tắt Camera';
-      } catch (err) {
-        alert('Không thể truy cập Camera (' + err.message + '). Bạn vẫn có thể dùng nút "Chụp / Chọn Ảnh" bình thường!');
-      }
+        cameraStreamEl.srcObject = camStream; cameraStreamEl.style.display = 'block'; snapPreview.style.display = 'none'; snapPlaceholder.style.display = 'none';
+        btnCaptureCam.style.display = 'inline-flex'; btnToggleCam.textContent = '✖ Tắt Camera';
+      } catch (err) { alert('Không thể truy cập Camera (' + err.message + '). Vui lòng dùng nút "Chụp / Chọn Ảnh"!'); }
     });
+    btnCaptureCam.addEventListener('click', () => { if (!camStream) return; compressAndSetImage(cameraStreamEl); stopCamera(); });
 
-    btnCaptureCam.addEventListener('click', () => {
-      if (!camStream) return;
-      compressAndSetImage(cameraStreamEl);
-      stopCamera();
-    });
-
-    // Quick Food Chips (Offline / Fast Matching)
-    const quickFoodChips = document.getElementById('quickFoodChips');
-    const quickFoodSearch = document.getElementById('quickFoodSearch');
-
+    const quickFoodChips = document.getElementById('quickFoodChips'), quickFoodSearch = document.getElementById('quickFoodSearch');
     function applyBaseFood(item, modeText, confText) {
-      currentBaseFood = { ...item };
-      currentMult = 1;
+      currentBaseFood = { ...item }; currentMult = 1;
       document.querySelectorAll('#portionPills .portion-btn').forEach(b => b.classList.toggle('active', b.dataset.mult === '1'));
       updateScanFields();
       document.getElementById('scanModeLabel').textContent = modeText || 'Đã chọn món chuẩn';
       document.getElementById('scanConfidence').textContent = confText || 'Chỉnh khẩu phần bên dưới';
       document.getElementById('aiBreakdownText').style.display = 'none';
     }
-
     function updateScanFields() {
       document.getElementById('resFoodName').value = currentMult === 1 ? currentBaseFood.name : `${currentBaseFood.name} (${currentMult}x)`;
       document.getElementById('resFoodCal').value = Math.round(currentBaseFood.cal * currentMult);
@@ -1387,415 +1284,153 @@
       document.getElementById('resFoodC').value = Math.round(currentBaseFood.c * currentMult);
       document.getElementById('resFoodF').value = Math.round(currentBaseFood.f * currentMult);
     }
-
     function renderQuickFoodChips() {
       const q = quickFoodSearch.value.trim().toLowerCase();
       const list = foodLibrary.filter(f => !q || f.name.toLowerCase().includes(q));
-      quickFoodChips.innerHTML = list.map((f, idx) => `
-        <button type="button" class="food-chip" data-fidx="${foodLibrary.indexOf(f)}">${f.name} (${f.cal} kcal)</button>
-      `).join('');
-      quickFoodChips.querySelectorAll('.food-chip').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const item = foodLibrary[parseInt(btn.dataset.fidx, 10)];
-          applyBaseFood(item, 'Đối chiếu nhanh từ ảnh & kho món Việt/Gym', 'Ước lượng chuẩn');
-        });
-      });
+      quickFoodChips.innerHTML = list.map(f => `<button type="button" class="food-chip" data-fidx="${foodLibrary.indexOf(f)}">${f.name} (${f.cal} kcal)</button>`).join('');
+      quickFoodChips.querySelectorAll('.food-chip').forEach(btn => btn.addEventListener('click', () => applyBaseFood(foodLibrary[parseInt(btn.dataset.fidx, 10)], 'Đối chiếu nhanh từ ảnh & kho món Việt/Gym', 'Ước lượng chuẩn')));
     }
-    quickFoodSearch.addEventListener('input', renderQuickFoodChips);
-    renderQuickFoodChips();
+    quickFoodSearch.addEventListener('input', renderQuickFoodChips); renderQuickFoodChips();
+    document.querySelectorAll('#portionPills .portion-btn').forEach(btn => btn.addEventListener('click', () => {
+      document.querySelectorAll('#portionPills .portion-btn').forEach(b => b.classList.remove('active')); btn.classList.add('active'); currentMult = parseFloat(btn.dataset.mult); updateScanFields();
+    }));
 
-    document.querySelectorAll('#portionPills .portion-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('#portionPills .portion-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        currentMult = parseFloat(btn.dataset.mult);
-        updateScanFields();
-      });
-    });
-
-    // AI Vision Analysis via Gemini API
     document.getElementById('btnAnalyzeAI').addEventListener('click', async () => {
-      if (!currentImgBase64) {
-        alert('Vui lòng chụp hoặc tải ảnh món ăn lên trước khi bấm Phân Tích AI!');
-        return;
-      }
+      if (!currentImgBase64) { alert('Vui lòng chụp hoặc tải ảnh món ăn lên trước!'); return; }
       const apiKey = geminiKeyInput.value.trim();
-      if (!apiKey) {
-        alert('Bạn chưa nhập Gemini API Key. Hãy chọn nhanh món ở khung "Gán / Đối Chiếu Nhanh Món Ăn" bên dưới, hoặc dán API Key miễn phí từ Google AI Studio để AI tự đọc ảnh!');
-        return;
-      }
-
-      const model = document.getElementById('geminiModelSelect').value;
-      const btn = document.getElementById('btnAnalyzeAI');
-      const oldText = btn.textContent;
-      btn.textContent = '⏳ Đang phân tích ảnh...';
-      btn.disabled = true;
-
+      if (!apiKey) { alert('Chưa nhập Gemini API Key. Hãy chọn nhanh món bên dưới hoặc dán API Key miễn phí từ Google AI Studio!'); return; }
+      const model = document.getElementById('geminiModelSelect').value, btn = document.getElementById('btnAnalyzeAI'), oldText = btn.textContent;
+      btn.textContent = '⏳ Đang phân tích ảnh...'; btn.disabled = true;
       try {
         const base64Data = currentImgBase64.split(',')[1];
-        const promptText = `Bạn là chuyên gia dinh dưỡng thể hình. Hãy nhìn ảnh bữa ăn này, ước lượng các thành phần thực phẩm, khối lượng (gram), tổng Calories, Protein (g), Carbs (g), Fat (g). Trả về DUY NHẤT một JSON hợp lệ theo đúng cấu trúc sau (không bọc markdown):
-{"name":"Tên tổng quát món ăn bằng tiếng Việt","cal":550,"p":40,"c":60,"f":15,"confidence":"Cao / Trung bình","items":["Món 1 (~150g): 250 kcal","Món 2 (~200g): 300 kcal"]}`;
-
-        const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
-        const resp = await fetch(endpoint, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: [{
-              parts: [
-                { text: promptText },
-                { inline_data: { mime_type: 'image/jpeg', data: base64Data } }
-              ]
-            }],
-            generationConfig: { responseMimeType: 'application/json', temperature: 0.2 }
-          })
+        const promptText = `Bạn là chuyên gia dinh dưỡng thể hình. Nhìn ảnh bữa ăn này, ước lượng các thành phần, khối lượng (gram), tổng Calories, Protein (g), Carbs (g), Fat (g). Trả về DUY NHẤT JSON hợp lệ (không bọc markdown): {"name":"Tên món ăn tiếng Việt","cal":550,"p":40,"c":60,"f":15,"confidence":"Cao / Trung bình","items":["Món 1 (~150g): 250 kcal"]}`;
+        const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ contents: [{ parts: [{ text: promptText }, { inline_data: { mime_type: 'image/jpeg', data: base64Data } }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.2 } })
         });
-
         const data = await resp.json();
         if (!resp.ok) throw new Error(data.error?.message || 'Lỗi kết nối Gemini API');
-
-        const rawText = data.candidates?.[0]?.content?.parts?.[0]?.text || '';
-        const cleaned = rawText.replace(/```json|```/gi, '').trim();
-        const parsed = JSON.parse(cleaned);
-
-        applyBaseFood({
-          name: parsed.name || 'Bữa ăn AI nhận diện',
-          cal: Number(parsed.cal) || 0,
-          p: Number(parsed.p) || 0,
-          c: Number(parsed.c) || 0,
-          f: Number(parsed.f) || 0
-        }, `🤖 AI Vision (${model})`, `Độ tin cậy: ${parsed.confidence || 'Tốt'}`);
-
+        const parsed = JSON.parse((data.candidates?.[0]?.content?.parts?.[0]?.text || '').replace(/```json|```/gi, '').trim());
+        applyBaseFood({ name: parsed.name || 'Bữa ăn AI nhận diện', cal: Number(parsed.cal) || 0, p: Number(parsed.p) || 0, c: Number(parsed.c) || 0, f: Number(parsed.f) || 0 }, `🤖 AI Vision (${model})`, `Độ tin cậy: ${parsed.confidence || 'Tốt'}`);
         const bdEl = document.getElementById('aiBreakdownText');
-        if (Array.isArray(parsed.items) && parsed.items.length) {
-          bdEl.innerHTML = '<strong>Chi tiết AI ước lượng trên đĩa:</strong> ' + parsed.items.join(' • ');
-          bdEl.style.display = 'block';
-        }
-      } catch (err) {
-        alert('Không thể phân tích bằng AI (' + err.message + '). Bạn có thể thử đổi Model hoặc dùng bảng Chọn Nhanh Món Ăn bên dưới.');
-      } finally {
-        btn.textContent = oldText;
-        btn.disabled = false;
-      }
+        if (Array.isArray(parsed.items) && parsed.items.length) { bdEl.innerHTML = '<strong>Chi tiết AI ước lượng:</strong> ' + parsed.items.join(' • '); bdEl.style.display = 'block'; }
+      } catch (err) { alert('Lỗi phân tích AI (' + err.message + '). Bạn vẫn có thể chọn nhanh món ăn bên dưới.'); }
+      finally { btn.textContent = oldText; btn.disabled = false; }
     });
 
-    // Daily Food Log (LocalStorage)
     const todayStr = new Date().toISOString().slice(0, 10);
     document.getElementById('todayDateLabel').textContent = new Date().toLocaleDateString('vi-VN');
     const LOG_STORAGE = 'vtn_food_log_' + todayStr;
-
     let foodLogs = JSON.parse(localStorage.getItem(LOG_STORAGE) || '[]');
 
     function renderFoodLog() {
-      const totals = foodLogs.reduce((acc, m) => {
-        acc.cal += m.cal; acc.p += m.p; acc.c += m.c; acc.f += m.f; return acc;
-      }, { cal: 0, p: 0, c: 0, f: 0 });
-
-      const rem = dailyTargets.cal - totals.cal;
-      const remTag = document.getElementById('calRemainingTag');
-      if (rem >= 0) {
-        remTag.textContent = `Còn lại: ${rem.toLocaleString('vi-VN')} kcal`;
-        remTag.className = 'tag tag-green';
-      } else {
-        remTag.textContent = `Vượt mục tiêu: +${Math.abs(rem).toLocaleString('vi-VN')} kcal`;
-        remTag.className = 'tag tag-crimson';
-      }
+      const totals = foodLogs.reduce((acc, m) => { acc.cal += m.cal; acc.p += m.p; acc.c += m.c; acc.f += m.f; return acc; }, { cal: 0, p: 0, c: 0, f: 0 });
+      const rem = dailyTargets.cal - totals.cal, remTag = document.getElementById('calRemainingTag');
+      if (rem >= 0) { remTag.textContent = `Còn lại: ${rem.toLocaleString('vi-VN')} kcal`; remTag.className = 'tag tag-green'; }
+      else { remTag.textContent = `Vượt mục tiêu: +${Math.abs(rem).toLocaleString('vi-VN')} kcal`; remTag.className = 'tag tag-crimson'; }
 
       document.getElementById('logCalText').textContent = `${totals.cal.toLocaleString('vi-VN')} / ${dailyTargets.cal.toLocaleString('vi-VN')} kcal`;
       document.getElementById('logPText').textContent = `${totals.p}/${dailyTargets.p}g`;
       document.getElementById('logFText').textContent = `${totals.f}/${dailyTargets.f}g`;
       document.getElementById('logCText').textContent = `${totals.c}/${dailyTargets.c}g`;
-
-      const calPct = Math.min(100, Math.round((totals.cal / Math.max(1, dailyTargets.cal)) * 100));
-      const calBar = document.getElementById('logCalBar');
-      calBar.style.width = calPct + '%';
-      calBar.style.background = rem < 0 ? 'var(--accent-crimson)' : calPct > 85 ? 'var(--warning)' : 'var(--success)';
-
+      const calPct = Math.min(100, Math.round((totals.cal / Math.max(1, dailyTargets.cal)) * 100)), calBar = document.getElementById('logCalBar');
+      calBar.style.width = calPct + '%'; calBar.style.background = rem < 0 ? 'var(--accent-crimson)' : calPct > 85 ? 'var(--warning)' : 'var(--success)';
       document.getElementById('logPBar').style.width = Math.min(100, Math.round((totals.p / Math.max(1, dailyTargets.p)) * 100)) + '%';
       document.getElementById('logFBar').style.width = Math.min(100, Math.round((totals.f / Math.max(1, dailyTargets.f)) * 100)) + '%';
       document.getElementById('logCBar').style.width = Math.min(100, Math.round((totals.c / Math.max(1, dailyTargets.c)) * 100)) + '%';
-
       document.getElementById('logCountLabel').textContent = `${foodLogs.length} món đã lưu hôm nay`;
 
       const listEl = document.getElementById('foodLogList');
-      if (!foodLogs.length) {
-        listEl.innerHTML = `<div style="text-align:center; padding:18px; color:var(--text-dim); background:var(--bg-secondary); border:1px dashed var(--border-steel); border-radius:8px; font-size:0.85rem;">Chưa có bữa ăn nào hôm nay. Hãy chụp ảnh bữa ăn đầu tiên của bạn!</div>`;
-        return;
-      }
-
+      if (!foodLogs.length) { listEl.innerHTML = `<div style="text-align:center; padding:18px; color:var(--text-dim); background:var(--bg-secondary); border:1px dashed var(--border-steel); border-radius:8px; font-size:0.85rem;">Chưa có bữa ăn nào hôm nay. Hãy chụp ảnh bữa ăn hoặc bấm "Nạp vào Nhật ký" từ Thực Đơn Tự Động!</div>`; return; }
       listEl.innerHTML = foodLogs.map((item, idx) => `
         <div class="food-log-item">
           <div class="food-log-left">
-            ${item.img
-              ? `<img src="${item.img}" class="food-log-thumb" alt="Meal">`
-              : `<div class="food-log-thumb" style="display:grid;place-items:center;font-size:1.3rem;">🍽️</div>`
-            }
-            <div>
-              <strong style="display:block; font-size:0.9rem; line-height:1.25;">${item.name}</strong>
-              <small style="color:var(--accent-gold); font-size:0.75rem;">${item.mealType} • ${item.time}</small>
-              <div style="font-size:0.78rem; color:var(--text-muted); margin-top:2px;">
-                <strong>${item.cal} kcal</strong> &nbsp;|&nbsp; P: ${item.p}g • C: ${item.c}g • F: ${item.f}g
-              </div>
-            </div>
+            ${item.img ? `<img src="${item.img}" class="food-log-thumb" alt="Meal">` : `<div class="food-log-thumb" style="display:grid;place-items:center;font-size:1.3rem;">🍽️</div>`}
+            <div><strong style="display:block; font-size:0.9rem; line-height:1.25;">${item.name}</strong><small style="color:var(--accent-gold); font-size:0.75rem;">${item.mealType} • ${item.time}</small><div style="font-size:0.78rem; color:var(--text-muted); margin-top:2px;"><strong>${item.cal} kcal</strong> | P: ${item.p}g • C: ${item.c}g • F: ${item.f}g</div></div>
           </div>
-          <button type="button" class="delete-log-btn" onclick="deleteFoodLog(${idx})" title="Xóa món này">✕</button>
+          <button type="button" class="delete-log-btn" onclick="deleteFoodLog(${idx})" title="Xóa">✕</button>
         </div>
       `).join('');
     }
-
-    window.deleteFoodLog = idx => {
-      foodLogs.splice(idx, 1);
-      localStorage.setItem(LOG_STORAGE, JSON.stringify(foodLogs));
-      renderFoodLog();
-    };
-
+    window.deleteFoodLog = idx => { foodLogs.splice(idx, 1); localStorage.setItem(LOG_STORAGE, JSON.stringify(foodLogs)); renderFoodLog(); };
     document.getElementById('btnAddFoodLog').addEventListener('click', () => {
-      const name = document.getElementById('resFoodName').value.trim() || 'Bữa ăn';
-      const mealType = document.getElementById('resMealType').value;
-      const cal = Math.max(0, parseInt(document.getElementById('resFoodCal').value, 10) || 0);
-      const p = Math.max(0, parseInt(document.getElementById('resFoodP').value, 10) || 0);
-      const c = Math.max(0, parseInt(document.getElementById('resFoodC').value, 10) || 0);
-      const f = Math.max(0, parseInt(document.getElementById('resFoodF').value, 10) || 0);
-
-      // Tiny thumbnail for localStorage efficiency
+      const name = document.getElementById('resFoodName').value.trim() || 'Bữa ăn', mealType = document.getElementById('resMealType').value;
+      const cal = Math.max(0, parseInt(document.getElementById('resFoodCal').value, 10) || 0), p = Math.max(0, parseInt(document.getElementById('resFoodP').value, 10) || 0);
+      const c = Math.max(0, parseInt(document.getElementById('resFoodC').value, 10) || 0), f = Math.max(0, parseInt(document.getElementById('resFoodF').value, 10) || 0);
       let thumb = '';
-      if (currentImgBase64) {
-        const img = new Image();
-        img.src = currentImgBase64;
-        const tCanvas = document.createElement('canvas');
-        tCanvas.width = 120; tCanvas.height = 120;
-        const ctx = tCanvas.getContext('2d');
-        ctx.drawImage(snapPreview, 0, 0, 120, 120);
-        thumb = tCanvas.toDataURL('image/jpeg', 0.65);
-      }
-
-      const nowTime = new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' });
-      foodLogs.unshift({ name, mealType, cal, p, c, f, img: thumb, time: nowTime });
-      localStorage.setItem(LOG_STORAGE, JSON.stringify(foodLogs));
-      renderFoodLog();
+      if (currentImgBase64) { const tC = document.createElement('canvas'); tC.width = 120; tC.height = 120; tC.getContext('2d').drawImage(snapPreview, 0, 0, 120, 120); thumb = tC.toDataURL('image/jpeg', 0.65); }
+      foodLogs.unshift({ name, mealType, cal, p, c, f, img: thumb, time: new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' }) });
+      localStorage.setItem(LOG_STORAGE, JSON.stringify(foodLogs)); renderFoodLog();
     });
+    document.getElementById('btnClearFoodLog').addEventListener('click', () => { if (!foodLogs.length) return; foodLogs = []; localStorage.setItem(LOG_STORAGE, JSON.stringify(foodLogs)); renderFoodLog(); });
 
-    document.getElementById('btnClearFoodLog').addEventListener('click', () => {
-      if (!foodLogs.length) return;
-      foodLogs = [];
-      localStorage.setItem(LOG_STORAGE, JSON.stringify(foodLogs));
-      renderFoodLog();
-    });
-
-    calculateNutrition(); // runs initial renderFoodLog too
+    calculateNutrition();
 
     // ==========================================
-    // 4. WORKOUT PROGRAMS (HEAVY DUTY + MAX 753 + OTHERS)
+    // 4. WORKOUT PROGRAMS
     // ==========================================
     const programsData = {
       heavyduty: {
         html: `
           <div class="heavy-duty-banner">
-            <div>
-              <span class="tag tag-crimson" style="margin-bottom:8px;">Mike Mentzer Ideal Routine (1993) & HIT Philosophy</span>
-              <h3 style="font-size:1.7rem; margin-bottom:8px;">Triết Lý Tập Luyện HEAVY DUTY (High Intensity Training)</h3>
-              <p style="font-size:0.92rem; color:var(--text-muted);">
-                Phát triển bởi <strong>Mike Mentzer</strong> (1978 Mr. Universe). Triết lý cốt lõi: <em>"Cơ bắp chỉ cần 1 kích thích đủ mạnh tới Failure; tập thêm chỉ phá hủy khả năng phục hồi."</em> Mỗi buổi chỉ kéo dài 30–45 phút, nghỉ hoàn toàn <strong>4–7 ngày</strong> (tối thiểu 72–96 giờ) giữa các buổi.
-              </p>
-            </div>
-            <div style="background: rgba(11,13,16,0.7); border:1px solid var(--border-steel); border-radius:8px; padding:16px; font-size:0.86rem;">
-              <strong style="color:var(--accent-gold); display:block; margin-bottom:8px;">QUY TẮC THÉP HEAVY DUTY:</strong>
-              <ul style="padding-left:16px; color:var(--text-muted);">
-                <li><strong>1 Working Set duy nhất:</strong> 1 hiệp chính chạm ngưỡng thất bại cơ hoàn toàn (Failure).</li>
-                <li><strong>Tempo 4-1-2:</strong> 4s hạ tạ, 1s giữ siết đỉnh, 2s nâng (không giật).</li>
-                <li><strong>Pre-Exhaustion Superset:</strong> Bài cô lập tới Failure ➔ chuyển NGAY (0–5s nghỉ) sang bài Compound.</li>
-              </ul>
-            </div>
+            <div><span class="tag tag-crimson" style="margin-bottom:8px;">Mike Mentzer Ideal Routine (1993) & HIT Philosophy</span><h3 style="font-size:1.7rem; margin-bottom:8px;">Triết Lý Tập Luyện HEAVY DUTY (High Intensity Training)</h3><p style="font-size:0.92rem; color:var(--text-muted);">Phát triển bởi <strong>Mike Mentzer</strong> (1978 Mr. Universe). Triết lý cốt lõi: <em>"Cơ bắp chỉ cần 1 kích thích đủ mạnh tới Failure; tập thêm chỉ phá hủy khả năng phục hồi."</em> Mỗi buổi 30–45 phút, nghỉ hoàn toàn <strong>4–7 ngày</strong> giữa các buổi.</p></div>
+            <div style="background: rgba(11,13,16,0.7); border:1px solid var(--border-steel); border-radius:8px; padding:16px; font-size:0.86rem;"><strong style="color:var(--accent-gold); display:block; margin-bottom:8px;">QUY TẮC THÉP HEAVY DUTY:</strong><ul style="padding-left:16px; color:var(--text-muted);"><li><strong>1 Working Set duy nhất:</strong> Chạm ngưỡng thất bại hoàn toàn (Failure).</li><li><strong>Tempo 4-1-2:</strong> 4s hạ tạ, 1s giữ đỉnh, 2s nâng.</li><li><strong>Pre-Exhaustion Superset:</strong> Cô lập tới Failure ➔ chuyển NGAY sang Compound.</li></ul></div>
           </div>
           <div class="split-days-grid">
-            <div class="day-card">
-              <div class="day-card-head"><h4>Buổi 1: Ngực & Lưng</h4><span class="tag tag-crimson">Nghỉ 4–5 ngày sau buổi</span></div>
-              <table class="day-table"><thead><tr><th>Bài Tập</th><th>Hiệp chính</th><th>Kỹ thuật HIT</th></tr></thead><tbody>
-                <tr><td>Pec Deck Fly / DB Fly</td><td>1 x 6–10</td><td>Pre-exhaust Failure 👇</td></tr>
-                <tr><td>↳ Incline Smith / Bench Press</td><td>1 x 1–3</td><td>Superset (0s nghỉ)</td></tr>
-                <tr><td>Nautilus / Cable Pullover</td><td>1 x 6–10</td><td>Cô lập xô Failure 👇</td></tr>
-                <tr><td>↳ Close-Grip Palms-Up Pulldown</td><td>1 x 6–10</td><td>Superset kéo xô</td></tr>
-                <tr><td>Barbell Deadlift / Bent Row</td><td>1 x 6–10</td><td>Nghỉ 2–3p trước khi vào</td></tr>
-              </tbody></table>
-            </div>
-            <div class="day-card">
-              <div class="day-card-head"><h4>Buổi 2: Chân & Bụng</h4><span class="tag tag-crimson">Nghỉ 4–7 ngày sau buổi</span></div>
-              <table class="day-table"><thead><tr><th>Bài Tập</th><th>Hiệp chính</th><th>Kỹ thuật HIT</th></tr></thead><tbody>
-                <tr><td>Leg Extension Machine</td><td>1 x 8–12</td><td>Pre-exhaust 👇</td></tr>
-                <tr><td>↳ 45° Leg Press / Squat</td><td>1 x 8–12</td><td>Superset ngay</td></tr>
-                <tr><td>Lying / Seated Leg Curl</td><td>1 x 8–12</td><td>Hạ chậm 4s Failure</td></tr>
-                <tr><td>Standing Calf Raise + Cable Crunch</td><td>1 x 12–15</td><td>Dừng 2s ở đáy</td></tr>
-              </tbody></table>
-            </div>
-            <div class="day-card">
-              <div class="day-card-head"><h4>Buổi 3: Vai & Tay</h4><span class="tag tag-crimson">Nghỉ 4–5 ngày sau buổi</span></div>
-              <table class="day-table"><thead><tr><th>Bài Tập</th><th>Hiệp chính</th><th>Kỹ thuật HIT</th></tr></thead><tbody>
-                <tr><td>Dumbbell / Cable Lateral Raise</td><td>1 x 6–10</td><td>Vai giữa Failure</td></tr>
-                <tr><td>Reverse Pec Deck / Rear Fly</td><td>1 x 6–10</td><td>Vai sau chuẩn form</td></tr>
-                <tr><td>Barbell / Preacher Curl</td><td>1 x 6–10</td><td>Không vung lưng</td></tr>
-                <tr><td>Cable Pushdown ➔ Weighted Dips</td><td>1 x 6–10 ➔ 3–5</td><td>Superset tay sau</td></tr>
-              </tbody></table>
-            </div>
-            <div class="day-card">
-              <div class="day-card-head"><h4>Consolidated Routine (1998)</h4><span class="tag tag-gold">Siêu tối giản (1–2 buổi/tuần)</span></div>
-              <table class="day-table"><thead><tr><th>Buổi</th><th>Bài Tập Compound</th><th>Set x Rep</th></tr></thead><tbody>
-                <tr><td><strong>Buổi A</strong></td><td>Barbell Squat (hoặc Leg Press)</td><td>1 x 8–12 (Failure)</td></tr>
-                <tr><td><strong>Buổi A</strong></td><td>Close-Grip Palms-Up Pulldown</td><td>1 x 6–10 (Failure)</td></tr>
-                <tr><td><strong>Buổi B</strong></td><td>Conventional Deadlift</td><td>1 x 6–10 (Failure)</td></tr>
-                <tr><td><strong>Buổi B</strong></td><td>Weighted Dips / Incline Press</td><td>1 x 6–10 (Failure)</td></tr>
-              </tbody></table>
-            </div>
-          </div>
-        `
+            <div class="day-card"><div class="day-card-head"><h4>Buổi 1: Ngực & Lưng</h4><span class="tag tag-crimson">Nghỉ 4–5 ngày</span></div><table class="day-table"><thead><tr><th>Bài Tập</th><th>Set x Rep</th><th>Kỹ thuật</th></tr></thead><tbody><tr><td>Pec Deck Fly / DB Fly</td><td>1 x 6–10</td><td>Pre-exhaust 👇</td></tr><tr><td>↳ Incline Smith / Bench</td><td>1 x 1–3</td><td>Superset (0s nghỉ)</td></tr><tr><td>Nautilus / Cable Pullover</td><td>1 x 6–10</td><td>Cô lập xô 👇</td></tr><tr><td>↳ Close Palms-Up Pulldown</td><td>1 x 6–10</td><td>Superset xô</td></tr><tr><td>Deadlift / Bent Row</td><td>1 x 6–10</td><td>Nghỉ 2–3p trước khi vào</td></tr></tbody></table></div>
+            <div class="day-card"><div class="day-card-head"><h4>Buổi 2: Chân & Bụng</h4><span class="tag tag-crimson">Nghỉ 4–7 ngày</span></div><table class="day-table"><thead><tr><th>Bài Tập</th><th>Set x Rep</th><th>Kỹ thuật</th></tr></thead><tbody><tr><td>Leg Extension Machine</td><td>1 x 8–12</td><td>Pre-exhaust 👇</td></tr><tr><td>↳ 45° Leg Press / Squat</td><td>1 x 8–12</td><td>Superset ngay</td></tr><tr><td>Lying / Seated Leg Curl</td><td>1 x 8–12</td><td>Hạ chậm 4s</td></tr><tr><td>Standing Calf + Cable Crunch</td><td>1 x 12–15</td><td>Dừng 2s ở đáy</td></tr></tbody></table></div>
+            <div class="day-card"><div class="day-card-head"><h4>Buổi 3: Vai & Tay</h4><span class="tag tag-crimson">Nghỉ 4–5 ngày</span></div><table class="day-table"><thead><tr><th>Bài Tập</th><th>Set x Rep</th><th>Kỹ thuật</th></tr></thead><tbody><tr><td>DB / Cable Lateral Raise</td><td>1 x 6–10</td><td>Vai giữa Failure</td></tr><tr><td>Reverse Pec Deck / Rear Fly</td><td>1 x 6–10</td><td>Vai sau chuẩn form</td></tr><tr><td>Barbell / Preacher Curl</td><td>1 x 6–10</td><td>Không vung lưng</td></tr><tr><td>Cable Pushdown ➔ Dips</td><td>1 x 6–10 ➔ 3–5</td><td>Superset tay sau</td></tr></tbody></table></div>
+            <div class="day-card"><div class="day-card-head"><h4>Consolidated Routine (1998)</h4><span class="tag tag-gold">1–2 buổi/tuần</span></div><table class="day-table"><thead><tr><th>Buổi</th><th>Bài Tập Compound</th><th>Set x Rep</th></tr></thead><tbody><tr><td><strong>Buổi A</strong></td><td>Barbell Squat / Leg Press</td><td>1 x 8–12 (Failure)</td></tr><tr><td><strong>Buổi A</strong></td><td>Close-Grip Palms-Up Pulldown</td><td>1 x 6–10 (Failure)</td></tr><tr><td><strong>Buổi B</strong></td><td>Conventional Deadlift</td><td>1 x 6–10 (Failure)</td></tr><tr><td><strong>Buổi B</strong></td><td>Weighted Dips / Incline Press</td><td>1 x 6–10 (Failure)</td></tr></tbody></table></div>
+          </div>`
       },
       max753: {
         html: `
           <div class="max753-banner">
-            <div>
-              <span class="tag tag-gold" style="margin-bottom:8px;">Team SmallGym • Hệ Thống Tập Luyện Thực Chiến (To - Khỏe - Khô)</span>
-              <h3 style="font-size:1.7rem; margin-bottom:8px;">Giáo Án MAX 7/5/3 (Max 70 / 50 / 30 Reps)</h3>
-              <p style="font-size:0.92rem; color:var(--text-muted);">
-                Hệ thống tăng tiến sức mạnh & phì đại cơ nổi tiếng của <strong>Team SmallGym</strong> (Chú Huy). Nguyên tắc cốt lõi: chọn <strong>1 mức tạ cố định</strong> cho từng bài và hoàn thành tổng cộng <strong>30, 50 hoặc 70 reps</strong> trong vòng <strong>4–5 set</strong>.
-              </p>
-            </div>
-            <div style="background: rgba(11,13,16,0.72); border:1px solid var(--border-steel); border-radius:8px; padding:16px; font-size:0.86rem;">
-              <strong style="color:var(--accent-gold); display:block; margin-bottom:8px;">3 DẠNG BÀI TRONG MAX 7/5/3:</strong>
-              <ul style="padding-left:16px; color:var(--text-muted);">
-                <li><strong>30 Reps (Dạng 1):</strong> Compound nặng (Squat, Bench, OHP) ~5x6 reps. <em>*Deadlift tính 1/2 = 15 reps (2–3 set).</em></li>
-                <li><strong>50 Reps (Dạng 2):</strong> Compound/Máy vừa tay (Incline Press, Bent Row, Pull-Up, Leg Press) ~5x10 reps.</li>
-                <li><strong>70 Reps (Dạng 3):</strong> Cô lập/Bổ trợ (Lateral Raise, Curl, Pushdown, Leg Curl/Ext) ~5x14 reps.</li>
-              </ul>
-            </div>
+            <div><span class="tag tag-gold" style="margin-bottom:8px;">Team SmallGym • Hệ Thống Thực Chiến (To - Khỏe - Khô)</span><h3 style="font-size:1.7rem; margin-bottom:8px;">Giáo Án MAX 7/5/3 (Max 70 / 50 / 30 Reps)</h3><p style="font-size:0.92rem; color:var(--text-muted);">Hệ thống của <strong>Team SmallGym</strong> (Chú Huy): chọn <strong>1 mức tạ cố định</strong> cho từng bài và hoàn thành tổng cộng <strong>30, 50 hoặc 70 reps</strong> trong vòng <strong>4–5 set</strong>.</p></div>
+            <div style="background: rgba(11,13,16,0.72); border:1px solid var(--border-steel); border-radius:8px; padding:16px; font-size:0.86rem;"><strong style="color:var(--accent-gold); display:block; margin-bottom:8px;">3 DẠNG BÀI MAX 7/5/3:</strong><ul style="padding-left:16px; color:var(--text-muted);"><li><strong>30 Reps (Dạng 1):</strong> Compound nặng (Squat, Bench, OHP) ~5x6 reps. <em>*Deadlift tính 1/2 = 15 reps (2–3 set).</em></li><li><strong>50 Reps (Dạng 2):</strong> Compound/Máy vừa tay ~5x10 reps.</li><li><strong>70 Reps (Dạng 3):</strong> Cô lập/Bổ trợ ~5x14 reps.</li></ul></div>
           </div>
           <div class="hd-rules">
             <div class="hd-rule-box"><strong>1. Dùng 1 Mức Tạ Cố Định</strong><p>Không thay đổi mức tạ giữa 5 set chính.</p></div>
             <div class="hd-rule-box"><strong>2. Quy Tắc +2 Set Hỗ Trợ</strong><p>Nếu sau 5 set vẫn thiếu rep ➔ tập thêm tối đa 2 set phụ (set 6–7) cho đủ số rep.</p></div>
-            <div class="hd-rule-box"><strong>3. Tăng Tạ & Deload -10%</strong><p>Xong mượt trong 4–5 set ➔ tăng tạ. Dùng 6–7 set trong 3 buổi liền (hoặc &gt;7 set ngay 1 buổi) ➔ giảm 10% tạ.</p></div>
+            <div class="hd-rule-box"><strong>3. Tăng Tạ & Deload -10%</strong><p>Xong mượt trong 4–5 set ➔ tăng tạ. Dùng 6–7 set trong 3 buổi liền (hoặc &gt;7 set 1 buổi) ➔ giảm 10% tạ.</p></div>
             <div class="hd-rule-box"><strong>4. Mỗi Buổi 3–5 Bài</strong><p>1 bài 30 reps + 1–2 bài 50 reps + 1–2 bài 70 reps.</p></div>
           </div>
           <div class="split-days-grid">
-            <div class="day-card"><div class="day-card-head"><h4>Buổi 1: Push (Ngực, Vai, Tay Sau)</h4><span class="tag tag-gold">Thứ 2</span></div>
-              <table class="day-table"><thead><tr><th>Bài Tập</th><th>Mục tiêu Max 753</th><th>Set dự kiến</th></tr></thead><tbody>
-                <tr><td>Flat Barbell Bench Press</td><td><strong>30 Reps</strong> (Dạng 1)</td><td>5 set (~6 rep/set)</td></tr>
-                <tr><td>Incline Dumbbell Press</td><td><strong>50 Reps</strong> (Dạng 2)</td><td>5 set (~10 rep/set)</td></tr>
-                <tr><td>Machine Shoulder Press</td><td><strong>50 Reps</strong> (Dạng 2)</td><td>5 set (~10 rep/set)</td></tr>
-                <tr><td>Dumbbell / Cable Lateral Raise</td><td><strong>70 Reps</strong> (Dạng 3)</td><td>5 set (~14 rep/set)</td></tr>
-                <tr><td>Cable Tricep Pushdown</td><td><strong>70 Reps</strong> (Dạng 3)</td><td>5 set (~14 rep/set)</td></tr>
-              </tbody></table>
-            </div>
-            <div class="day-card"><div class="day-card-head"><h4>Buổi 2: Pull (Lưng, Vai Sau, Tay Trước)</h4><span class="tag tag-gold">Thứ 3</span></div>
-              <table class="day-table"><thead><tr><th>Bài Tập</th><th>Mục tiêu Max 753</th><th>Set dự kiến</th></tr></thead><tbody>
-                <tr><td>Conventional Deadlift <em>(Quy tắc 1/2)</em></td><td><strong>15 Reps</strong> (1/2 Dạng 1)</td><td>2–3 set (~5–6 rep)</td></tr>
-                <tr><td>Pull-Up / Wide Lat Pulldown</td><td><strong>50 Reps</strong> (Dạng 2)</td><td>5 set (~10 rep/set)</td></tr>
-                <tr><td>Chest-Supported Row / Cable Row</td><td><strong>50 Reps</strong> (Dạng 2)</td><td>5 set (~10 rep/set)</td></tr>
-                <tr><td>Reverse Pec Deck</td><td><strong>70 Reps</strong> (Dạng 3)</td><td>5 set (~14 rep/set)</td></tr>
-                <tr><td>EZ-Bar / DB Hammer Curl</td><td><strong>70 Reps</strong> (Dạng 3)</td><td>5 set (~14 rep/set)</td></tr>
-              </tbody></table>
-            </div>
-            <div class="day-card"><div class="day-card-head"><h4>Buổi 3: Legs (Chân, Mông & Bụng)</h4><span class="tag tag-gold">Thứ 4</span></div>
-              <table class="day-table"><thead><tr><th>Bài Tập</th><th>Mục tiêu Max 753</th><th>Set dự kiến</th></tr></thead><tbody>
-                <tr><td>Barbell Back Squat</td><td><strong>30 Reps</strong> (Dạng 1)</td><td>5 set (~6 rep/set)</td></tr>
-                <tr><td>RDL / 45° Leg Press</td><td><strong>50 Reps</strong> (Dạng 2)</td><td>5 set (~10 rep/set)</td></tr>
-                <tr><td>Leg Extension Machine</td><td><strong>70 Reps</strong> (Dạng 3)</td><td>5 set (~14 rep/set)</td></tr>
-                <tr><td>Seated / Lying Leg Curl</td><td><strong>70 Reps</strong> (Dạng 3)</td><td>5 set (~14 rep/set)</td></tr>
-                <tr><td>Standing Calf Raise + Cable Crunch</td><td><strong>70 Reps</strong> (Dạng 3)</td><td>5 set (~14 rep/set)</td></tr>
-              </tbody></table>
-            </div>
-            <div class="day-card"><div class="day-card-head"><h4>Buổi 4 & 5: Upper / Lower (Điểm yếu)</h4><span class="tag tag-crimson">Thứ 6 & Thứ 7</span></div>
-              <table class="day-table"><thead><tr><th>Buổi</th><th>Bài Tập Trọng Tâm</th><th>Mục tiêu Max 753</th></tr></thead><tbody>
-                <tr><td><strong>Upper</strong></td><td>Standing Barbell OHP</td><td><strong>30 Reps</strong> (5x6)</td></tr>
-                <tr><td><strong>Upper</strong></td><td>Weighted Dips / Machine Chest Press</td><td><strong>50 Reps</strong> (5x10)</td></tr>
-                <tr><td><strong>Upper</strong></td><td>Barbell Row + Pec Deck + Tay</td><td><strong>50 / 70 Reps</strong></td></tr>
-                <tr><td><strong>Lower</strong></td><td>Hack Squat Machine</td><td><strong>50 Reps</strong> (5x10)</td></tr>
-                <tr><td><strong>Lower</strong></td><td>Bulgarian Split Squat + Leg Curl + Bắp chân</td><td><strong>50 / 70 Reps</strong></td></tr>
-              </tbody></table>
-            </div>
-          </div>
-        `
+            <div class="day-card"><div class="day-card-head"><h4>Buổi 1: Push</h4><span class="tag tag-gold">Thứ 2</span></div><table class="day-table"><tbody><tr><td>Flat Barbell Bench Press</td><td><strong>30 Reps</strong> (5x6)</td></tr><tr><td>Incline Dumbbell Press</td><td><strong>50 Reps</strong> (5x10)</td></tr><tr><td>Machine Shoulder Press</td><td><strong>50 Reps</strong> (5x10)</td></tr><tr><td>Lateral Raise + Cable Pushdown</td><td><strong>70 Reps</strong> (5x14)</td></tr></tbody></table></div>
+            <div class="day-card"><div class="day-card-head"><h4>Buổi 2: Pull</h4><span class="tag tag-gold">Thứ 3</span></div><table class="day-table"><tbody><tr><td>Conventional Deadlift <em>(1/2)</em></td><td><strong>15 Reps</strong> (2–3 set)</td></tr><tr><td>Pull-Up / Wide Lat Pulldown</td><td><strong>50 Reps</strong> (5x10)</td></tr><tr><td>Chest-Supported / Cable Row</td><td><strong>50 Reps</strong> (5x10)</td></tr><tr><td>Reverse Pec Deck + Hammer Curl</td><td><strong>70 Reps</strong> (5x14)</td></tr></tbody></table></div>
+            <div class="day-card"><div class="day-card-head"><h4>Buổi 3: Legs</h4><span class="tag tag-gold">Thứ 4</span></div><table class="day-table"><tbody><tr><td>Barbell Back Squat</td><td><strong>30 Reps</strong> (5x6)</td></tr><tr><td>RDL / 45° Leg Press</td><td><strong>50 Reps</strong> (5x10)</td></tr><tr><td>Leg Extension + Seated Leg Curl</td><td><strong>70 Reps</strong> (5x14)</td></tr><tr><td>Standing Calf + Cable Crunch</td><td><strong>70 Reps</strong> (5x14)</td></tr></tbody></table></div>
+            <div class="day-card"><div class="day-card-head"><h4>Buổi 4 & 5: Upper / Lower</h4><span class="tag tag-crimson">Thứ 6 & Thứ 7</span></div><table class="day-table"><tbody><tr><td><strong>Upper:</strong> Standing OHP</td><td><strong>30 Reps</strong> (5x6)</td></tr><tr><td><strong>Upper:</strong> Weighted Dips + Row</td><td><strong>50 Reps</strong> (5x10)</td></tr><tr><td><strong>Lower:</strong> Hack Squat Machine</td><td><strong>50 Reps</strong> (5x10)</td></tr><tr><td><strong>Lower:</strong> Split Squat + Leg Curl + Calf</td><td><strong>50 / 70 Reps</strong></td></tr></tbody></table></div>
+          </div>`
       },
       ppl: {
-        html: `
-          <div class="split-days-grid">
-            <div class="day-card"><div class="day-card-head"><h4>Push (Ngực, Vai, Tay Sau)</h4><span class="tag tag-gold">Thứ 2 & Thứ 5</span></div>
-              <table class="day-table"><thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead><tbody>
-                <tr><td>Incline Dumbbell Press</td><td>3 x 8–10</td></tr><tr><td>Machine Chest Press</td><td>3 x 10–12</td></tr>
-                <tr><td>Pec Deck Fly / Cable Fly</td><td>3 x 12–15</td></tr><tr><td>Machine / DB Shoulder Press</td><td>3 x 8–10</td></tr>
-                <tr><td>Cable Lateral Raise</td><td>4 x 12–15</td></tr><tr><td>Cable Pushdown + Overhead Ext</td><td>3 x 10–12</td></tr>
-              </tbody></table>
-            </div>
-            <div class="day-card"><div class="day-card-head"><h4>Pull (Lưng, Vai Sau, Tay Trước)</h4><span class="tag tag-gold">Thứ 3 & Thứ 6</span></div>
-              <table class="day-table"><thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead><tbody>
-                <tr><td>Wide-Grip Lat Pulldown / Pull-Up</td><td>3 x 8–12</td></tr><tr><td>Chest-Supported Machine Row</td><td>3 x 8–10</td></tr>
-                <tr><td>Seated Cable Row</td><td>3 x 10–12</td></tr><tr><td>Reverse Pec Deck Machine</td><td>3 x 12–15</td></tr>
-                <tr><td>Incline DB Curl + Hammer Curl</td><td>3 x 10–12</td></tr>
-              </tbody></table>
-            </div>
-            <div class="day-card"><div class="day-card-head"><h4>Legs (Chân, Mông & Bụng)</h4><span class="tag tag-gold">Thứ 4 & Thứ 7</span></div>
-              <table class="day-table"><thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead><tbody>
-                <tr><td>Barbell Back Squat / Hack Squat</td><td>3 x 6–10</td></tr><tr><td>Romanian Deadlift (RDL)</td><td>3 x 8–10</td></tr>
-                <tr><td>Leg Extension + Seated Leg Curl</td><td>3 x 12–15</td></tr><tr><td>Standing Calf Raise + Cable Crunch</td><td>4 x 12–15</td></tr>
-              </tbody></table>
-            </div>
-          </div>
-        `
+        html: `<div class="split-days-grid">
+          <div class="day-card"><div class="day-card-head"><h4>Push (Ngực, Vai, Tay Sau)</h4><span class="tag tag-gold">Thứ 2 & 5</span></div><table class="day-table"><tbody><tr><td>Incline DB Press + Machine Chest</td><td>3 x 8–12</td></tr><tr><td>Pec Deck / Cable Fly</td><td>3 x 12–15</td></tr><tr><td>Machine Shoulder Press + Lateral Raise</td><td>3–4 x 8–15</td></tr><tr><td>Cable Pushdown + Overhead Ext</td><td>3 x 10–12</td></tr></tbody></table></div>
+          <div class="day-card"><div class="day-card-head"><h4>Pull (Lưng, Vai Sau, Tay Trước)</h4><span class="tag tag-gold">Thứ 3 & 6</span></div><table class="day-table"><tbody><tr><td>Lat Pulldown / Pull-Up</td><td>3 x 8–12</td></tr><tr><td>Chest-Supported Row + Cable Row</td><td>3 x 8–12</td></tr><tr><td>Reverse Pec Deck Machine</td><td>3 x 12–15</td></tr><tr><td>Incline DB Curl + Hammer Curl</td><td>3 x 10–12</td></tr></tbody></table></div>
+          <div class="day-card"><div class="day-card-head"><h4>Legs (Chân, Mông & Bụng)</h4><span class="tag tag-gold">Thứ 4 & 7</span></div><table class="day-table"><tbody><tr><td>Back Squat / Hack Squat</td><td>3 x 6–10</td></tr><tr><td>Romanian Deadlift (RDL)</td><td>3 x 8–10</td></tr><tr><td>Leg Extension + Seated Leg Curl</td><td>3 x 12–15</td></tr><tr><td>Standing Calf + Cable Crunch</td><td>4 x 12–15</td></tr></tbody></table></div>
+        </div>`
       },
       upperlower: {
-        html: `
-          <div class="split-days-grid">
-            <div class="day-card"><div class="day-card-head"><h4>Upper A (Sức mạnh)</h4><span class="tag tag-steel">Thứ 2</span></div>
-              <table class="day-table"><thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead><tbody>
-                <tr><td>Flat Barbell Bench Press</td><td>3 x 6–8</td></tr><tr><td>Barbell Bent-Over Row</td><td>3 x 6–8</td></tr>
-                <tr><td>Seated DB Shoulder Press</td><td>3 x 8–10</td></tr><tr><td>Wide-Grip Lat Pulldown</td><td>3 x 10–12</td></tr>
-                <tr><td>Barbell Curl + Skullcrusher</td><td>3 x 10–12</td></tr>
-              </tbody></table>
-            </div>
-            <div class="day-card"><div class="day-card-head"><h4>Lower A (Đùi Trước)</h4><span class="tag tag-steel">Thứ 3</span></div>
-              <table class="day-table"><thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead><tbody>
-                <tr><td>Barbell Back Squat</td><td>3 x 6–8</td></tr><tr><td>Romanian Deadlift</td><td>3 x 8–10</td></tr>
-                <tr><td>45° Leg Press + Lying Leg Curl</td><td>3 x 10–12</td></tr><tr><td>Standing Calf Raise + Leg Raise</td><td>3 x 12–15</td></tr>
-              </tbody></table>
-            </div>
-            <div class="day-card"><div class="day-card-head"><h4>Upper B (Phì đại)</h4><span class="tag tag-steel">Thứ 5</span></div>
-              <table class="day-table"><thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead><tbody>
-                <tr><td>Incline Smith Machine Press</td><td>3 x 8–12</td></tr><tr><td>Chest-Supported Machine Row</td><td>3 x 10–12</td></tr>
-                <tr><td>Pec Deck + Reverse Pec Deck</td><td>3 x 12–15</td></tr><tr><td>Cable Lateral Raise</td><td>4 x 12–15</td></tr>
-                <tr><td>Preacher Curl + Cable Pushdown</td><td>3 x 10–12</td></tr>
-              </tbody></table>
-            </div>
-            <div class="day-card"><div class="day-card-head"><h4>Lower B (Đùi Sau & Mông)</h4><span class="tag tag-steel">Thứ 6</span></div>
-              <table class="day-table"><thead><tr><th>Bài Tập</th><th>Set x Rep</th></tr></thead><tbody>
-                <tr><td>Conventional Deadlift / RDL</td><td>3 x 5–8</td></tr><tr><td>Hack Squat Machine</td><td>3 x 8–12</td></tr>
-                <tr><td>Bulgarian Split Squat</td><td>3 x 10/chân</td></tr><tr><td>Seated Leg Curl + Calf + Cable Crunch</td><td>3 x 12–15</td></tr>
-              </tbody></table>
-            </div>
-          </div>
-        `
+        html: `<div class="split-days-grid">
+          <div class="day-card"><div class="day-card-head"><h4>Upper A (Sức mạnh)</h4><span class="tag tag-steel">Thứ 2</span></div><table class="day-table"><tbody><tr><td>Flat Bench + Bent-Over Row</td><td>3 x 6–8</td></tr><tr><td>Seated DB Press + Lat Pulldown</td><td>3 x 8–12</td></tr><tr><td>Barbell Curl + Skullcrusher</td><td>3 x 10–12</td></tr></tbody></table></div>
+          <div class="day-card"><div class="day-card-head"><h4>Lower A (Đùi Trước)</h4><span class="tag tag-steel">Thứ 3</span></div><table class="day-table"><tbody><tr><td>Barbell Back Squat + RDL</td><td>3 x 6–10</td></tr><tr><td>45° Leg Press + Lying Leg Curl</td><td>3 x 10–12</td></tr><tr><td>Calf Raise + Hanging Leg Raise</td><td>3 x 12–15</td></tr></tbody></table></div>
+          <div class="day-card"><div class="day-card-head"><h4>Upper B (Phì đại)</h4><span class="tag tag-steel">Thứ 5</span></div><table class="day-table"><tbody><tr><td>Incline Smith + Machine Row</td><td>3 x 8–12</td></tr><tr><td>Pec Deck + Reverse Pec Deck + Lateral</td><td>3–4 x 12–15</td></tr><tr><td>Preacher Curl + Cable Pushdown</td><td>3 x 10–12</td></tr></tbody></table></div>
+          <div class="day-card"><div class="day-card-head"><h4>Lower B (Đùi Sau & Mông)</h4><span class="tag tag-steel">Thứ 6</span></div><table class="day-table"><tbody><tr><td>Deadlift / Heavy RDL</td><td>3 x 5–8</td></tr><tr><td>Hack Squat + Bulgarian Split Squat</td><td>3 x 8–12</td></tr><tr><td>Seated Leg Curl + Calf + Crunch</td><td>3 x 12–15</td></tr></tbody></table></div>
+        </div>`
       },
       classic: {
-        html: `
-          <div class="split-days-grid">
-            <div class="day-card"><div class="day-card-head"><h4>Ngày 1: Ngực & Bụng (CBum)</h4><span class="tag tag-gold">Thứ 2</span></div>
-              <table class="day-table"><tbody><tr><td>Incline DB Press</td><td>4 x 8–10</td></tr><tr><td>Machine Chest Press</td><td>3 x 10–12</td></tr><tr><td>Pec Deck Fly + Weighted Dips</td><td>3 x 12–15</td></tr><tr><td>Hanging Leg Raise + Cable Crunch</td><td>3 x 15</td></tr></tbody></table>
-            </div>
-            <div class="day-card"><div class="day-card-head"><h4>Ngày 2: Lưng & Cầu Vai</h4><span class="tag tag-gold">Thứ 3</span></div>
-              <table class="day-table"><tbody><tr><td>Pull-Up / Close Pulldown</td><td>4 x 8–12</td></tr><tr><td>Single-Arm DB Row + Machine Row</td><td>3 x 10–12</td></tr><tr><td>Straight-Arm Cable Pullover</td><td>3 x 12–15</td></tr><tr><td>Machine Shrugs</td><td>3 x 12–15</td></tr></tbody></table>
-            </div>
-            <div class="day-card"><div class="day-card-head"><h4>Ngày 3: Chân Toàn Diện</h4><span class="tag tag-gold">Thứ 4</span></div>
-              <table class="day-table"><tbody><tr><td>Leg Extension (Pre-pump)</td><td>3 x 15</td></tr><tr><td>Hack Squat + 45° Leg Press</td><td>4 x 8–12</td></tr><tr><td>RDL + Seated Leg Curl</td><td>3 x 10–12</td></tr><tr><td>Standing & Seated Calf Raise</td><td>4 x 15</td></tr></tbody></table>
-            </div>
-            <div class="day-card"><div class="day-card-head"><h4>Ngày 4 & 5: Vai 3D & Tay (Ramon Dino)</h4><span class="tag tag-gold">Thứ 6 & Thứ 7</span></div>
-              <table class="day-table"><tbody><tr><td>Machine Shoulder Press + Lateral Raise</td><td>4 x 10–15</td></tr><tr><td>Reverse Pec Deck + Neck Curl</td><td>4 x 12–15</td></tr><tr><td>EZ-Bar Curl + Close-Grip Bench</td><td>3 x 8–10</td></tr><tr><td>Incline DB Curl + Overhead Cable Ext + Hammer Curl</td><td>3–4 x 10–12</td></tr></tbody></table>
-            </div>
-          </div>
-        `
+        html: `<div class="split-days-grid">
+          <div class="day-card"><div class="day-card-head"><h4>Ngày 1: Ngực & Bụng (CBum)</h4><span class="tag tag-gold">Thứ 2</span></div><table class="day-table"><tbody><tr><td>Incline DB + Machine Chest Press</td><td>3–4 x 8–12</td></tr><tr><td>Pec Deck Fly + Weighted Dips</td><td>3 x 10–15</td></tr><tr><td>Hanging Leg Raise + Cable Crunch</td><td>3 x 15</td></tr></tbody></table></div>
+          <div class="day-card"><div class="day-card-head"><h4>Ngày 2: Lưng & Cầu Vai</h4><span class="tag tag-gold">Thứ 3</span></div><table class="day-table"><tbody><tr><td>Pull-Up / Pulldown + Single DB Row</td><td>3–4 x 8–12</td></tr><tr><td>Machine Row + Cable Pullover</td><td>3 x 10–15</td></tr><tr><td>Machine Shrugs</td><td>3 x 12–15</td></tr></tbody></table></div>
+          <div class="day-card"><div class="day-card-head"><h4>Ngày 3: Chân Toàn Diện</h4><span class="tag tag-gold">Thứ 4</span></div><table class="day-table"><tbody><tr><td>Leg Extension + Hack Squat</td><td>3–4 x 8–15</td></tr><tr><td>45° Leg Press + RDL + Leg Curl</td><td>3 x 10–12</td></tr><tr><td>Standing & Seated Calf Raise</td><td>4 x 15</td></tr></tbody></table></div>
+          <div class="day-card"><div class="day-card-head"><h4>Ngày 4 & 5: Vai 3D & Tay (Dino)</h4><span class="tag tag-gold">T6 & T7</span></div><table class="day-table"><tbody><tr><td>Machine Shoulder Press + Lateral Raise</td><td>4 x 10–15</td></tr><tr><td>Reverse Pec Deck + Neck Curl</td><td>4 x 12–15</td></tr><tr><td>EZ-Bar Curl + Close-Grip Bench + Hammer Curl</td><td>3–4 x 8–12</td></tr></tbody></table></div>
+        </div>`
       }
     };
 
     const programContent = document.getElementById('programContent');
     function renderProgram(key) { programContent.innerHTML = programsData[key].html; }
     document.querySelectorAll('#programTabs .prog-tab').forEach(tab => tab.addEventListener('click', () => {
-      document.querySelectorAll('#programTabs .prog-tab').forEach(t => t.classList.remove('active'));
-      tab.classList.add('active'); renderProgram(tab.dataset.prog);
+      document.querySelectorAll('#programTabs .prog-tab').forEach(t => t.classList.remove('active')); tab.classList.add('active'); renderProgram(tab.dataset.prog);
     }));
     renderProgram('heavyduty');
 
@@ -1803,41 +1438,32 @@
     // 5. SUPPLEMENTS DATABASE
     // ==========================================
     const supplements = [
-      { name: "Creatine Monohydrate", tier: "Tier S • Thiết yếu", tierClass: "tag-crimson", category: "Tăng cơ & Sức mạnh", benefit: "Tăng dự trữ Phosphocreatine tái tạo năng lượng ATP khi nâng tạ nặng, tăng sức mạnh 5–15%, đẩy thêm 1–2 reps, giữ nước nội bào làm cơ căng phồng và hỗ trợ não bộ.", dosage: "3–5g/ngày (uống đều mỗi ngày, không cần Loading).", timing: "Bất kỳ lúc nào (tiện nhất pha chung Whey sau tập)." },
-      { name: "Whey Protein (Concentrate / Isolate)", tier: "Tier S • Thiết yếu", tierClass: "tag-crimson", category: "Tăng cơ & Sức mạnh", benefit: "Đạm hoàn chỉnh hấp thu nhanh, giàu Leucine kích thích tổng hợp protein cơ bắp (MPS). Tiện lợi đạt đủ mục tiêu ~1.8–2.2g đạm/kg (Isolate hợp người bất dung nạp Lactose hoặc đang Cutting).", dosage: "1–2 muỗng/ngày (25–50g Protein) tùy lượng thịt cá đã ăn.", timing: "Sau tập 1–2 giờ hoặc làm bữa phụ." },
-      { name: "Casein Protein", tier: "Tier A • Hữu ích", tierClass: "tag-gold", category: "Tăng cơ & Sức mạnh", benefit: "Đạm tiêu hóa chậm (6–8 tiếng), giải phóng axit amin đều đặn giúp chống dị hóa cơ ban đêm.", dosage: "25–35g/lần.", timing: "Trước khi ngủ 30–45 phút." },
-      { name: "EAA & BCAA", tier: "Tier B • Tùy hoàn cảnh", tierClass: "tag-steel", category: "Tăng cơ & Sức mạnh", benefit: "Cung cấp 9 axit amin thiết yếu (EAA toàn diện hơn BCAA). Hữu ích khi tập lúc bụng đói sáng sớm; nếu đã ăn đủ thịt và uống Whey thì không bắt buộc.", dosage: "10–15g EAA/ngày.", timing: "Nhâm nhi trong buổi tập." },
-      { name: "Mass Gainer (Sữa Tăng Cân)", tier: "Tier B • Cho người gầy", tierClass: "tag-steel", category: "Tăng cơ & Sức mạnh", benefit: "Cung cấp lượng Calo lớn (600–1,200 kcal/serving) từ Carb & Protein cho người khó tăng cân. Ưu tiên loại Carb phức ít đường đơn.", dosage: "1/2 – 1 serving/ngày.", timing: "Giữa các bữa chính hoặc sau tập." },
-      { name: "Caffeine (Hoặc Pre-Workout)", tier: "Tier S • Hiệu suất cao", tierClass: "tag-crimson", category: "Năng lượng & Bơm cơ", benefit: "Kích thích thần kinh trung ương, tăng tập trung, giảm cảm giác mệt mỏi (RPE), bùng nổ sức mạnh cho Heavy Duty / Max 753.", dosage: "150–300mg Caffeine (3–4mg/kg).", timing: "Trước tập 30–45 phút (tránh sát giờ ngủ)." },
-      { name: "L-Citrulline / Citrulline Malate", tier: "Tier A • Bơm cơ cực tốt", tierClass: "tag-gold", category: "Năng lượng & Bơm cơ", benefit: "Tăng Nitric Oxide (NO) giãn mạch máu, tăng bơm máu vào cơ (Pump), giảm Amoniac và mỏi cơ.", dosage: "4–6g L-Citrulline hoặc 6–8g Citrulline Malate.", timing: "Trước tập 30–45 phút." },
-      { name: "Beta-Alanine", tier: "Tier A • Tăng sức bền", tierClass: "tag-gold", category: "Năng lượng & Bơm cơ", benefit: "Tăng Carnosine đệm axit lactic, giảm cảm giác nóng rát cơ khi tập rep cao (10–20 reps) hoặc HIIT.", dosage: "3.2–6.4g/ngày.", timing: "Uống đều hàng ngày." },
-      { name: "Omega-3 Fish Oil (EPA & DHA)", tier: "Tier S • Sức khỏe & Khớp", tierClass: "tag-crimson", category: "Khớp & Phục hồi", benefit: "Giảm viêm, giảm đau nhức cơ trễ (DOMS), bảo vệ sụn khớp khi tập nặng, tốt cho tim mạch & độ nhạy Insulin.", dosage: "1,000–2,500mg tổng EPA+DHA/ngày.", timing: "Ngay sau bữa ăn có chất béo." },
-      { name: "Glucosamine + Chondroitin + MSM", tier: "Tier A • Bảo vệ khớp", tierClass: "tag-gold", category: "Khớp & Phục hồi", benefit: "Hỗ trợ tái tạo dịch khớp, bảo vệ sụn khớp gối, vai, khuỷu tay cho người Squat/Deadlift/Bench nặng.", dosage: "1,500mg Glucosamine + 1,200mg Chondroitin/ngày.", timing: "Sau bữa ăn." },
-      { name: "Collagen Peptides + Vitamin C", tier: "Tier A • Gân & Dây chằng", tierClass: "tag-gold", category: "Khớp & Phục hồi", benefit: "Kích thích tổng hợp mô liên kết giúp gân & dây chằng khỏe tương xứng với cơ bắp, đồng thời giúp da săn chắc.", dosage: "10–15g Collagen + 50–100mg Vitamin C.", timing: "30–60 phút trước tập hoặc buổi sáng." },
-      { name: "Vitamin D3 + K2 (MK-7)", tier: "Tier S • Nội tiết & Xương", tierClass: "tag-crimson", category: "Nội tiết & Giấc ngủ", benefit: "Hỗ trợ tối ưu Testosterone tự nhiên, miễn dịch, tâm trạng và giúp đưa Canxi vào xương chắc khỏe.", dosage: "2,000–5,000 IU D3 + 100mcg K2/ngày.", timing: "Buổi sáng sau bữa ăn có chất béo." },
-      { name: "Magnesium Glycinate & Kẽm (ZMA)", tier: "Tier A • Giấc ngủ & Hormone", tierClass: "tag-gold", category: "Nội tiết & Giấc ngủ", benefit: "Magnesium thư giãn thần kinh giúp ngủ sâu (Deep Sleep) và chống chuột rút; Kẽm hỗ trợ tổng hợp protein & Testosterone.", dosage: "200–400mg Magnesium + 15–30mg Kẽm/ngày.", timing: "Buổi tối trước ngủ 30–60 phút." },
-      { name: "Ashwagandha (KSM-66)", tier: "Tier B • Giảm Cortisol", tierClass: "tag-steel", category: "Nội tiết & Giấc ngủ", benefit: "Giảm hormone stress Cortisol (tránh giữ nước mặt & dị hóa cơ), cải thiện giấc ngủ khi căng thẳng.", dosage: "300–600mg/ngày (chu kỳ 8–12 tuần).", timing: "Buổi tối sau ăn." },
-      { name: "Chất Điện Giải (Electrolytes)", tier: "Tier A • Chống chuột rút", tierClass: "tag-gold", category: "Giảm mỡ & Khoáng chất", benefit: "Bù Natri, Kali, Magie mất qua mồ hôi khi tập nặng hoặc ăn kiêng Cutting, giữ sức co cơ và chống hoa mắt.", dosage: "1 gói/viên không đường.", timing: "Trước hoặc trong buổi tập." },
-      { name: "L-Carnitine (L-Tartrate / Acetyl)", tier: "Tier B • Hỗ trợ đốt mỡ", tierClass: "tag-steel", category: "Giảm mỡ & Khoáng chất", benefit: "Hỗ trợ vận chuyển axit béo vào ty thể tạo năng lượng khi Cardio & thâm hụt calo; giảm tổn thương sợi cơ.", dosage: "1.5–2g/ngày.", timing: "Trước tập/Cardio 30 phút." }
+      { name: "Creatine Monohydrate", tier: "Tier S • Thiết yếu", tierClass: "tag-crimson", category: "Tăng cơ & Sức mạnh", benefit: "Tăng dự trữ Phosphocreatine tái tạo ATP khi nâng tạ nặng, tăng sức mạnh 5–15%, đẩy thêm 1–2 reps, giữ nước nội bào làm cơ căng tròn và hỗ trợ não bộ.", dosage: "3–5g/ngày (uống đều mỗi ngày).", timing: "Bất kỳ lúc nào (pha chung Whey sau tập)." },
+      { name: "Whey Protein (Concentrate / Isolate)", tier: "Tier S • Thiết yếu", tierClass: "tag-crimson", category: "Tăng cơ & Sức mạnh", benefit: "Đạm hoàn chỉnh hấp thu nhanh, giàu Leucine kích hoạt tổng hợp protein cơ bắp (MPS). Tiện lợi đạt đủ 1.8–2.2g đạm/kg.", dosage: "1–2 muỗng/ngày (25–50g Protein).", timing: "Sau tập hoặc bữa phụ." },
+      { name: "Casein Protein", tier: "Tier A • Hữu ích", tierClass: "tag-gold", category: "Tăng cơ & Sức mạnh", benefit: "Đạm tiêu hóa chậm (6–8 tiếng), giải phóng axit amin đều đặn chống dị hóa cơ ban đêm.", dosage: "25–35g/lần.", timing: "Trước khi ngủ 30–45 phút." },
+      { name: "EAA & BCAA", tier: "Tier B • Tùy hoàn cảnh", tierClass: "tag-steel", category: "Tăng cơ & Sức mạnh", benefit: "Cung cấp 9 axit amin thiết yếu (EAA toàn diện hơn BCAA). Hữu ích khi tập lúc bụng đói sáng sớm.", dosage: "10–15g EAA/ngày.", timing: "Nhâm nhi trong buổi tập." },
+      { name: "Mass Gainer (Sữa Tăng Cân)", tier: "Tier B • Cho người gầy", tierClass: "tag-steel", category: "Tăng cơ & Sức mạnh", benefit: "Cung cấp 600–1,200 kcal cho người quá gầy khó ăn đủ thặng dư calo. Ưu tiên loại Carb phức ít đường.", dosage: "1/2 – 1 serving/ngày.", timing: "Giữa bữa chính hoặc sau tập." },
+      { name: "Caffeine (Hoặc Pre-Workout)", tier: "Tier S • Hiệu suất cao", tierClass: "tag-crimson", category: "Năng lượng & Bơm cơ", benefit: "Kích thích thần kinh trung ương, tăng tập trung, giảm mệt mỏi (RPE), bùng nổ sức mạnh.", dosage: "150–300mg Caffeine.", timing: "Trước tập 30–45 phút." },
+      { name: "L-Citrulline / Citrulline Malate", tier: "Tier A • Bơm cơ cực tốt", tierClass: "tag-gold", category: "Năng lượng & Bơm cơ", benefit: "Tăng Nitric Oxide giãn mạch máu, tăng bơm máu vào cơ (Pump) và giảm tích tụ Amoniac.", dosage: "4–6g L-Citrulline hoặc 6–8g Malate.", timing: "Trước tập 30–45 phút." },
+      { name: "Beta-Alanine", tier: "Tier A • Tăng sức bền", tierClass: "tag-gold", category: "Năng lượng & Bơm cơ", benefit: "Tăng Carnosine đệm axit lactic, giảm cảm giác rát cơ khi tập rep cao (10–20 reps).", dosage: "3.2–6.4g/ngày.", timing: "Uống đều hàng ngày." },
+      { name: "Omega-3 Fish Oil (EPA & DHA)", tier: "Tier S • Sức khỏe & Khớp", tierClass: "tag-crimson", category: "Khớp & Phục hồi", benefit: "Chống viêm, giảm đau cơ trễ (DOMS), bảo vệ sụn khớp và tim mạch.", dosage: "1,000–2,500mg tổng EPA+DHA/ngày.", timing: "Ngay sau bữa ăn có chất béo." },
+      { name: "Glucosamine + Chondroitin + MSM", tier: "Tier A • Bảo vệ khớp", tierClass: "tag-gold", category: "Khớp & Phục hồi", benefit: "Tái tạo dịch khớp, bảo vệ sụn gối/vai/khuỷu tay cho người Squat & Bench nặng.", dosage: "1,500mg Glucosamine + 1,200mg Chondroitin.", timing: "Sau bữa ăn." },
+      { name: "Collagen Peptides + Vitamin C", tier: "Tier A • Gân & Dây chằng", tierClass: "tag-gold", category: "Khớp & Phục hồi", benefit: "Tăng tổng hợp mô liên kết giúp gân & dây chằng khỏe tương xứng cơ bắp.", dosage: "10–15g Collagen + 50–100mg Vit C.", timing: "30–60 phút trước tập hoặc sáng." },
+      { name: "Vitamin D3 + K2 (MK-7)", tier: "Tier S • Nội tiết & Xương", tierClass: "tag-crimson", category: "Nội tiết & Giấc ngủ", benefit: "Tối ưu Testosterone tự nhiên, miễn dịch và đưa Canxi vào xương chắc khỏe.", dosage: "2,000–5,000 IU D3 + 100mcg K2.", timing: "Buổi sáng sau ăn có chất béo." },
+      { name: "Magnesium Glycinate & Kẽm (ZMA)", tier: "Tier A • Giấc ngủ & Hormone", tierClass: "tag-gold", category: "Nội tiết & Giấc ngủ", benefit: "Magnesium giúp ngủ sâu (Deep Sleep) và chống chuột rút; Kẽm hỗ trợ Testosterone.", dosage: "200–400mg Magie + 15–30mg Kẽm.", timing: "Buổi tối trước ngủ 30–60 phút." },
+      { name: "Ashwagandha (KSM-66)", tier: "Tier B • Giảm Cortisol", tierClass: "tag-steel", category: "Nội tiết & Giấc ngủ", benefit: "Hạ hormone stress Cortisol (tránh sưng mặt & dị hóa cơ), cải thiện giấc ngủ.", dosage: "300–600mg/ngày.", timing: "Buổi tối sau ăn." },
+      { name: "Chất Điện Giải (Electrolytes)", tier: "Tier A • Chống chuột rút", tierClass: "tag-gold", category: "Giảm mỡ & Khoáng chất", benefit: "Bù Natri, Kali, Magie mất qua mồ hôi khi tập nặng hoặc Cutting, giữ hiệu suất co cơ.", dosage: "1 gói/viên không đường.", timing: "Trước hoặc trong buổi tập." },
+      { name: "L-Carnitine (L-Tartrate / Acetyl)", tier: "Tier B • Hỗ trợ đốt mỡ", tierClass: "tag-steel", category: "Giảm mỡ & Khoáng chất", benefit: "Vận chuyển axit béo vào ty thể tạo năng lượng khi Cardio & thâm hụt calo.", dosage: "1.5–2g/ngày.", timing: "Trước tập/Cardio 30 phút." }
     ];
 
     let currentSuppCat = 'all';
     const suppGrid = document.getElementById('suppGrid');
     function renderSupplements() {
       const filtered = supplements.filter(s => currentSuppCat === 'all' || s.category === currentSuppCat);
-      suppGrid.innerHTML = filtered.map(s => `
-        <article class="supp-card">
-          <div>
-            <div class="supp-head"><div><h3>${s.name}</h3><div class="supp-cat">${s.category}</div></div><span class="tag ${s.tierClass}">${s.tier}</span></div>
-            <p class="supp-desc" style="margin-top:10px;">${s.benefit}</p>
-          </div>
-          <div class="supp-meta"><div><strong>Liều lượng chuẩn:</strong> ${s.dosage}</div><div><strong>Thời điểm uống:</strong> ${s.timing}</div></div>
-        </article>
-      `).join('');
+      suppGrid.innerHTML = filtered.map(s => `<article class="supp-card"><div><div class="supp-head"><div><h3>${s.name}</h3><div class="supp-cat">${s.category}</div></div><span class="tag ${s.tierClass}">${s.tier}</span></div><p class="supp-desc" style="margin-top:10px;">${s.benefit}</p></div><div class="supp-meta"><div><strong>Liều lượng:</strong> ${s.dosage}</div><div><strong>Thời điểm:</strong> ${s.timing}</div></div></article>`).join('');
     }
     document.querySelectorAll('#suppFilters .pill-btn').forEach(btn => btn.addEventListener('click', () => {
-      document.querySelectorAll('#suppFilters .pill-btn').forEach(b => b.classList.remove('supp-active'));
-      btn.classList.add('supp-active'); currentSuppCat = btn.dataset.supp; renderSupplements();
+      document.querySelectorAll('#suppFilters .pill-btn').forEach(b => b.classList.remove('supp-active')); btn.classList.add('supp-active'); currentSuppCat = btn.dataset.supp; renderSupplements();
     }));
     renderSupplements();
 
@@ -1856,29 +1482,18 @@
       "Grooming: Kiểm tra tóc, tỉa gọn lông mày thừa, giữ mùi hương sạch sẽ",
       "Ngủ đủ 7.5–8.5 tiếng (ưu tiên nằm ngửa để tránh lệch & ép nếp nhăn mặt)"
     ];
-    const checklistEl = document.getElementById('lookmaxChecklist'), trackerProgress = document.getElementById('trackerProgress');
-    const STORAGE_KEY = 'vtn_fitness_lookmax_v1';
+    const checklistEl = document.getElementById('lookmaxChecklist'), trackerProgress = document.getElementById('trackerProgress'), STORAGE_KEY = 'vtn_fitness_lookmax_v1';
     let checkedState = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
     if (checkedState.length !== lookmaxTasks.length) checkedState = new Array(lookmaxTasks.length).fill(false);
 
     function renderChecklist() {
       trackerProgress.textContent = `${checkedState.filter(Boolean).length} / ${lookmaxTasks.length} Hoàn thành`;
-      checklistEl.innerHTML = lookmaxTasks.map((task, i) => `
-        <label class="check-item ${checkedState[i] ? 'done' : ''}">
-          <input type="checkbox" ${checkedState[i] ? 'checked' : ''} data-idx="${i}"><span>${task}</span>
-        </label>
-      `).join('');
+      checklistEl.innerHTML = lookmaxTasks.map((task, i) => `<label class="check-item ${checkedState[i] ? 'done' : ''}"><input type="checkbox" ${checkedState[i] ? 'checked' : ''} data-idx="${i}"><span>${task}</span></label>`).join('');
       checklistEl.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.addEventListener('change', e => {
-        checkedState[parseInt(e.target.dataset.idx, 10)] = e.target.checked;
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedState));
-        renderChecklist();
+        checkedState[parseInt(e.target.dataset.idx, 10)] = e.target.checked; localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedState)); renderChecklist();
       }));
     }
-    document.getElementById('resetTrackerBtn').addEventListener('click', () => {
-      checkedState = new Array(lookmaxTasks.length).fill(false);
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedState));
-      renderChecklist();
-    });
+    document.getElementById('resetTrackerBtn').addEventListener('click', () => { checkedState = new Array(lookmaxTasks.length).fill(false); localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedState)); renderChecklist(); });
     renderChecklist();
   </script>
 </body>
